@@ -206,7 +206,7 @@ Left-align. Centre only short, single statements. Body text 50 to 75 characters 
 
 ## 5. Logo
 
-A faceted blue-and-silver star with the NOVA VENTURES wordmark. The dimensional (metallic) logo is the only rendered element in the brand; everything else stays flat, apart from one glass element: a glass panel over a photograph (section 7) or a glass shard on a background that isn't white (section 6).
+A faceted blue-and-silver star with the NOVA VENTURES wordmark. The dimensional (metallic) logo is the only rendered element in the brand; everything else stays flat, apart from one glass element: a glass panel over a photograph (section 7) or a glass shard on a dark surface (section 6).
 
 **Always place the supplied file.** Never redraw, retype, recolour, stretch, rearrange, or add shadow, glow, outline or bevel. Never put it in a box. Never add a tagline, divider or text beside it, and never set "Business beyond borders" under it.
 
@@ -256,14 +256,16 @@ Place it rotated −24° in SVG (tip up and to the right, the angle of the star'
 **Working rules:** up to four shards per composition (modular backgrounds excepted) · keep two shard widths clear of text, logo and trim · minimum 32 px / 10 mm long · at most one flipped shard per layout. Variety comes from scale, rotation, spacing and crop.
 
 **Glass shard: about 1 in 10.** Glass is the exception, never the system. Across a series or campaign, roughly one shard in ten is glass; in any one layout, at most one, and every other shard stays flat.
-- *Where:* only on a background that isn't white: a photograph, Navy, Midnight or the dark gradient. Never on White, and treat Cloud and Light Grey as white: on near-white surfaces glass has nothing to show through and turns into a washed-out tint, so use a flat shard there. On a flat dark surface, let it overlap a flat shard so the glass has something to show.
+- *Where:* only on a dark surface: Navy, Midnight or the dark gradient. Never on a photograph (see below). Never on White, and treat Cloud and Light Grey as white: on near-white surfaces glass has nothing to show through and turns into a washed-out tint, so use a flat shard there. On a flat dark surface, let it overlap a flat shard so the glass has something to show.
 - *Which:* a supporting shard, never the largest. Blue only: the pink shard always stays flat.
 - *Recipe:* the same base shard and facet line · upper facet Light Blue `#7FB3FF` at 34%, lower facet Nova Blue `#1C63D3` at 46% · background blur 10 px, saturation 170%, brightness 108% · 1.5 px white outline and facet line at 70%. No drop shadow, glow or gradient.
 - *Placement:* clear of faces and text. One glass element per layout: a glass shard or a glass panel (section 7), never both.
 
 **Never:** 3D, gloss, metal, glow, grain or shadow · glass or transparency outside the one glass shard above · a gradient inside a shard · new polygons, arrows or chevrons · shards arranged into a star · dense repeating tiles · a giant copy of the logo star as decoration · a shard as a UI icon, bullet or button. A layout with no graphics is fully on brand.
 
-With photography: a shard may crop, frame or sit beside a photo, kept clear of faces. Solid by default; one supporting shard may be glass (above).
+With photography: **no shard sits on top of a photograph**, flat or glass. A shard may sit beside a photo, on the surrounding colour.
+
+**Shard as a mask:** the shard's outline can also be the photo's frame, with the photo showing through one shard or a cluster of shards. Use it however suits the piece, one shard or a cluster, but go big: crop the mask off the frame, even so large that only an edge shows, so it reads as a cut rather than a cut-out shape. Keep the base shard's proportions and angle. Flat shards may sit beside the mask or along its edge; nothing sits on the photo inside it, and faces stay whole.
 
 ---
 
@@ -275,8 +277,8 @@ With photography: a shard may crop, frame or sit beside a photo, kept clear of f
 - **Text sits on the background.** No boxed text cards. The one exception is the glass panel, over photography only (below).
 - **Lines:** a 2 px Nova Blue rule above a heading or key block for emphasis; 1 px Mid Grey dividers.
 - **Lists:** short items under rules, or numbered 01 02 03 in Lato Bold. No checkmarks in circles, icon bubbles or emoji.
-- **Corners:** 6 px for buttons, panels and image frames · 4 px for chips · square for full-bleed photos · about 4% of the canvas width for the glass panel (40 px on a 1080 px post). Never pill shapes.
-- **Buttons:** one primary per view. Primary: Midnight fill, white Lato Bold, sentence case, 6 px corners, no shadow, optional trailing arrow; Nova Blue on hover, Deep Blue when pressed. On dark: white fill with Deep Blue text. Secondary: 1 px Midnight outline. Text link: Nova Blue.
+- **Corners:** 12 px for buttons · 6 px for panels and image frames · 4 px for chips · square for full-bleed photos · about 4% of the canvas width for the glass panel (40 px on a 1080 px post). Never pill shapes.
+- **Buttons:** one primary per view. Primary: Midnight fill, white Lato Bold, sentence case, 12 px corners, no shadow, optional trailing arrow; Nova Blue on hover, Deep Blue when pressed. On dark: white fill with Deep Blue text. Secondary: 1 px Midnight outline. Text link: Nova Blue.
 - **Glass panel:** a clear, frosted panel that holds text over a photograph.
   - *Where:* over photography only (posts, banners, stories, a web hero or menu bar over a photo). Never on a flat surface, a gradient or a shard.
   - *How many:* one per layout, and not alongside a glass shard (one glass element per layout).
@@ -337,7 +339,7 @@ This is direction, not a rulebook. **Start from an idea, not a layout.** Find th
 - **The detail:** a close crop of something tangible, like a signed licence or office keys.
 - **The fact:** one verified figure or date, set very large, with its source.
 
-**Where to explore:** layout (type-led, photo-led, split, graphic-led or something new) · scale and contrast · cropping (full-bleed photos, shards cut off the edge, shards that frame a photo) · series rhythm (alternate light and dark, a shard travelling across carousel slides) · motion · format.
+**Where to explore:** layout (type-led, photo-led, split, graphic-led or something new) · scale and contrast · cropping (full-bleed photos, shards cut off the edge, photos masked by a shard or a cluster) · series rhythm (alternate light and dark, a shard travelling across carousel slides) · motion · format.
 
 **What keeps it Nova** (the only constants): the real logo file at about 10%, with room around it · Arsenal headlines and Lato text, one highlighted phrase · palette colours, mostly light, blue as the signature · a quiet touch of Hot Pink · flat shard graphics · true, checkable content.
 
@@ -426,7 +428,7 @@ Upload this file and **one** logo PNG (the version for your background, from `No
 
 The chat model writes its own short prompt for the image model, and details get lost. Ask it to include this brief word for word:
 
-> Poster for Nova Ventures. Light, airy, editorial layout with lots of white space. Headline in a light, thin-stroked humanist sans-serif, regular weight, never bold, sentence case; one phrase in blue (#1C63D3). Body text in a clean rounded sans-serif, grey (#5B6472). Colours: white and very light grey, navy (#102A50) and Nova Blue (#1C63D3), with at most two tiny hot pink (#FF2D8A) marks: a short thin dash before the label, and the key figure. Logo small, about 10% of the width, in a corner, with nothing written beside or under it. Photo natural and unfiltered, colours true to life, no haze or wash over it. Graphics only flat, solid, slim angled blades in blue, never transparent. Numbers and short text under thin rules instead of icons. One clear call to action. A small source and date line for news.
+> Poster for Nova Ventures. Light, airy, editorial layout with lots of white space. Headline in a light, thin-stroked humanist sans-serif, regular weight, never bold, sentence case; one phrase in blue (#1C63D3). Body text in a clean rounded sans-serif, grey (#5B6472). Colours: white and very light grey, navy (#102A50) and Nova Blue (#1C63D3), with at most two tiny hot pink (#FF2D8A) marks: a short thin dash before the label, and the key figure. Logo small, about 10% of the width, in a corner, with nothing written beside or under it. Photo natural and unfiltered, colours true to life, no haze or wash over it. Graphics only flat, solid, slim angled blades in blue, never transparent, never over the photo. Numbers and short text under thin rules instead of icons. One clear call to action. A small source and date line for news.
 
 - Upload this file, and ask for a photo or a background only, with clear space for text.
 - Place the real logo and type afterwards, in a design tool or HTML.
@@ -461,7 +463,7 @@ Footage style block (add the subject and camera move at the start):
 - Arsenal Regular (a sans-serif, not a serif) and Lato only, with one highlighted phrase?
 - Every colour from section 3, mostly light, with pink kept to one or two small marks doing different jobs?
 - Shards flat, on the 24° angle, clear of text?
-- At most one glass element: a panel over a photo, or a supporting blue shard on a background that isn't white? Clear of faces, with text that reads at a glance?
+- No shard on a photo? At most one glass element: a panel over a photo, or a supporting blue shard on a dark surface? Clear of faces, with text that reads at a glance?
 - One clear action, no checkmark bubbles, no boxes, no shadows, no 3D?
 - Photos real, honest and unfiltered, with places shown as they are?
 - Every word proofread, and every figure, date and source checked? Placeholders still marked?
