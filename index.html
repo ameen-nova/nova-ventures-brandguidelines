@@ -91,7 +91,7 @@ main { min-width: 0; }
 
 /* ---------- cover: blue-led signature surface ---------- */
 .cover { position: relative; isolation: isolate; overflow: hidden; color: var(--white);
-  background: var(--deep-blue); }
+  background: var(--midnight); }
 .cover .wrap { position: relative; padding-block: 56px 0; display: grid; grid-template-rows: auto 1fr auto; gap: 48px; min-height: clamp(640px, 100svh, 880px); }
 .cover .logo { width: min(240px, 60vw); }
 .cover .eyebrow { color: var(--light-blue); }
@@ -105,7 +105,7 @@ main { min-width: 0; }
 .cover .btn.ghost { background: transparent; color: var(--white); border-color: rgba(255,255,255,.55); }
 .cover .btn.ghost:hover { border-color: var(--white); color: var(--white); background: rgba(255,255,255,.08); }
 .cover .btn:focus-visible { outline-color: var(--white); }
-.cover .meta { display: grid; grid-template-columns: repeat(4, minmax(0, auto)); justify-content: start; gap: 12px 56px; padding-block: 22px 28px; border-top: 1px solid rgba(255,255,255,.22); font-size: 13.5px; color: #D6E4FA; }
+.cover .meta { width: fit-content; display: grid; grid-template-columns: repeat(4, minmax(0, auto)); justify-content: start; gap: 12px 56px; padding-block: 22px 28px; border-top: 1px solid rgba(255,255,255,.22); font-size: 13.5px; color: #D6E4FA; }
 .cover .meta b { display: block; font: 700 10.5px/1.7 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--light-blue); }
 /* entrance: shards slide in along the 24° sweep, text rises */
 .cover .sh { animation: shard-in 1.6s cubic-bezier(.16,.8,.24,1) both; animation-delay: var(--d, 0s); }
@@ -113,7 +113,7 @@ main { min-width: 0; }
 @keyframes shard-in { from { transform: translate(-140px, 62px); opacity: 0; } }
 @keyframes rise { from { transform: translateY(14px); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .cover .sh, .cover .rise { animation: none; } }
-@media (max-width: 700px) { .cover .meta { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; } }
+@media (max-width: 700px) { .cover .meta { width: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; } }
 
 /* ---------- contents ---------- */
 .contents { background: var(--white); border-bottom: 1px solid var(--line); }
@@ -179,7 +179,6 @@ main { min-width: 0; }
 .card .val-num { margin: 0; font: 700 13px var(--font-body); letter-spacing: .14em; color: var(--nova-blue); }
 .ph-wrap { position: relative; display: block; }
 .ph-wrap > img { display: block; }
-.ph-tag { position: absolute; top: 8px; left: 8px; padding: 3px 7px; border-radius: 4px; background: rgba(11,27,53,.72); color: #fff; font: 700 9.5px/1.3 var(--font-body); letter-spacing: .12em; text-transform: uppercase; pointer-events: none; }
 .persona { display: grid; gap: 12px; align-content: start; }
 .persona img { aspect-ratio: 5 / 4; object-fit: cover; width: 100%; border-radius: 4px; }
 .persona h4 { font-size: 17px; }
@@ -546,7 +545,7 @@ main { min-width: 0; }
 .shard-hero .statement { color: var(--white); max-width: 15ch; }
 .cover > .shard-cover { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 svg.nf { display: block; }
-@media (max-width: 700px) { .cover > .shard-cover { opacity: .35; } .shard-hero > svg { opacity: .45; } }
+@media (max-width: 700px) { .cover > .shard-cover { opacity: .35; } .cover .cover-photo { display: none; } .shard-hero > svg { opacity: .45; } }
 @media (max-width: 900px) { .shard-construct { grid-template-columns: minmax(0, 1fr); } }
 
 /* logo downloads */
@@ -633,6 +632,55 @@ svg.nf { display: block; }
 .acc-role { margin: .4em 0 0; color: var(--slate); }
 .acc-det { margin: 1em 0 0; }
 @media (max-width: 900px) { .acc-top { grid-template-columns: minmax(0, 1fr); } .acc-top .swatches { max-width: 320px; } }
+
+/* Phones: text-led grids stack to one column; image tiles and short cards keep two. Placed last so it wins. */
+@media (max-width: 680px) {
+  .contents .wrap, .toc, .core-idea, .pillar4, .arche, .g2, .g3, .anatomy, .dodont, .specimen, .hier,
+  .traits, .captions, .voice-hero, .pillars, .touch, .checklist, .facet-shadows, .shard-construct { grid-template-columns: minmax(0, 1fr); }
+  .pillar4 > div:last-child { grid-column: auto; }
+  .g4, .g5, .g6, .variants, .rules3, .gradients, .shadow-demo, .platforms, .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .g3:has(.shard-tile, .gs-tile, .logo-stage) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .contents .wrap { gap: 24px; }
+  .toc { gap: 0; }
+  .specimen > div { padding: 24px 0; }
+  .ratio > div { padding: 8px 6px; font-size: 0; }
+  .ratio b { font-size: 15px; }
+  .hier .page { padding: 24px; }
+  .contrast td, .contrast th { padding: 10px 6px; }
+  .contrast .sample { white-space: normal; padding: 5px 9px; }
+}
+
+/* ---------- Less is more (section 10 of BRAND.md applied to this guide) ----------
+   More empty space between and inside chapters, fewer decorative rules,
+   a clearer three-step type scale, and one logo per view. Placed last so it wins. */
+.chapter { padding-block: clamp(96px, 11vw, 168px) clamp(40px, 5vw, 72px); border-bottom: 0; }
+.ch-head { border-bottom: 0; padding-bottom: 0; margin-bottom: clamp(72px, 9vw, 128px); gap: 14px 44px; }
+.ch-head::before, .ch-head::after { content: none; display: none; }
+.ch-head h2 { font-size: clamp(40px, 5.4vw, 68px); }
+.ch-head p { font-size: 18px; line-height: 1.65; max-width: 56ch; }
+.block { margin-bottom: clamp(88px, 10vw, 152px); gap: 40px; }
+.block-head { gap: 12px; max-width: 60ch; }
+.block-head h3 { font-size: clamp(30px, 3.4vw, 42px); }
+.block-head p { font-size: 16.5px; line-height: 1.7; }
+.grid { gap: 48px 40px; }
+.card { padding-top: 24px; }
+.card p { font-size: 15.5px; line-height: 1.7; }
+.note { font-size: 14px; line-height: 1.7; }
+.contents .wrap { padding-block: clamp(72px, 9vw, 120px); gap: 64px; }
+.rail .brand img { width: 128px; }
+.cover .wrap { gap: 64px; grid-template-rows: 1fr auto; padding-top: clamp(72px, 9vw, 120px); }
+.pillar4 { border: 0; border-radius: 0; background: none; overflow: visible; column-gap: 40px; }
+.pillar4 > div { border-right: 0; border-top: 1px solid var(--mid-grey); padding: 24px 0 0; }
+.pillar4 > div:last-child { border-top: 2px solid var(--nova-blue); padding-top: 32px; }
+.pillar4 p { font-size: 15.5px; line-height: 1.7; }
+@media (max-width: 680px) {
+  .chapter { padding-top: 80px; }
+  .grid { gap: 36px 24px; }
+  .block { gap: 32px; }
+}
+@media (max-width: 560px) {
+  .grid.g3, .grid.g4, .grid.g5 { grid-template-columns: minmax(0, 1fr); }
+}
 </style>
 
 
@@ -650,10 +698,12 @@ svg.nf { display: block; }
       <li><a href="#type"><span>04</span>Typography</a></li>
       <li><a href="#gradient"><span>05</span>Depth &amp; surfaces</a></li>
       <li><a href="#graphics"><span>06</span>Brand graphics</a></li>
-      <li><a href="#creative"><span>07</span>Creative direction</a></li>
-      <li><a href="#photo"><span>08</span>Photography</a></li>
-      <li><a href="#voice"><span>09</span>Voice &amp; messaging</a></li>
-      <li><a href="#ai-tools"><span>10</span>AI tools</a></li>
+      <li><a href="#composition"><span>07</span>Composition</a></li>
+      <li><a href="#creative"><span>08</span>Creative direction</a></li>
+      <li><a href="#photo"><span>09</span>Photography</a></li>
+      <li><a href="#voice"><span>10</span>Voice &amp; messaging</a></li>
+      <li><a href="#ai-tools"><span>11</span>AI tools</a></li>
+      <li><a href="#print"><span>12</span>Print</a></li>
     </ol>
   </nav>
   <div class="foot">Brand Guidelines v1.0<br>October 2026</div>
@@ -663,14 +713,13 @@ svg.nf { display: block; }
 
 <!-- ================= COVER ================= -->
 <header class="cover">
-  <svg class="shard-cover" viewBox="0 0 1200 720" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><g class="sh" style="--d:0s"><use href="#shard" transform="translate(1190 90) rotate(-24) scale(9.5 9.5)" style="--a:#2A6FDB;--b:#1C63D3"/></g><g class="sh" style="--d:0.1s"><use href="#shard" transform="translate(760 560) rotate(-24) scale(6 6)" style="--a:#1552B8;--b:#0F45A3"/></g><g class="sh" style="--d:0.25s"><use href="#shard" transform="translate(1250 440) rotate(-24) scale(11.5 11.5)" style="--a:#5C9BF5;--b:#1C63D3"/></g><g class="sh" style="--d:0.4s"><use href="#shard" transform="translate(1210 610) rotate(-24) scale(7.5 7.5)" style="--a:#102A50;--b:#0B1B35"/></g><g class="sh" style="--d:0.55s"><use href="#shard" transform="translate(880 150) rotate(-24) scale(3.2 3.2)" style="--a:#DCEBFF;--b:#7FB3FF"/></g><g class="sh" style="--d:0.7s"><use href="#shard" transform="translate(1000 470) rotate(-24) scale(2.4 2.4)" style="--a:#FF2D8A;--b:#D61F72"/></g></svg>
+  <svg class="shard-cover" viewBox="0 0 1200 720" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><defs><clipPath id="cover-mask"><path transform="translate(1440 380) rotate(-24) scale(26 26)" d="M-50 0L-3.2 -9.6L50 0L-1.6 8.5Z"/></clipPath></defs><g class="sh cover-photo" style="--d:0s"><image href="images/photo-uae-city.jpg" x="488" y="230" width="1050" height="700" preserveAspectRatio="xMidYMid slice" clip-path="url(#cover-mask)"/></g><g class="sh" style="--d:0.15s"><use href="#shard" transform="translate(1100 140) rotate(-24) scale(4.5 4.5)" style="--a:#1C63D3;--b:#0F45A3"/></g><g class="sh" style="--d:0.3s"><use href="#shard" transform="translate(840 200) rotate(-24) scale(2.2 2.2)" style="--a:#7FB3FF;--b:#1C63D3"/></g><g class="sh" style="--d:0.45s"><use href="#shard" transform="translate(890 320) rotate(-24) scale(1.5 1.5)" style="--a:#FF2D8A;--b:#D61F72"/></g></svg>
   <div class="wrap">
-    <img class="logo rise" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNzExIiBoZWlnaHQ9IjIzMSIgdmlld0JveD0iMCAwIDcxMSAyMzEiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik0yODMuMjM1IDE3Mi43MzhWNTAuNDU4MkgyOTguMDk3TDM2MC41NTQgMTUxLjI5MkwzNTkuOTkgMTQ2Ljc3N1Y1MC40NTgySDM3MC4zMzZWMTcyLjczOEgzNTcuOTJMMjkyLjgzIDY4LjUxODFIMjkyLjY0MkwyOTMuNTgyIDc0LjM0OTlWMTcyLjczOEgyODMuMjM1Wk00NDkuNDE3IDE3NC42MkM0MzguNTA2IDE3NC42MiA0MjkuMSAxNzIuMTExIDQyMS4xOTkgMTY3LjA5NUM0MTMuNDIzIDE2Mi4wNzggNDA3LjQ2NiAxNTQuODY3IDQwMy4zMjcgMTQ1LjQ2QzM5OS4xODggMTM1LjkyOSAzOTcuMTE5IDEyNC43MDQgMzk3LjExOSAxMTEuNzg2QzM5Ny4xMTkgOTguODY4NiAzOTkuMTg4IDg3LjcwNjYgNDAzLjMyNyA3OC4zMDA1QzQwNy40NjYgNjguNzY4OSA0MTMuNDIzIDYxLjQ5NDggNDIxLjE5OSA1Ni40NzgyQzQyOS4xIDUxLjMzNjEgNDM4LjUwNiA0OC43NjUxIDQ0OS40MTcgNDguNzY1MUM0NjAuMzI4IDQ4Ljc2NTEgNDY5LjczNSA1MS4zMzYxIDQ3Ny42MzYgNTYuNDc4MkM0ODUuNTM3IDYxLjQ5NDggNDkxLjU1NyA2OC43Njg5IDQ5NS42OTYgNzguMzAwNUM0OTkuOTYgODcuNzA2NiA1MDIuMDkyIDk4Ljg2ODYgNTAyLjA5MiAxMTEuNzg2QzUwMi4wOTIgMTI0LjcwNCA0OTkuOTYgMTM1LjkyOSA0OTUuNjk2IDE0NS40NkM0OTEuNTU3IDE1NC44NjcgNDg1LjUzNyAxNjIuMDc4IDQ3Ny42MzYgMTY3LjA5NUM0NjkuNzM1IDE3Mi4xMTEgNDYwLjMyOCAxNzQuNjIgNDQ5LjQxNyAxNzQuNjJaTTQ0OS40MTcgMTY1LjU5QzQ2MS40NTcgMTY1LjU5IDQ3MC42NzUgMTYxLjAxMiA0NzcuMDcxIDE1MS44NTdDNDgzLjU5MyAxNDIuNzAxIDQ4Ni44NTQgMTI5LjM0NSA0ODYuODU0IDExMS43ODZDNDg2Ljg1NCA5NC4zNTM2IDQ4My41OTMgODAuOTk2OSA0NzcuMDcxIDcxLjcxNjFDNDcwLjY3NSA2Mi40MzU0IDQ2MS40NTcgNTcuNzk1IDQ0OS40MTcgNTcuNzk1QzQzNy41MDMgNTcuNzk1IDQyOC4zNDcgNjIuNDM1NCA0MjEuOTUxIDcxLjcxNjFDNDE1LjU1NSA4MC45OTY5IDQxMi4zNTcgOTQuMzUzNiA0MTIuMzU3IDExMS43ODZDNDEyLjM1NyAxMjkuMzQ1IDQxNS40OTIgMTQyLjcwMSA0MjEuNzYzIDE1MS44NTdDNDI4LjE1OSAxNjEuMDEyIDQzNy4zNzcgMTY1LjU5IDQ0OS40MTcgMTY1LjU5Wk01NTEuMTI2IDE3Mi43MzhMNTExLjI0NCA1MC40NTgySDUyNi4xMDVMNTYxLjY2MSAxNjIuMjAzTDU5Ny43OCA1MC40NTgySDYwOC4zMTVMNTY3LjY4MSAxNzIuNzM4SDU1MS4xMjZaTTYwNC42MDYgMTcyLjczOEw2NDUuODA1IDUwLjQ1ODJINjYyLjU0OEw3MDIuOTk0IDE3Mi43MzhINjg4LjEzMkw2NzUuMzQgMTM1LjExNEg2MjcuMzY4TDYxNC41NzYgMTcyLjczOEg2MDQuNjA2Wk02MzAuMDAyIDEyNy40MDFINjcyLjg5NEw2NTEuNjM2IDYxLjM2OTRMNjMwLjAwMiAxMjcuNDAxWiIgZmlsbD0idXJsKCNwYWludDBfbGluZWFyXzRfMTE3KSIvPgo8cGF0aCBkPSJNMzA1Ljg2NCAxOTguMDMyTDI5NS41NjUgMjIzLjMwNkgyOTIuNDk2TDI4Mi4xOTYgMTk4LjAzMkgyODQuOTNDMjg1LjIzNiAxOTguMDMyIDI4NS40ODIgMTk4LjEwOSAyODUuNjcxIDE5OC4yNjJDMjg1Ljg1OSAxOTguNDE1IDI4NiAxOTguNjA5IDI4Ni4wOTQgMTk4Ljg0NEwyOTMuMjE5IDIxNi42NzRDMjkzLjM3MiAyMTcuMDc0IDI5My41MTkgMjE3LjUwOSAyOTMuNjYgMjE3Ljk3OUMyOTMuODEzIDIxOC40NSAyOTMuOTQ4IDIxOC45NDQgMjk0LjA2NiAyMTkuNDYxQzI5NC4xODMgMjE4Ljk0NCAyOTQuMzA3IDIxOC40NSAyOTQuNDM2IDIxNy45NzlDMjk0LjU2NSAyMTcuNTA5IDI5NC43MDYgMjE3LjA3NCAyOTQuODU5IDIxNi42NzRMMzAxLjk2NyAxOTguODQ0QzMwMi4wMzcgMTk4LjY0NCAzMDIuMTczIDE5OC40NjIgMzAyLjM3MiAxOTguMjk3QzMwMi41ODQgMTk4LjEyMSAzMDIuODM3IDE5OC4wMzIgMzAzLjEzMSAxOTguMDMySDMwNS44NjRaTTM1OS43IDIyMC41MTlMMzU5LjY4MyAyMjMuMzA2SDM0NC4xMVYxOTguMDMySDM1OS42ODNWMjAwLjgxOUgzNDcuNTMxVjIwOS4yMTRIMzU3LjM3MlYyMTEuODk1SDM0Ny41MzFWMjIwLjUxOUgzNTkuN1pNNDE5Ljg2NCAxOTguMDMyVjIyMy4zMDZINDE4LjE1M0M0MTcuODgzIDIyMy4zMDYgNDE3LjY1MyAyMjMuMjU5IDQxNy40NjUgMjIzLjE2NUM0MTcuMjg5IDIyMy4wNzEgNDE3LjExMyAyMjIuOTEyIDQxNi45MzYgMjIyLjY4OEw0MDIuMzE1IDIwMy42NDFDNDAyLjMzOSAyMDMuOTM1IDQwMi4zNTcgMjA0LjIyMyA0MDIuMzY4IDIwNC41MDVDNDAyLjM4IDIwNC43ODcgNDAyLjM4NiAyMDUuMDUyIDQwMi4zODYgMjA1LjI5OVYyMjMuMzA2SDM5OS4zODhWMTk4LjAzMkg0MDEuMTUxQzQwMS4zMDQgMTk4LjAzMiA0MDEuNDM0IDE5OC4wNDQgNDAxLjUzOSAxOTguMDY4QzQwMS42NDUgMTk4LjA4IDQwMS43MzkgMTk4LjEwOSA0MDEuODIyIDE5OC4xNTZDNDAxLjkwNCAxOTguMTkxIDQwMS45ODYgMTk4LjI1IDQwMi4wNjkgMTk4LjMzMkM0MDIuMTUxIDE5OC40MDMgNDAyLjIzOSAxOTguNDk3IDQwMi4zMzMgMTk4LjYxNEw0MTYuOTU0IDIxNy42NDRDNDE2LjkzIDIxNy4zMzkgNDE2LjkwNyAyMTcuMDQ1IDQxNi44ODMgMjE2Ljc2M0M0MTYuODcxIDIxNi40NjkgNDE2Ljg2NiAyMTYuMTkyIDQxNi44NjYgMjE1LjkzNFYxOTguMDMySDQxOS44NjRaTTQ3OC4zMzUgMjAwLjkwN0g0NzAuMTUyVjIyMy4zMDZINDY2Ljc0OFYyMDAuOTA3SDQ1OC41NDdWMTk4LjAzMkg0NzguMzM1VjIwMC45MDdaTTUyNi43NTkgMjIwLjU5QzUyNy44MDUgMjIwLjU5IDUyOC43NCAyMjAuNDEzIDUyOS41NjMgMjIwLjA2MUM1MzAuMzg2IDIxOS43MDggNTMxLjA4IDIxOS4yMTQgNTMxLjY0NCAyMTguNTc5QzUzMi4yMiAyMTcuOTQ0IDUzMi42NTUgMjE3LjE4NiA1MzIuOTQ5IDIxNi4zMDRDNTMzLjI1NSAyMTUuNDIyIDUzMy40MDggMjE0LjQ1MiA1MzMuNDA4IDIxMy4zOTRWMTk4LjAzMkg1MzYuODExVjIxMy4zOTRDNTM2LjgxMSAyMTQuODUyIDUzNi41NzYgMjE2LjIwNCA1MzYuMTA2IDIxNy40NUM1MzUuNjQ3IDIxOC42OTcgNTM0Ljk4MyAyMTkuNzc4IDUzNC4xMTMgMjIwLjY5NUM1MzMuMjU1IDIyMS42MDEgNTMyLjIwMiAyMjIuMzEyIDUzMC45NTYgMjIyLjgyOUM1MjkuNzEgMjIzLjM0NyA1MjguMzExIDIyMy42MDUgNTI2Ljc1OSAyMjMuNjA1QzUyNS4yMDcgMjIzLjYwNSA1MjMuODA3IDIyMy4zNDcgNTIyLjU2MSAyMjIuODI5QzUyMS4zMTUgMjIyLjMxMiA1MjAuMjU3IDIyMS42MDEgNTE5LjM4NyAyMjAuNjk1QzUxOC41MTYgMjE5Ljc3OCA1MTcuODQ2IDIxOC42OTcgNTE3LjM3NiAyMTcuNDVDNTE2LjkxNyAyMTYuMjA0IDUxNi42ODggMjE0Ljg1MiA1MTYuNjg4IDIxMy4zOTRWMTk4LjAzMkg1MjAuMDkyVjIxMy4zNzZDNTIwLjA5MiAyMTQuNDM0IDUyMC4yMzkgMjE1LjQwNCA1MjAuNTMzIDIxNi4yODZDNTIwLjgzOSAyMTcuMTY4IDUyMS4yNzQgMjE3LjkyNyA1MjEuODM4IDIxOC41NjFDNTIyLjQxNCAyMTkuMTk2IDUyMy4xMTQgMjE5LjY5NiA1MjMuOTM3IDIyMC4wNjFDNTI0Ljc3MiAyMjAuNDEzIDUyNS43MTIgMjIwLjU5IDUyNi43NTkgMjIwLjU5Wk01ODQuODY2IDIxMC4yNzJDNTg1Ljg1MyAyMTAuMjcyIDU4Ni43MjQgMjEwLjE1NSA1ODcuNDc2IDIwOS45MkM1ODguMjQgMjA5LjY3MyA1ODguODc1IDIwOS4zMzIgNTg5LjM4MSAyMDguODk3QzU4OS44OTggMjA4LjQ1IDU5MC4yODYgMjA3LjkyMSA1OTAuNTQ1IDIwNy4zMDlDNTkwLjgwMyAyMDYuNjk4IDU5MC45MzMgMjA2LjAyMiA1OTAuOTMzIDIwNS4yODFDNTkwLjkzMyAyMDMuNzc2IDU5MC40MzkgMjAyLjY0MiA1ODkuNDUxIDIwMS44NzdDNTg4LjQ2NCAyMDEuMTEzIDU4Ni45ODIgMjAwLjczMSA1ODUuMDA3IDIwMC43MzFINTgxLjI2OFYyMTAuMjcySDU4NC44NjZaTTU5Ni41NDEgMjIzLjMwNkg1OTMuNTA4QzU5Mi44ODUgMjIzLjMwNiA1OTIuNDI2IDIyMy4wNjUgNTkyLjEzMiAyMjIuNTgzTDU4NS41NzEgMjEzLjU1M0M1ODUuMzcxIDIxMy4yNyA1ODUuMTU0IDIxMy4wNzEgNTg0LjkxOSAyMTIuOTUzQzU4NC42OTUgMjEyLjgyNCA1ODQuMzQzIDIxMi43NTkgNTgzLjg2MSAyMTIuNzU5SDU4MS4yNjhWMjIzLjMwNkg1NzcuODY0VjE5OC4wMzJINTg1LjAwN0M1ODYuNjA2IDE5OC4wMzIgNTg3Ljk4NyAxOTguMTk3IDU4OS4xNTIgMTk4LjUyNkM1OTAuMzE2IDE5OC44NDQgNTkxLjI3NCAxOTkuMzA4IDU5Mi4wMjYgMTk5LjkyQzU5Mi43OTEgMjAwLjUzMSA1OTMuMzU1IDIwMS4yNzIgNTkzLjcxOSAyMDIuMTQyQzU5NC4wODQgMjAzIDU5NC4yNjYgMjAzLjk2NCA1OTQuMjY2IDIwNS4wMzRDNTk0LjI2NiAyMDUuOTI4IDU5NC4xMjUgMjA2Ljc2MyA1OTMuODQzIDIwNy41MzlDNTkzLjU2MSAyMDguMzE1IDU5My4xNDkgMjA5LjAxNCA1OTIuNjA4IDIwOS42MzdDNTkyLjA3OSAyMTAuMjQ5IDU5MS40MjcgMjEwLjc3MiA1OTAuNjUxIDIxMS4yMDdDNTg5Ljg4NiAyMTEuNjQyIDU4OS4wMTYgMjExLjk3MSA1ODguMDQgMjEyLjE5NUM1ODguNDc1IDIxMi40NDIgNTg4Ljg1MiAyMTIuOCA1ODkuMTY5IDIxMy4yN0w1OTYuNTQxIDIyMy4zMDZaTTY1MC40OSAyMjAuNTE5TDY1MC40NzIgMjIzLjMwNkg2MzQuODk5VjE5OC4wMzJINjUwLjQ3MlYyMDAuODE5SDYzOC4zMjFWMjA5LjIxNEg2NDguMTYyVjIxMS44OTVINjM4LjMyMVYyMjAuNTE5SDY1MC40OVpNNzAzLjEwNSAyMDEuOTgzQzcwMi45OTkgMjAyLjE1OSA3MDIuODgxIDIwMi4yOTUgNzAyLjc1MiAyMDIuMzg5QzcwMi42MzUgMjAyLjQ3MSA3MDIuNDg4IDIwMi41MTIgNzAyLjMxMSAyMDIuNTEyQzcwMi4xMTEgMjAyLjUxMiA3MDEuODc2IDIwMi40MTIgNzAxLjYwNiAyMDIuMjEyQzcwMS4zMzUgMjAyLjAxMiA3MDAuOTk0IDIwMS43OTUgNzAwLjU4MyAyMDEuNTZDNzAwLjE4MyAyMDEuMzEzIDY5OS42OTUgMjAxLjA4OSA2OTkuMTE5IDIwMC44OUM2OTguNTU1IDIwMC42OSA2OTcuODY3IDIwMC41OSA2OTcuMDU1IDIwMC41OUM2OTYuMjkxIDIwMC41OSA2OTUuNjE1IDIwMC42OTYgNjk1LjAyNyAyMDAuOTA3QzY5NC40NTEgMjAxLjEwNyA2OTMuOTYzIDIwMS4zODMgNjkzLjU2MyAyMDEuNzM2QzY5My4xNzUgMjAyLjA4OSA2OTIuODgyIDIwMi41MDYgNjkyLjY4MiAyMDIuOTg4QzY5Mi40ODIgMjAzLjQ1OSA2OTIuMzgyIDIwMy45NyA2OTIuMzgyIDIwNC41MjNDNjkyLjM4MiAyMDUuMjI4IDY5Mi41NTIgMjA1LjgxNiA2OTIuODkzIDIwNi4yODZDNjkzLjI0NiAyMDYuNzQ1IDY5My43MDUgMjA3LjEzOSA2OTQuMjY5IDIwNy40NjhDNjk0Ljg0NSAyMDcuNzk3IDY5NS40OTIgMjA4LjA4NSA2OTYuMjA5IDIwOC4zMzJDNjk2LjkzOCAyMDguNTY3IDY5Ny42NzkgMjA4LjgxNCA2OTguNDMxIDIwOS4wNzNDNjk5LjE5NSAyMDkuMzMyIDY5OS45MzYgMjA5LjYyNiA3MDAuNjUzIDIwOS45NTVDNzAxLjM4MiAyMTAuMjcyIDcwMi4wMjkgMjEwLjY3OCA3MDIuNTkzIDIxMS4xNzJDNzAzLjE2OSAyMTEuNjY2IDcwMy42MjggMjEyLjI3MSA3MDMuOTY5IDIxMi45ODhDNzA0LjMyMiAyMTMuNzA2IDcwNC40OTggMjE0LjU4NyA3MDQuNDk4IDIxNS42MzRDNzA0LjQ5OCAyMTYuNzM5IDcwNC4zMSAyMTcuNzggNzAzLjkzNCAyMTguNzU1QzcwMy41NTcgMjE5LjcyIDcwMy4wMDUgMjIwLjU2IDcwMi4yNzYgMjIxLjI3N0M3MDEuNTU5IDIyMS45OTUgNzAwLjY3MSAyMjIuNTU5IDY5OS42MTMgMjIyLjk3MUM2OTguNTY2IDIyMy4zODIgNjk3LjM3MyAyMjMuNTg4IDY5Ni4wMzMgMjIzLjU4OEM2OTQuMzg2IDIyMy41ODggNjkyLjg5MyAyMjMuMjk0IDY5MS41NTMgMjIyLjcwNkM2OTAuMjEyIDIyMi4xMDYgNjg5LjA2NiAyMjEuMzAxIDY4OC4xMTQgMjIwLjI5TDY4OS4xMDEgMjE4LjY2N0M2ODkuMTk1IDIxOC41MzggNjg5LjMwNyAyMTguNDMyIDY4OS40MzYgMjE4LjM1QzY4OS41NzggMjE4LjI1NiA2ODkuNzMgMjE4LjIwOSA2ODkuODk1IDIxOC4yMDlDNjkwLjA0OCAyMTguMjA5IDY5MC4yMTggMjE4LjI3MyA2OTAuNDA2IDIxOC40MDNDNjkwLjYwNiAyMTguNTIgNjkwLjgzIDIxOC42NzMgNjkxLjA3NyAyMTguODYxQzY5MS4zMjQgMjE5LjA0OSA2OTEuNjA2IDIxOS4yNTUgNjkxLjkyMyAyMTkuNDc5QzY5Mi4yNDEgMjE5LjcwMiA2OTIuNTk5IDIxOS45MDggNjkyLjk5OSAyMjAuMDk2QzY5My40MTEgMjIwLjI4NCA2OTMuODc1IDIyMC40NDMgNjk0LjM5MiAyMjAuNTcyQzY5NC45MSAyMjAuNjkgNjk1LjQ5MiAyMjAuNzQ4IDY5Ni4xMzggMjIwLjc0OEM2OTYuOTUgMjIwLjc0OCA2OTcuNjczIDIyMC42MzcgNjk4LjMwOCAyMjAuNDEzQzY5OC45NDMgMjIwLjE5IDY5OS40NzggMjE5Ljg3OCA2OTkuOTEzIDIxOS40NzlDNzAwLjM1OSAyMTkuMDY3IDcwMC43IDIxOC41NzkgNzAwLjkzNiAyMTguMDE1QzcwMS4xNzEgMjE3LjQ1IDcwMS4yODggMjE2LjgyMSA3MDEuMjg4IDIxNi4xMjhDNzAxLjI4OCAyMTUuMzYzIDcwMS4xMTIgMjE0Ljc0IDcwMC43NTkgMjE0LjI1OEM3MDAuNDE4IDIxMy43NjQgNjk5Ljk2NiAyMTMuMzUzIDY5OS40MDEgMjEzLjAyNEM2OTguODM3IDIxMi42OTQgNjk4LjE5IDIxMi40MTggNjk3LjQ2MSAyMTIuMTk1QzY5Ni43MzIgMjExLjk1OSA2OTUuOTkxIDIxMS43MjQgNjk1LjIzOSAyMTEuNDg5QzY5NC40ODYgMjExLjI0MiA2OTMuNzQ2IDIxMC45NiA2OTMuMDE3IDIxMC42NDNDNjkyLjI4OCAyMTAuMzI1IDY5MS42NDEgMjA5LjkxNCA2OTEuMDc3IDIwOS40MDhDNjkwLjUxMiAyMDguOTAyIDY5MC4wNTQgMjA4LjI3MyA2ODkuNzAxIDIwNy41MjFDNjg5LjM2IDIwNi43NTcgNjg5LjE5IDIwNS44MTYgNjg5LjE5IDIwNC42OTlDNjg5LjE5IDIwMy44MDYgNjg5LjM2IDIwMi45NDEgNjg5LjcwMSAyMDIuMTA3QzY5MC4wNTQgMjAxLjI3MiA2OTAuNTU5IDIwMC41MzEgNjkxLjIxOCAxOTkuODg0QzY5MS44ODggMTk5LjIzOCA2OTIuNzA1IDE5OC43MiA2OTMuNjY5IDE5OC4zMzJDNjk0LjY0NSAxOTcuOTQ0IDY5NS43NjIgMTk3Ljc1IDY5Ny4wMiAxOTcuNzVDNjk4LjQzMSAxOTcuNzUgNjk5LjcxMyAxOTcuOTc0IDcwMC44NjUgMTk4LjQyQzcwMi4wMjkgMTk4Ljg2NyA3MDMuMDUyIDE5OS41MTQgNzAzLjkzNCAyMDAuMzYxTDcwMy4xMDUgMjAxLjk4M1oiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0xODcuMjMyIDIyNy4yNDVMMTA4LjcxNSAxNjguMzU4TDE1Ni4yNzggMTMyLjg3NEwxODcuMjMyIDIyNy4yNDVaIiBmaWxsPSJ1cmwoI3BhaW50MV9saW5lYXJfNF8xMTcpIi8+CjxwYXRoIGQ9Ik0xODcuMjMyIDIyNy4yNDVMMTA4LjcxNSAxNjguMzU4TDEzMi4xMTkgMTUwLjk5M0wxODcuMjMyIDIyNy4yNDVaIiBmaWxsPSJ1cmwoI3BhaW50Ml9saW5lYXJfNF8xMTcpIi8+CjxwYXRoIGQ9Ik0xOTYuMjkxIDkwLjU5NjFDMTI2LjIzIDEwOC4xMTEgNDAuMjY0OSAxNjQuODM0IDYuMDM5NzMgMTkxLjAwN0M4MC4zMjg1IDE0OC4xMjUgMTIwLjA0IDEzNC44ODcgMTMwLjYwOSAxMzMuNjI5QzEwNy42NTggMTQyLjY4OSA3MS43MjE4IDE2NC4wOCA1Ni42MjI1IDE3My42NDJMMzQuNzI4NSAyMjhDNDIuNTgwMSAyMjIuNTY0IDg5LjMzNzcgMTg4LjQ5IDExMS43MzUgMTcyLjEzMkwxNTkuMjk4IDEzNy40MDRDMTczLjE4OSAxMzEuMzY0IDIxMC4zODQgMTAzLjY4MiAyMjcuMjQ1IDkwLjU5NjFIMTk2LjI5MVoiIGZpbGw9InVybCgjcGFpbnQzX2xpbmVhcl80XzExNykiLz4KPHBhdGggZD0iTTM0LjcyODUgMjI4QzQ3LjQxMTkgMjA1LjA0OSAxMDIuOTI3IDE1Ni4wMjcgMTI5LjA5OSAxMzQuMzg0QzExMy4zOTYgMTM4LjAwOCA3NC4yMzg0IDE2Mi4wNjYgNTYuNjIyNSAxNzMuNjQyTDM0LjcyODUgMjI4WiIgZmlsbD0idXJsKCNwYWludDRfbGluZWFyXzRfMTE3KSIvPgo8cGF0aCBkPSJNMTgzLjQ1NyA5MC41OTYxQzgzLjE5NzMgMTIzLjgxNSAyMy40MDQgMTcxLjM3OCA2LjAzOTczIDE5MS4wMDdDMzAuOTUzNiAxNzEuMzc4IDg1LjMxMTMgMTQyLjY4OSAxMTAuMjI1IDEzNS4xMzlDMTM1LjEzOSAxMjcuNTg5IDEzOC4xNTkgMTI1LjMyNSAxNjEuNTYzIDExNy4wMkMxODAuMjg2IDExMC4zNzYgMjEzLjY1NiA5Ni42MzU4IDIyOCA5MC41OTYxSDE4My40NTdaIiBmaWxsPSJ1cmwoI3BhaW50NV9saW5lYXJfNF8xMTcpIi8+CjxwYXRoIGQ9Ik01Ny4zNzc1IDEzMi44NzRMNDYuODA3OSAxNDkuNDgzQzg5LjY5MDEgMTE5Ljg4OSAxNDYuNzE1IDk4LjM5NzQgMTY5Ljg2OCA5MS4zNTFIMTM5LjY2OUwxMTMuMjQ1IDBMODIuMjkxNCA5MS4zNTFIMEw1Ny4zNzc1IDEzMi44NzRaIiBmaWxsPSJ1cmwoI3BhaW50Nl9yYWRpYWxfNF8xMTcpIi8+CjxwYXRoIGQ9Ik0xMzYuNjQ5IDgwLjc4MTVMMTA4LjcxNSA5OC4xNDU3TDExMy4yNDUgMEwxMzYuNjQ5IDgwLjc4MTVaIiBmaWxsPSJ1cmwoI3BhaW50N19saW5lYXJfNF8xMTcpIi8+CjxwYXRoIGQ9Ik03NS40OTY3IDExNy4wMkwwIDkxLjM1MTFMNTguMTMyNSAxMzIuODc0QzY1LjM4MDEgMTI1LjAyMyA3Mi43Mjg1IDExOS4wMzMgNzUuNDk2NyAxMTcuMDJaIiBmaWxsPSIjRUVFRUVFIi8+CjxwYXRoIGQ9Ik0xMDguNzE1IDk4LjE0NTdMODIuMjkxNCA5MS4zNTFMMTEzLjI0NSAwTDEwOC43MTUgOTguMTQ1N1oiIGZpbGw9IiNFRUVFRUUiLz4KPHBhdGggZD0iTTEwOS40NyA5OC4xNDU2QzY4LjQgMTE1LjY2MSA1MS4wODYxIDEzOS42NjkgNDcuNTYyOSAxNDkuNDgzQzgzLjE5NzMgMTI0LjExNiAxMzAuODYxIDEwNC42ODkgMTUwLjIzOCA5OC4xNDU2SDEwOS40N1oiIGZpbGw9IiNCRkJGQkYiLz4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQwX2xpbmVhcl80XzExNyIgeDE9IjQ4Ni4zNzYiIHkxPSIyMS43MzgzIiB4Mj0iNDg2LjM3NiIgeTI9IjE4Mi40MjciIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0id2hpdGUiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjREZERkRGIi8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQxX2xpbmVhcl80XzExNyIgeDE9IjEzMC42MDkiIHkxPSIxNDkuNDg0IiB4Mj0iMTk0LjAyNiIgeTI9IjIyOCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjQjZCN0JEIi8+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0VBRUFFRSIvPgo8L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50Ml9saW5lYXJfNF8xMTciIHgxPSIxMjYuMDc5IiB5MT0iMTYwLjA1MyIgeDI9IjE4MC40MzciIHkyPSIyMjUuNzM1IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiNENUQ1RDYiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjN0M4MThCIi8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQzX2xpbmVhcl80XzExNyIgeDE9IjE4MS45NDciIHkxPSI4Ni4wNjYzIiB4Mj0iNTEuMzM3NyIgeTI9IjIxMy42NTYiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iI0MwQzJDOCIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM3RTgwODciLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDRfbGluZWFyXzRfMTE3IiB4MT0iMTE1LjUxIiB5MT0iMTQzLjQ0NCIgeDI9IjIxLjEzOTEiIHkyPSIyMDYuMTA2IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiNFRkVGRjEiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjQjlCREM4Ii8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQ1X2xpbmVhcl80XzExNyIgeDE9IjE2LjYwOTMiIHkxPSIxODEuOTQ3IiB4Mj0iMjAzLjA4NiIgeTI9IjkwLjU5NjEiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iI0U0RTNERiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNGNkY3RjgiLz4KPC9saW5lYXJHcmFkaWVudD4KPHJhZGlhbEdyYWRpZW50IGlkPSJwYWludDZfcmFkaWFsXzRfMTE3IiBjeD0iMCIgY3k9IjAiIHI9IjEiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDg0LjkzMzggNzQuNzQxNykgcm90YXRlKDkwKSBzY2FsZSg3NC43NDE3IDg0LjkzMzgpIj4KPHN0b3Agc3RvcC1jb2xvcj0iI0Q2RDZENiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNFREVERUQiLz4KPC9yYWRpYWxHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDdfbGluZWFyXzRfMTE3IiB4MT0iMTIyLjY4MiIgeTE9IjAiIHgyPSIxMjIuNjgyIiB5Mj0iOTguMTQ1NyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjRUFFQUVBIi8+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0I5QjlCOSIvPgo8L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM+Cjwvc3ZnPgo=" alt="Nova Ventures">
     <div class="body">
       <p class="eyebrow rise" style="--d:.1s">Brand Guidelines</p>
       <h1 class="rise" style="margin-top:16px;--d:.18s">Business<em>beyond borders.</em></h1>
       <p class="lede rise" style="--d:.3s">The rules, assets and language that keep Nova Ventures clear, consistent and recognisable everywhere we appear.</p>
-      <div class="btns rise" style="margin-top:30px;--d:.4s"><a class="btn solid" href="#downloads"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg>Download logos</a><a class="btn ghost" href="#foundation">Start reading</a></div>
+      <div class="btns rise" style="margin-top:30px;--d:.4s"><a class="btn solid" href="#downloads"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg>Download logos</a></div>
     </div>
     <div class="meta rise" style="--d:.5s">
       <div><b>Client</b>Nova Ventures, UAE</div>
@@ -696,10 +745,11 @@ svg.nf { display: block; }
       <li><a href="#type"><span>04</span>Typography<small>Arsenal and Lato, scale and hierarchy</small></a></li>
       <li><a href="#gradient"><span>05</span>Depth &amp; surfaces<small>Flat surfaces, gradients, shadows and glass</small></a></li>
       <li><a href="#graphics"><span>06</span>Brand graphics<small>The Shard System and how to use it</small></a></li>
-      <li><a href="#creative"><span>07</span>Creative direction<small>Ideas and social</small></a></li>
-      <li><a href="#photo"><span>08</span>Photography<small>Subjects, light, people and places</small></a></li>
-      <li><a href="#voice"><span>09</span>Voice &amp; messaging<small>How Nova Ventures sounds and writes</small></a></li>
-      <li><a href="#ai-tools"><span>10</span>AI tools<small>Assemble from real files, generate only photos</small></a></li>
+      <li><a href="#composition"><span>07</span>Composition<small>Less is more: space, hierarchy, one mark</small></a></li>
+      <li><a href="#creative"><span>08</span>Creative direction<small>Ideas and social</small></a></li>
+      <li><a href="#photo"><span>09</span>Photography<small>Subjects, light, people and places</small></a></li>
+      <li><a href="#voice"><span>10</span>Voice &amp; messaging<small>How Nova Ventures sounds and writes</small></a></li>
+      <li><a href="#ai-tools"><span>11</span>AI tools<small>Assemble from real files, generate only photos</small></a></li>
     </ol>
   </div>
 </section>
@@ -764,12 +814,12 @@ svg.nf { display: block; }
     </div>
 
     <div class="block">
-      <div class="block-head"><p class="eyebrow">Target audience</p><h3>Who we serve</h3><p>Four audiences, one voice. We adapt the information to each audience, never the personality.</p></div>
+      <div class="block-head"><p class="eyebrow">Target audience</p><h3>Who we serve</h3><p>Four audiences, one voice. We adapt the information to each audience, never the personality. The photos are AI-generated samples, not real clients.</p></div>
       <div class="grid g4">
-        <div class="persona"><span class="ph-wrap"><img src="images/persona-entrepreneur.jpg" alt="Young entrepreneur in a navy suit by an office window" loading="lazy" style="object-position:50% 22%"><span class="ph-tag">Placeholder</span></span><h4>Entrepreneurs</h4><p>Individuals starting their first business in the UAE. They need to understand the process.</p><q>A clear and simple path to starting your business in the UAE.</q></div>
-        <div class="persona"><span class="ph-wrap"><img src="images/persona-business-owner.jpg" alt="Business owner at her desk in a Dubai office" loading="lazy" style="object-position:50% 25%"><span class="ph-tag">Placeholder</span></span><h4>Business owners</h4><p>Established businesses expanding or relocating to the UAE. They value efficiency and continuity.</p><q>Practical support for expansion, new licences and ongoing operations.</q></div>
-        <div class="persona"><span class="ph-wrap"><img src="images/persona-investor.jpg" alt="Emirati investor in a modern office lobby" loading="lazy" style="object-position:50% 18%"><span class="ph-tag">Placeholder</span></span><h4>Investors</h4><p>International investors exploring opportunities in the UAE. They need to make informed decisions.</p><q>Reliable information and expert guidance for informed decisions.</q></div>
-        <div class="persona"><span class="ph-wrap"><img src="images/persona-channel-partner.jpg" alt="Consultant explaining a document to a client" loading="lazy" style="object-position:50% 30%"><span class="ph-tag">Placeholder</span></span><h4>Channel partners</h4><p>Consultants and partners who refer clients and work with us. They need reliable coordination.</p><q>A dependable partner to support your clients.</q></div>
+        <div class="persona"><span class="ph-wrap"><img src="images/persona-entrepreneur.jpg" alt="Young entrepreneur in a navy suit by an office window" loading="lazy" style="object-position:50% 22%"></span><h4>Entrepreneurs</h4><p>Individuals starting their first business in the UAE. They need to understand the process.</p><q>A clear and simple path to starting your business in the UAE.</q></div>
+        <div class="persona"><span class="ph-wrap"><img src="images/persona-business-owner.jpg" alt="Business owner at her desk in a Dubai office" loading="lazy" style="object-position:50% 25%"></span><h4>Business owners</h4><p>Established businesses expanding or relocating to the UAE. They value efficiency and continuity.</p><q>Practical support for expansion, new licences and ongoing operations.</q></div>
+        <div class="persona"><span class="ph-wrap"><img src="images/persona-investor.jpg" alt="Emirati investor in a modern office lobby" loading="lazy" style="object-position:50% 18%"></span><h4>Investors</h4><p>International investors exploring opportunities in the UAE. They need to make informed decisions.</p><q>Reliable information and expert guidance for informed decisions.</q></div>
+        <div class="persona"><span class="ph-wrap"><img src="images/persona-channel-partner.jpg" alt="Consultant explaining a document to a client" loading="lazy" style="object-position:50% 30%"></span><h4>Channel partners</h4><p>Consultants and partners who refer clients and work with us. They need reliable coordination.</p><q>A dependable partner to support your clients.</q></div>
       </div>
     </div>
 
@@ -872,6 +922,7 @@ svg.nf { display: block; }
             <div class="row"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTUxIiBoZWlnaHQ9IjE1MSIgdmlld0JveD0iMCAwIDE1MSAxNTEiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik0xMjQgMTUwLjVMNzIgMTExLjVMMTAzLjUgODhMMTI0IDE1MC41WiIgZmlsbD0idXJsKCNwYWludDBfbGluZWFyXzFfMjEpIi8+CjxwYXRoIGQ9Ik0xMjQgMTUwLjVMNzIgMTExLjVMODcuNSAxMDBMMTI0IDE1MC41WiIgZmlsbD0idXJsKCNwYWludDFfbGluZWFyXzFfMjEpIi8+CjxwYXRoIGQ9Ik0xMzAgNjBDODMuNiA3MS42IDI2LjY2NjcgMTA5LjE2NyA0IDEyNi41QzUzLjIgOTguMSA3OS41IDg5LjMzMzMgODYuNSA4OC41QzcxLjMgOTQuNSA0Ny41IDEwOC42NjcgMzcuNSAxMTVMMjMgMTUxQzI4LjIgMTQ3LjQgNTkuMTY2NyAxMjQuODMzIDc0IDExNEwxMDUuNSA5MUMxMTQuNyA4NyAxMzkuMzMzIDY4LjY2NjcgMTUwLjUgNjBIMTMwWiIgZmlsbD0idXJsKCNwYWludDJfbGluZWFyXzFfMjEpIi8+CjxwYXRoIGQ9Ik0yMyAxNTFDMzEuNCAxMzUuOCA2OC4xNjY3IDEwMy4zMzMgODUuNSA4OUM3NS4xIDkxLjQgNDkuMTY2NyAxMDcuMzMzIDM3LjUgMTE1TDIzIDE1MVoiIGZpbGw9InVybCgjcGFpbnQzX2xpbmVhcl8xXzIxKSIvPgo8cGF0aCBkPSJNMTIxLjUgNjBDNTUuMSA4MiAxNS41IDExMy41IDQgMTI2LjVDMjAuNSAxMTMuNSA1Ni41IDk0LjUgNzMgODkuNUM4OS41IDg0LjUgOTEuNSA4MyAxMDcgNzcuNUMxMTkuNCA3My4xIDE0MS41IDY0IDE1MSA2MEgxMjEuNVoiIGZpbGw9InVybCgjcGFpbnQ0X2xpbmVhcl8xXzIxKSIvPgo8cGF0aCBkPSJNMzggODhMMzEgOTlDNTkuNCA3OS40IDk3LjE2NjcgNjUuMTY2NyAxMTIuNSA2MC41SDkyLjVMNzUgMEw1NC41IDYwLjVIMEwzOCA4OFoiIGZpbGw9InVybCgjcGFpbnQ1X3JhZGlhbF8xXzIxKSIvPgo8cGF0aCBkPSJNOTAuNSA1My41TDcyIDY1TDc1IDBMOTAuNSA1My41WiIgZmlsbD0idXJsKCNwYWludDZfbGluZWFyXzFfMjEpIi8+CjxwYXRoIGQ9Ik01MCA3Ny41TDAgNjAuNUwzOC41IDg4QzQzLjMgODIuOCA0OC4xNjY3IDc4LjgzMzMgNTAgNzcuNVoiIGZpbGw9IiMxQzYzRDMiLz4KPHBhdGggZD0iTTcyIDY1TDU0LjUgNjAuNUw3NSAwTDcyIDY1WiIgZmlsbD0iIzFDNjNEMyIvPgo8cGF0aCBkPSJNNzIuNSA2NUM0NS4zIDc2LjYgMzMuODMzMyA5Mi41IDMxLjUgOTlDNTUuMSA4Mi4yIDg2LjY2NjcgNjkuMzMzMyA5OS41IDY1SDcyLjVaIiBmaWxsPSIjMEY0NUEzIi8+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50MF9saW5lYXJfMV8yMSIgeDE9Ijg2LjUiIHkxPSI5OSIgeDI9IjEyOC41IiB5Mj0iMTUxIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiNCNkI3QkQiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRUFFQUVFIi8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQxX2xpbmVhcl8xXzIxIiB4MT0iODMuNSIgeTE9IjEwNiIgeDI9IjExOS41IiB5Mj0iMTQ5LjUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iI0Q1RDVENiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM3QzgxOEIiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDJfbGluZWFyXzFfMjEiIHgxPSIxMjAuNSIgeTE9IjU3IiB4Mj0iMzQiIHkyPSIxNDEuNSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjQzBDMkM4Ii8+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzdFODA4NyIvPgo8L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50M19saW5lYXJfMV8yMSIgeDE9Ijc2LjUiIHkxPSI5NSIgeDI9IjE0IiB5Mj0iMTM2LjUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iI0VGRUZGMSIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNCOUJEQzgiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDRfbGluZWFyXzFfMjEiIHgxPSIxMSIgeTE9IjEyMC41IiB4Mj0iMTM0LjUiIHkyPSI2MCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjRTRFM0RGIi8+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0Y2RjdGOCIvPgo8L2xpbmVhckdyYWRpZW50Pgo8cmFkaWFsR3JhZGllbnQgaWQ9InBhaW50NV9yYWRpYWxfMV8yMSIgY3g9IjAiIGN5PSIwIiByPSIxIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSg1Ni4yNSA0OS41KSByb3RhdGUoOTApIHNjYWxlKDQ5LjUgNTYuMjUpIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzFGNkREQSIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzMDlCRTUiLz4KPC9yYWRpYWxHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDZfbGluZWFyXzFfMjEiIHgxPSI4MS4yNSIgeTE9IjAiIHgyPSI4MS4yNSIgeTI9IjY1IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiMyQTkzRUQiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTk1QUMyIi8+CjwvbGluZWFyR3JhZGllbnQ+CjwvZGVmcz4KPC9zdmc+Cg==" alt=""><b>Symbol</b><span class="spec tnum">Print 8 mm · Screen 48 px</span></div>
           </div>
           <p class="note">Set so that “VENTURES” and the silver sweep stay readable. Below these sizes, use the symbol alone; for favicons and app icons use the prepared icon set. Confirm print sizes with a proof.</p>
+          <p class="note"><b>In creatives:</b> around 5% of the canvas width (about 54 px on a 1080 px post) as a guide, not a hard limit, in a corner or along an edge. Larger only if it needs to read, never competing with the headline. On posters and social stills use the symbol alone or the wordmark alone, never a full lockup.</p>
         </div>
       </div>
     </div>
@@ -912,7 +963,7 @@ svg.nf { display: block; }
         <div class="dl-group"><p class="eyebrow">Horizontal</p><table class="dl"><tbody><tr><td class="dl-prev"><div style="background:#FFFFFF"><img src="Nova%20Ventures%20Logo%20Package/01%20Horizontal/SVG/NovaVentures_Horizontal_FullColour.svg" alt="" loading="lazy"></div></td><td class="dl-name"><b>Full colour</b><span>White and light backgrounds. The default.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/01%20Horizontal/SVG/NovaVentures_Horizontal_FullColour.svg" download="NovaVentures_Horizontal_FullColour.svg" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>SVG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/01%20Horizontal/PNG/NovaVentures_Horizontal_FullColour.png" download="NovaVentures_Horizontal_FullColour.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/01%20Horizontal/PDF/NovaVentures_Horizontal_FullColour.pdf" download="NovaVentures_Horizontal_FullColour.pdf" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PDF</span></a></td></tr><tr><td class="dl-prev"><div style="background:#0B1B35"><img src="Nova%20Ventures%20Logo%20Package/01%20Horizontal/SVG/NovaVentures_Horizontal_Reversed.svg" alt="" loading="lazy"></div></td><td class="dl-name"><b>Reversed</b><span>Navy, Midnight and dark backgrounds.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/01%20Horizontal/SVG/NovaVentures_Horizontal_Reversed.svg" download="NovaVentures_Horizontal_Reversed.svg" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>SVG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/01%20Horizontal/PNG/NovaVentures_Horizontal_Reversed.png" download="NovaVentures_Horizontal_Reversed.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/01%20Horizontal/PDF/NovaVentures_Horizontal_Reversed.pdf" download="NovaVentures_Horizontal_Reversed.pdf" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PDF</span></a></td></tr><tr><td class="dl-prev"><div style="background:#F3F5F8"><img src="Nova%20Ventures%20Logo%20Package/01%20Horizontal/SVG/NovaVentures_Horizontal_MonoBlack.svg" alt="" loading="lazy"></div></td><td class="dl-name"><b>Mono black</b><span>Single-colour print, grey backgrounds.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/01%20Horizontal/SVG/NovaVentures_Horizontal_MonoBlack.svg" download="NovaVentures_Horizontal_MonoBlack.svg" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>SVG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/01%20Horizontal/PNG/NovaVentures_Horizontal_MonoBlack.png" download="NovaVentures_Horizontal_MonoBlack.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/01%20Horizontal/PDF/NovaVentures_Horizontal_MonoBlack.pdf" download="NovaVentures_Horizontal_MonoBlack.pdf" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PDF</span></a></td></tr><tr><td class="dl-prev"><div style="background:#1C63D3"><img src="Nova%20Ventures%20Logo%20Package/01%20Horizontal/SVG/NovaVentures_Horizontal_MonoWhite.svg" alt="" loading="lazy"></div></td><td class="dl-name"><b>Mono white</b><span>Nova Blue and photography.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/01%20Horizontal/SVG/NovaVentures_Horizontal_MonoWhite.svg" download="NovaVentures_Horizontal_MonoWhite.svg" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>SVG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/01%20Horizontal/PNG/NovaVentures_Horizontal_MonoWhite.png" download="NovaVentures_Horizontal_MonoWhite.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/01%20Horizontal/PDF/NovaVentures_Horizontal_MonoWhite.pdf" download="NovaVentures_Horizontal_MonoWhite.pdf" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PDF</span></a></td></tr></tbody></table></div>
         <div class="dl-group"><p class="eyebrow">Vertical</p><table class="dl"><tbody><tr><td class="dl-prev"><div style="background:#FFFFFF"><img src="Nova%20Ventures%20Logo%20Package/02%20Vertical/SVG/NovaVentures_Vertical_FullColour.svg" alt="" loading="lazy"></div></td><td class="dl-name"><b>Full colour</b><span>White and light backgrounds. The default.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/02%20Vertical/SVG/NovaVentures_Vertical_FullColour.svg" download="NovaVentures_Vertical_FullColour.svg" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>SVG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/02%20Vertical/PNG/NovaVentures_Vertical_FullColour.png" download="NovaVentures_Vertical_FullColour.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/02%20Vertical/PDF/NovaVentures_Vertical_FullColour.pdf" download="NovaVentures_Vertical_FullColour.pdf" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PDF</span></a></td></tr><tr><td class="dl-prev"><div style="background:#0B1B35"><img src="Nova%20Ventures%20Logo%20Package/02%20Vertical/SVG/NovaVentures_Vertical_Reversed.svg" alt="" loading="lazy"></div></td><td class="dl-name"><b>Reversed</b><span>Navy, Midnight and dark backgrounds.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/02%20Vertical/SVG/NovaVentures_Vertical_Reversed.svg" download="NovaVentures_Vertical_Reversed.svg" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>SVG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/02%20Vertical/PNG/NovaVentures_Vertical_Reversed.png" download="NovaVentures_Vertical_Reversed.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/02%20Vertical/PDF/NovaVentures_Vertical_Reversed.pdf" download="NovaVentures_Vertical_Reversed.pdf" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PDF</span></a></td></tr><tr><td class="dl-prev"><div style="background:#F3F5F8"><img src="Nova%20Ventures%20Logo%20Package/02%20Vertical/SVG/NovaVentures_Vertical_MonoBlack.svg" alt="" loading="lazy"></div></td><td class="dl-name"><b>Mono black</b><span>Single-colour print, grey backgrounds.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/02%20Vertical/SVG/NovaVentures_Vertical_MonoBlack.svg" download="NovaVentures_Vertical_MonoBlack.svg" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>SVG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/02%20Vertical/PNG/NovaVentures_Vertical_MonoBlack.png" download="NovaVentures_Vertical_MonoBlack.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/02%20Vertical/PDF/NovaVentures_Vertical_MonoBlack.pdf" download="NovaVentures_Vertical_MonoBlack.pdf" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PDF</span></a></td></tr><tr><td class="dl-prev"><div style="background:#1C63D3"><img src="Nova%20Ventures%20Logo%20Package/02%20Vertical/SVG/NovaVentures_Vertical_MonoWhite.svg" alt="" loading="lazy"></div></td><td class="dl-name"><b>Mono white</b><span>Nova Blue and photography.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/02%20Vertical/SVG/NovaVentures_Vertical_MonoWhite.svg" download="NovaVentures_Vertical_MonoWhite.svg" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>SVG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/02%20Vertical/PNG/NovaVentures_Vertical_MonoWhite.png" download="NovaVentures_Vertical_MonoWhite.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/02%20Vertical/PDF/NovaVentures_Vertical_MonoWhite.pdf" download="NovaVentures_Vertical_MonoWhite.pdf" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PDF</span></a></td></tr></tbody></table></div>
         <div class="dl-group"><p class="eyebrow">Symbol</p><table class="dl"><tbody><tr><td class="dl-prev"><div style="background:#FFFFFF"><img src="Nova%20Ventures%20Logo%20Package/03%20Symbol/SVG/NovaVentures_Symbol_FullColour.svg" alt="" loading="lazy"></div></td><td class="dl-name"><b>Full colour</b><span>Signature placements, avatars.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/03%20Symbol/SVG/NovaVentures_Symbol_FullColour.svg" download="NovaVentures_Symbol_FullColour.svg" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>SVG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/03%20Symbol/PNG/NovaVentures_Symbol_FullColour.png" download="NovaVentures_Symbol_FullColour.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/03%20Symbol/PDF/NovaVentures_Symbol_FullColour.pdf" download="NovaVentures_Symbol_FullColour.pdf" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PDF</span></a></td></tr><tr><td class="dl-prev"><div style="background:#F3F5F8"><img src="Nova%20Ventures%20Logo%20Package/03%20Symbol/SVG/NovaVentures_Symbol_MonoBlack.svg" alt="" loading="lazy"></div></td><td class="dl-name"><b>Mono black</b><span>Single-colour print.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/03%20Symbol/SVG/NovaVentures_Symbol_MonoBlack.svg" download="NovaVentures_Symbol_MonoBlack.svg" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>SVG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/03%20Symbol/PNG/NovaVentures_Symbol_MonoBlack.png" download="NovaVentures_Symbol_MonoBlack.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/03%20Symbol/PDF/NovaVentures_Symbol_MonoBlack.pdf" download="NovaVentures_Symbol_MonoBlack.pdf" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PDF</span></a></td></tr><tr><td class="dl-prev"><div style="background:#1C63D3"><img src="Nova%20Ventures%20Logo%20Package/03%20Symbol/SVG/NovaVentures_Symbol_MonoWhite.svg" alt="" loading="lazy"></div></td><td class="dl-name"><b>Mono white</b><span>Dark and blue backgrounds.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/03%20Symbol/SVG/NovaVentures_Symbol_MonoWhite.svg" download="NovaVentures_Symbol_MonoWhite.svg" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>SVG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/03%20Symbol/PNG/NovaVentures_Symbol_MonoWhite.png" download="NovaVentures_Symbol_MonoWhite.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/03%20Symbol/PDF/NovaVentures_Symbol_MonoWhite.pdf" download="NovaVentures_Symbol_MonoWhite.pdf" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PDF</span></a></td></tr><tr><td class="dl-prev"><div style="background:#FFFFFF"><img src="Nova%20Ventures%20Logo%20Package/03%20Symbol/SVG/NovaVentures_Symbol_FlatBlack.svg" alt="" loading="lazy"></div></td><td class="dl-name"><b>Flat black</b><span>Stamps, embossing, under 48 px.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/03%20Symbol/SVG/NovaVentures_Symbol_FlatBlack.svg" download="NovaVentures_Symbol_FlatBlack.svg" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>SVG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/03%20Symbol/PNG/NovaVentures_Symbol_FlatBlack.png" download="NovaVentures_Symbol_FlatBlack.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/03%20Symbol/PDF/NovaVentures_Symbol_FlatBlack.pdf" download="NovaVentures_Symbol_FlatBlack.pdf" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PDF</span></a></td></tr><tr><td class="dl-prev"><div style="background:#0B1B35"><img src="Nova%20Ventures%20Logo%20Package/03%20Symbol/SVG/NovaVentures_Symbol_FlatWhite.svg" alt="" loading="lazy"></div></td><td class="dl-name"><b>Flat white</b><span>Foil, engraving, under 48 px.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/03%20Symbol/SVG/NovaVentures_Symbol_FlatWhite.svg" download="NovaVentures_Symbol_FlatWhite.svg" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>SVG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/03%20Symbol/PNG/NovaVentures_Symbol_FlatWhite.png" download="NovaVentures_Symbol_FlatWhite.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/03%20Symbol/PDF/NovaVentures_Symbol_FlatWhite.pdf" download="NovaVentures_Symbol_FlatWhite.pdf" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PDF</span></a></td></tr></tbody></table></div>
-        <div class="dl-group"><p class="eyebrow">Wordmark</p><table class="dl"><tbody><tr><td class="dl-prev"><div style="background:#FFFFFF"><img src="Nova%20Ventures%20Logo%20Package/04%20Wordmark/SVG/NovaVentures_Wordmark_Black.svg" alt="" loading="lazy"></div></td><td class="dl-name"><b>Black</b><span>Only when the symbol appears elsewhere.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/04%20Wordmark/SVG/NovaVentures_Wordmark_Black.svg" download="NovaVentures_Wordmark_Black.svg" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>SVG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/04%20Wordmark/PNG/NovaVentures_Wordmark_Black.png" download="NovaVentures_Wordmark_Black.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/04%20Wordmark/PDF/NovaVentures_Wordmark_Black.pdf" download="NovaVentures_Wordmark_Black.pdf" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PDF</span></a></td></tr><tr><td class="dl-prev"><div style="background:#0B1B35"><img src="Nova%20Ventures%20Logo%20Package/04%20Wordmark/SVG/NovaVentures_Wordmark_White.svg" alt="" loading="lazy"></div></td><td class="dl-name"><b>White</b><span>Dark backgrounds, same rule.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/04%20Wordmark/SVG/NovaVentures_Wordmark_White.svg" download="NovaVentures_Wordmark_White.svg" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>SVG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/04%20Wordmark/PNG/NovaVentures_Wordmark_White.png" download="NovaVentures_Wordmark_White.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/04%20Wordmark/PDF/NovaVentures_Wordmark_White.pdf" download="NovaVentures_Wordmark_White.pdf" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PDF</span></a></td></tr></tbody></table></div>
+        <div class="dl-group"><p class="eyebrow">Wordmark</p><table class="dl"><tbody><tr><td class="dl-prev"><div style="background:#FFFFFF"><img src="Nova%20Ventures%20Logo%20Package/04%20Wordmark/SVG/NovaVentures_Wordmark_Black.svg" alt="" loading="lazy"></div></td><td class="dl-name"><b>Black</b><span>On posters on its own, or when the symbol appears nearby.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/04%20Wordmark/SVG/NovaVentures_Wordmark_Black.svg" download="NovaVentures_Wordmark_Black.svg" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>SVG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/04%20Wordmark/PNG/NovaVentures_Wordmark_Black.png" download="NovaVentures_Wordmark_Black.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/04%20Wordmark/PDF/NovaVentures_Wordmark_Black.pdf" download="NovaVentures_Wordmark_Black.pdf" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PDF</span></a></td></tr><tr><td class="dl-prev"><div style="background:#0B1B35"><img src="Nova%20Ventures%20Logo%20Package/04%20Wordmark/SVG/NovaVentures_Wordmark_White.svg" alt="" loading="lazy"></div></td><td class="dl-name"><b>White</b><span>Dark backgrounds, same rule.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/04%20Wordmark/SVG/NovaVentures_Wordmark_White.svg" download="NovaVentures_Wordmark_White.svg" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>SVG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/04%20Wordmark/PNG/NovaVentures_Wordmark_White.png" download="NovaVentures_Wordmark_White.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a><a class="fmt" href="Nova%20Ventures%20Logo%20Package/04%20Wordmark/PDF/NovaVentures_Wordmark_White.pdf" download="NovaVentures_Wordmark_White.pdf" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PDF</span></a></td></tr></tbody></table></div>
         <div class="dl-group"><p class="eyebrow">Digital icons</p><table class="dl"><tbody><tr><td class="dl-prev"><div style="background:#FFFFFF"><img src="Nova%20Ventures%20Logo%20Package/05%20Digital/icon-48.png" alt="" loading="lazy"></div></td><td class="dl-name"><b>Favicon</b><span>16, 32 and 48 px in one file.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/05%20Digital/favicon.ico" download="favicon.ico" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>ICO</span></a></td></tr><tr><td class="dl-prev"><div style="background:#FFFFFF"><img src="Nova%20Ventures%20Logo%20Package/05%20Digital/icon-512.png" alt="" loading="lazy"></div></td><td class="dl-name"><b>App icon · 512 px</b><span>App stores and large icons.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/05%20Digital/icon-512.png" download="icon-512.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a></td></tr><tr><td class="dl-prev"><div style="background:#FFFFFF"><img src="Nova%20Ventures%20Logo%20Package/05%20Digital/icon-48.png" alt="" loading="lazy"></div></td><td class="dl-name"><b>Icon · 48 px</b><span>Small interface icon.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/05%20Digital/icon-48.png" download="icon-48.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a></td></tr><tr><td class="dl-prev"><div style="background:#FFFFFF"><img src="Nova%20Ventures%20Logo%20Package/05%20Digital/icon-32.png" alt="" loading="lazy"></div></td><td class="dl-name"><b>Icon · 32 px</b><span>Browser tabs.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/05%20Digital/icon-32.png" download="icon-32.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a></td></tr><tr><td class="dl-prev"><div style="background:#FFFFFF"><img src="Nova%20Ventures%20Logo%20Package/05%20Digital/icon-16.png" alt="" loading="lazy"></div></td><td class="dl-name"><b>Icon · 16 px</b><span>Smallest browser use.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/05%20Digital/icon-16.png" download="icon-16.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a></td></tr><tr><td class="dl-prev"><div style="background:#FFFFFF"><img src="Nova%20Ventures%20Logo%20Package/05%20Digital/apple-touch-icon-180.png" alt="" loading="lazy"></div></td><td class="dl-name"><b>Apple touch icon · 180 px</b><span>iPhone and iPad home screens.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/05%20Digital/apple-touch-icon-180.png" download="apple-touch-icon-180.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a></td></tr><tr><td class="dl-prev"><div style="background:#FFFFFF"><img src="Nova%20Ventures%20Logo%20Package/05%20Digital/social-avatar-light-800.png" alt="" loading="lazy"></div></td><td class="dl-name"><b>Social avatar · light</b><span>Profile images, 800 px.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/05%20Digital/social-avatar-light-800.png" download="social-avatar-light-800.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a></td></tr><tr><td class="dl-prev"><div style="background:#FFFFFF"><img src="Nova%20Ventures%20Logo%20Package/05%20Digital/social-avatar-dark-800.png" alt="" loading="lazy"></div></td><td class="dl-name"><b>Social avatar · dark</b><span>Profile images, 800 px.</span></td><td class="fmts"><a class="fmt" href="Nova%20Ventures%20Logo%20Package/05%20Digital/social-avatar-dark-800.png" download="social-avatar-dark-800.png" data-dl><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>PNG</span></a></td></tr></tbody></table></div>
       </div>
       <p class="note"><b>NovaVentures_Vertical_FullColour</b> is newly prepared from the supplied vertical artwork, with the wordmark in the same dark grey as the horizontal logo; confirm it with the client before release. The <a href="Nova%20Ventures%20Logo%20Package/README.txt" download="README.txt" data-dl class="readme"><span>package README</span></a> maps every original file name to its new name.</p>
@@ -939,7 +990,7 @@ svg.nf { display: block; }
         <button class="copy" data-copy="#1C63D3" style="margin-top:6px;width:fit-content">#1C63D3</button>
       </div>
       <div class="tints"><i style="background:#4982dc"></i><i style="background:#77a1e5"></i><i style="background:#a4c1ed"></i><i style="background:#d2e0f6"></i></div>
-      <dl><dt>RGB</dt><dd>28 99 211</dd><dt>CMYK</dt><dd>87 53 0 17</dd></dl>
+      <dl><dt>RGB</dt><dd>28 99 211</dd><dt>CMYK</dt><dd>88 59 0 0</dd><dt>Pantone</dt><dd>300 C *</dd></dl>
     </div>
     <div class="sw">
       <div class="chip-c " style="background:#0F45A3">
@@ -947,7 +998,7 @@ svg.nf { display: block; }
         <button class="copy" data-copy="#0F45A3" style="margin-top:6px;width:fit-content">#0F45A3</button>
       </div>
       <div class="tints"><i style="background:#3f6ab5"></i><i style="background:#6f8fc8"></i><i style="background:#9fb5da"></i><i style="background:#cfdaed"></i></div>
-      <dl><dt>RGB</dt><dd>15 69 163</dd><dt>CMYK</dt><dd>91 58 0 36</dd></dl>
+      <dl><dt>RGB</dt><dd>15 69 163</dd><dt>CMYK</dt><dd>97 76 0 0</dd><dt>Pantone</dt><dd>293 C</dd></dl>
     </div>
     <div class="sw">
       <div class="chip-c " style="background:#2A93ED">
@@ -955,7 +1006,7 @@ svg.nf { display: block; }
         <button class="copy" data-copy="#2A93ED" style="margin-top:6px;width:fit-content">#2A93ED</button>
       </div>
       <div class="tints"><i style="background:#55a9f1"></i><i style="background:#7fbef4"></i><i style="background:#aad4f8"></i><i style="background:#d4e9fb"></i></div>
-      <dl><dt>RGB</dt><dd>42 147 237</dd><dt>CMYK</dt><dd>82 38 0 7</dd></dl>
+      <dl><dt>RGB</dt><dd>42 147 237</dd><dt>CMYK</dt><dd>75 33 0 0</dd><dt>Pantone</dt><dd>279 C</dd></dl>
     </div>
     <div class="sw">
       <div class="chip-c " style="background:#102A50">
@@ -963,7 +1014,7 @@ svg.nf { display: block; }
         <button class="copy" data-copy="#102A50" style="margin-top:6px;width:fit-content">#102A50</button>
       </div>
       <div class="tints"><i style="background:#405573"></i><i style="background:#707f96"></i><i style="background:#9faab9"></i><i style="background:#cfd4dc"></i></div>
-      <dl><dt>RGB</dt><dd>16 42 80</dd><dt>CMYK</dt><dd>80 48 0 69</dd></dl>
+      <dl><dt>RGB</dt><dd>16 42 80</dd><dt>CMYK</dt><dd>97 80 31 44</dd><dt>Pantone</dt><dd>2767 C</dd></dl>
     </div>
       </div>
     </div>
@@ -976,7 +1027,7 @@ svg.nf { display: block; }
         <button class="copy" data-copy="#C0C2C8" style="margin-top:6px;width:fit-content">#C0C2C8</button>
       </div>
       <div class="tints"><i style="background:#9ca1ab"></i><i style="background:#787f8d"></i><i style="background:#535e70"></i><i style="background:#2f3c52"></i></div>
-      <dl><dt>RGB</dt><dd>192 194 200</dd><dt>CMYK</dt><dd>4 3 0 22</dd></dl>
+      <dl><dt>RGB</dt><dd>192 194 200</dd><dt>CMYK</dt><dd>28 20 18 2</dd><dt>Pantone</dt><dd>428 C</dd></dl>
     </div>
     <div class="sw">
       <div class="chip-c " style="background:#0B1B35">
@@ -984,7 +1035,7 @@ svg.nf { display: block; }
         <button class="copy" data-copy="#0B1B35" style="margin-top:6px;width:fit-content">#0B1B35</button>
       </div>
       <div class="tints"><i style="background:#3c495d"></i><i style="background:#6d7686"></i><i style="background:#9da4ae"></i><i style="background:#ced1d7"></i></div>
-      <dl><dt>RGB</dt><dd>11 27 53</dd><dt>CMYK</dt><dd>79 49 0 79</dd></dl>
+      <dl><dt>RGB</dt><dd>11 27 53</dd><dt>CMYK</dt><dd>96 80 38 64</dd><dt>Pantone</dt><dd>289 C</dd></dl>
     </div>
     <div class="sw">
       <div class="chip-c " style="background:#222831">
@@ -992,7 +1043,7 @@ svg.nf { display: block; }
         <button class="copy" data-copy="#222831" style="margin-top:6px;width:fit-content">#222831</button>
       </div>
       <div class="tints"><i style="background:#4e535a"></i><i style="background:#7a7e83"></i><i style="background:#a7a9ad"></i><i style="background:#d3d4d6"></i></div>
-      <dl><dt>RGB</dt><dd>34 40 49</dd><dt>CMYK</dt><dd>31 18 0 81</dd></dl>
+      <dl><dt>RGB</dt><dd>34 40 49</dd><dt>CMYK</dt><dd>80 66 51 68</dd><dt>Pantone</dt><dd>433 C</dd></dl>
     </div>
     <div class="sw">
       <div class="chip-c " style="background:#5B6472">
@@ -1000,7 +1051,7 @@ svg.nf { display: block; }
         <button class="copy" data-copy="#5B6472" style="margin-top:6px;width:fit-content">#5B6472</button>
       </div>
       <div class="tints"><i style="background:#7c838e"></i><i style="background:#9da2aa"></i><i style="background:#bdc1c7"></i><i style="background:#dee0e3"></i></div>
-      <dl><dt>RGB</dt><dd>91 100 114</dd><dt>CMYK</dt><dd>20 12 0 55</dd></dl>
+      <dl><dt>RGB</dt><dd>91 100 114</dd><dt>CMYK</dt><dd>64 49 37 28</dd><dt>Pantone</dt><dd>431 C</dd></dl>
     </div>
     <div class="sw">
       <div class="chip-c light" style="background:#D9DDE3">
@@ -1008,7 +1059,7 @@ svg.nf { display: block; }
         <button class="copy" data-copy="#D9DDE3" style="margin-top:6px;width:fit-content">#D9DDE3</button>
       </div>
       <div class="tints"><i style="background:#b0b6c0"></i><i style="background:#878f9d"></i><i style="background:#5d697b"></i><i style="background:#344258"></i></div>
-      <dl><dt>RGB</dt><dd>217 221 227</dd><dt>CMYK</dt><dd>4 3 0 11</dd></dl>
+      <dl><dt>RGB</dt><dd>217 221 227</dd><dt>CMYK</dt><dd>18 11 9 0</dd></dl>
     </div>
     <div class="sw">
       <div class="chip-c light" style="background:#F3F5F8">
@@ -1016,7 +1067,7 @@ svg.nf { display: block; }
         <button class="copy" data-copy="#F3F5F8" style="margin-top:6px;width:fit-content">#F3F5F8</button>
       </div>
       <div class="tints"><i style="background:#c5c9d1"></i><i style="background:#969eaa"></i><i style="background:#687283"></i><i style="background:#39475c"></i></div>
-      <dl><dt>RGB</dt><dd>243 245 248</dd><dt>CMYK</dt><dd>2 1 0 3</dd></dl>
+      <dl><dt>RGB</dt><dd>243 245 248</dd><dt>CMYK</dt><dd>6 3 3 0</dd></dl>
     </div>
     <div class="sw">
       <div class="chip-c light" style="background:#F7FAFF">
@@ -1024,7 +1075,7 @@ svg.nf { display: block; }
         <button class="copy" data-copy="#F7FAFF" style="margin-top:6px;width:fit-content">#F7FAFF</button>
       </div>
       <div class="tints"><i style="background:#c8cdd7"></i><i style="background:#99a1ae"></i><i style="background:#697486"></i><i style="background:#3a485d"></i></div>
-      <dl><dt>RGB</dt><dd>247 250 255</dd><dt>CMYK</dt><dd>3 2 0 0</dd></dl>
+      <dl><dt>RGB</dt><dd>247 250 255</dd><dt>CMYK</dt><dd>5 2 2 0</dd></dl>
     </div>
     <div class="sw">
       <div class="chip-c light" style="background:#FFFFFF">
@@ -1035,7 +1086,7 @@ svg.nf { display: block; }
       <dl><dt>RGB</dt><dd>255 255 255</dd><dt>CMYK</dt><dd>0 0 0 0</dd></dl>
     </div>
       </div>
-      <p class="note">CMYK values are calculated starting points. Match Pantone references on a press proof with your printer before final production.</p>
+      <p class="note">CMYK values are for coated paper (ISO Coated v2, FOGRA39). Uncoated values, paper and files for the printer are in <a href="#print">Print</a>. Pantone references are the nearest match; those marked * are approximate, so choose the final ink from a printed Pantone guide.</p>
     </div>
 
     <div class="block">
@@ -1059,7 +1110,7 @@ svg.nf { display: block; }
               <button class="copy" data-copy="#FF2D8A" style="margin-top:6px;width:fit-content">#FF2D8A</button>
             </div>
             <div class="tints"><i style="background:#ff57a1"></i><i style="background:#ff81b9"></i><i style="background:#ffabd0"></i><i style="background:#ffd5e8"></i></div>
-            <dl><dt>RGB</dt><dd>255 45 138</dd><dt>CMYK</dt><dd>0 82 46 0</dd><dt>Facet</dt><dd>#D61F72</dd></dl>
+            <dl><dt>RGB</dt><dd>255 45 138</dd><dt>CMYK</dt><dd>0 87 12 0</dd><dt>Pantone</dt><dd>212 C *</dd><dt>Facet</dt><dd>#D61F72</dd></dl>
           </div>
         </div>
         <div class="ex-row" style="margin:0">
@@ -1587,11 +1638,33 @@ svg.nf { display: block; }
   </div>
 </section>
 
-<!-- ================= 07 CREATIVE DIRECTION ================= -->
-<section class="chapter" id="creative">
+<!-- ================= 07 COMPOSITION ================= -->
+<section class="chapter" id="composition">
   <div class="wrap">
     <div class="ch-head">
       <div class="ch-num" aria-hidden="true">07</div>
+      <h2>Composition: less is more</h2>
+      <p>These are rules, not suggestions. They apply to every poster, social post and still, whatever the creative idea. Think them through before you start, and check them before you deliver.</p>
+    </div>
+
+    <div class="block">
+      <div class="block-head"><p class="eyebrow">The rules</p><h3>Space is what makes it premium</h3><p>Think it through before every poster or post: what is the one idea, and what can come out?</p></div>
+      <div class="grid g4">
+        <div class="card"><h4>30 to 40% empty</h4><p>Leave a third of the canvas or more with no text, logo or graphic: plain surface, or a calm part of the photo.</p></div>
+        <div class="card"><h4>Don’t overpopulate</h4><p>One headline, one supporting line, one small detail block and the logo is usually enough. When unsure, remove one more thing.</p></div>
+        <div class="card"><h4>Three type levels</h4><p>A large Arsenal headline read first, one much smaller Lato line, then small details. Big jumps in size, few sizes in total.</p></div>
+        <div class="card"><h4>Quiet photo, small mark</h4><p>A real photo used subtly as the background where there is one. The symbol or the wordmark alone, small, around 5% of the width.</p></div>
+      </div>
+      <p class="note">What good looks like (qualities, not layouts to copy): a strict grid with type pinned to edges and corners · one big headline with everything else small · one image or one shape doing the visual work · one accent used once · small details in neat corner blocks · plenty of untouched surface.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 08 CREATIVE DIRECTION ================= -->
+<section class="chapter" id="creative">
+  <div class="wrap">
+    <div class="ch-head">
+      <div class="ch-num" aria-hidden="true">08</div>
       <h2>Creative direction</h2>
       <p>This is direction, not a rulebook. Start from an idea, not a layout: find the one thing the piece has to say, pick a way in, then design something that fits that message. It applies to everything Nova makes, from posts and posters to decks, web pages and video. The brand stays recognisable through a few constants: the logo, the type, the palette and the shard. Everything else is a creative choice.</p>
     </div>
@@ -1605,6 +1678,7 @@ svg.nf { display: block; }
         <div class="card"><h4>Forward</h4><p>Movement on the 24° sweep: from the first question to an established business.</p></div>
       </div>
     </div>
+
 
     <div class="block">
       <div class="block-head"><p class="eyebrow">Ways in</p><h3>Six starting points for an idea</h3><p>Use them to get unstuck, combine them, or ignore them when a better idea comes along.</p></div>
@@ -1645,24 +1719,24 @@ svg.nf { display: block; }
   </div>
 </section>
 
-<!-- ================= 08 PHOTOGRAPHY ================= -->
+<!-- ================= 09 PHOTOGRAPHY ================= -->
 <section class="chapter" id="photo">
   <div class="wrap">
     <div class="ch-head">
-      <div class="ch-num" aria-hidden="true">08</div>
+      <div class="ch-num" aria-hidden="true">09</div>
       <h2>Photography &amp; imagery</h2>
       <p>Our imagery reflects progress, opportunity and confidence. We use authentic, professional and aspirational visuals of real people, places and possibilities connected to business in the UAE.</p>
     </div>
 
     <div class="block">
-      <div class="block-head"><p class="eyebrow">Image categories</p><h3>What we photograph</h3></div>
+      <div class="block-head"><p class="eyebrow">Image categories</p><h3>What we photograph</h3><p>Sample images, AI-generated for reference. Replace them with real Nova photography before publishing.</p></div>
       <div class="photo-grid">
-        <figure><span class="ph-wrap"><img src="images/photo-people.jpg" alt="Consultant listening to a client in a bright office" loading="lazy"><span class="ph-tag">Placeholder</span></span><figcaption><b>People</b><span>Entrepreneurs, owners, investors and consultants in professional settings.</span></figcaption></figure>
-        <figure><span class="ph-wrap"><img src="images/photo-business-meeting.jpg" alt="Four professionals reviewing a laptop together" loading="lazy"><span class="ph-tag">Placeholder</span></span><figcaption><b>Business meetings</b><span>Consultations and collaboration, in office and with clients.</span></figcaption></figure>
-        <figure><span class="ph-wrap"><img src="images/photo-uae-city.jpg" alt="Dubai skyline and Sheikh Zayed Road interchange" loading="lazy"><span class="ph-tag">Placeholder</span></span><figcaption><b>UAE city &amp; landmarks</b><span>Skyline, modern infrastructure and business districts.</span></figcaption></figure>
-        <figure><span class="ph-wrap"><img src="images/photo-workspace.jpg" alt="Modern office lounge with city views" loading="lazy"><span class="ph-tag">Placeholder</span></span><figcaption><b>Workspaces</b><span>Modern offices, co-working spaces and premium interiors.</span></figcaption></figure>
-        <figure><span class="ph-wrap"><img src="images/photo-documents.jpg" alt="Hands signing business setup documents beside a passport" loading="lazy"><span class="ph-tag">Placeholder</span></span><figcaption><b>Process &amp; documents</b><span>Setup paperwork, visas and procedures.</span></figcaption></figure>
-        <figure><span class="ph-wrap"><img src="images/photo-lifestyle.jpg" alt="Businessman on a terrace overlooking Dubai Marina" loading="lazy"><span class="ph-tag">Placeholder</span></span><figcaption><b>Aspirational lifestyle</b><span>Life and work in the UAE, growth and opportunity.</span></figcaption></figure>
+        <figure><span class="ph-wrap"><img src="images/photo-people.jpg" alt="Consultant listening to a client in a bright office" loading="lazy"></span><figcaption><b>People</b><span>Entrepreneurs, owners, investors and consultants in professional settings.</span></figcaption></figure>
+        <figure><span class="ph-wrap"><img src="images/photo-business-meeting.jpg" alt="Four professionals reviewing a laptop together" loading="lazy"></span><figcaption><b>Business meetings</b><span>Consultations and collaboration, in office and with clients.</span></figcaption></figure>
+        <figure><span class="ph-wrap"><img src="images/photo-uae-city.jpg" alt="Dubai skyline and Sheikh Zayed Road interchange" loading="lazy"></span><figcaption><b>UAE city &amp; landmarks</b><span>Skyline, modern infrastructure and business districts.</span></figcaption></figure>
+        <figure><span class="ph-wrap"><img src="images/photo-workspace.jpg" alt="Modern office lounge with city views" loading="lazy"></span><figcaption><b>Workspaces</b><span>Modern offices, co-working spaces and premium interiors.</span></figcaption></figure>
+        <figure><span class="ph-wrap"><img src="images/photo-documents.jpg" alt="Hands signing business setup documents beside a passport" loading="lazy"></span><figcaption><b>Process &amp; documents</b><span>Setup paperwork, visas and procedures.</span></figcaption></figure>
+        <figure><span class="ph-wrap"><img src="images/photo-lifestyle.jpg" alt="Businessman on a terrace overlooking Dubai Marina" loading="lazy"></span><figcaption><b>Aspirational lifestyle</b><span>Life and work in the UAE, growth and opportunity.</span></figcaption></figure>
       </div>
     </div>
 
@@ -1675,6 +1749,7 @@ svg.nf { display: block; }
             <tr><td>Light</td><td>Natural daylight, moderate contrast; no dramatic studio or neon lighting</td></tr>
             <tr><td>Colour</td><td>Neutral and true to life, with no blue cast or heavy grade</td></tr>
             <tr><td>Composition</td><td>Editorial and intentional, with room for text</td></tr>
+            <tr><td>Photo as background</td><td>Real photos first, used subtly: one per piece, full-bleed or a large crop behind the type, text on its calm areas. Black and white is fine; never tint it blue</td></tr>
             <tr><td>People</td><td>Diverse (local and international), professionally dressed, candid and mid-task; not posing at the camera unless it is a portrait</td></tr>
             <tr><td>Places</td><td>Shown as they are; never move landmarks next to each other</td></tr>
             <tr><td>Editing</td><td>Minimal: exposure, crop, straighten and clean-up only</td></tr>
@@ -1702,11 +1777,11 @@ svg.nf { display: block; }
   </div>
 </section>
 
-<!-- ================= 09 VOICE ================= -->
+<!-- ================= 10 VOICE ================= -->
 <section class="chapter" id="voice">
   <div class="wrap">
     <div class="ch-head">
-      <div class="ch-num" aria-hidden="true">09</div>
+      <div class="ch-num" aria-hidden="true">10</div>
       <h2>Voice &amp; messaging</h2>
       <p>Nova Ventures sounds like an expert who makes things clear: knowledgeable, professional, concise, reassuring and action-oriented.</p>
     </div>
@@ -1847,11 +1922,11 @@ svg.nf { display: block; }
   </div>
 </section>
 
-<!-- ================= 10 AI TOOLS ================= -->
+<!-- ================= 11 AI TOOLS ================= -->
 <section class="chapter" id="ai-tools">
   <div class="wrap">
     <div class="ch-head">
-      <div class="ch-num" aria-hidden="true">10</div>
+      <div class="ch-num" aria-hidden="true">11</div>
       <h2>Working with AI tools</h2>
       <p>Image generators redraw the logo, replace Arsenal and Lato with lookalikes and invent glossy 3D shapes, so the result looks machine-made and off brand. When an AI tool helps with a poster, banner or post, it builds the layout from the files in this package and follows this guide. Generated images are only acceptable as photography, and only when they meet the photography rules. For AI tools, the same rules are written as plain text in <b>BRAND.md</b>, with ready-to-use sections for image generators, video generators, coding agents, Canva and Figma.</p>
     </div>
@@ -1860,7 +1935,7 @@ svg.nf { display: block; }
       <div class="block-head"><p class="eyebrow">The rule</p><h3>Assemble from real files, never generate the design</h3></div>
       <div class="dodont">
         <div class="card"><h4><span class="badge ok">✓</span>Do</h4><ul>
-          <li><span class="badge ok">✓</span>Place the real logo file from the logo package, in the version that suits the background, at about 10% of the width.</li>
+          <li><span class="badge ok">✓</span>Place the real logo file from the logo package, in the version that suits the background, small, around 5% of the width. On posters, the symbol alone or the wordmark alone.</li>
           <li><span class="badge ok">✓</span>Set headlines in Arsenal Regular and text in Lato, from the supplied font files.</li>
           <li><span class="badge ok">✓</span>Build graphics from the shard master files: flat two-tone, on the 24° sweep, up to four shards, cropped off the edge.</li>
           <li><span class="badge ok">✓</span>Use palette colours only, in the 60 / 25 / 10 / 5 balance.</li>
@@ -1877,6 +1952,126 @@ svg.nf { display: block; }
         </ul></div>
       </div>
     </div>
+</section>
+
+<section class="chapter" id="print">
+  <div class="wrap">
+    <div class="ch-head">
+      <div class="ch-num" aria-hidden="true">12</div>
+      <h2>Print</h2>
+      <p>The hex values are the masters for screens. Ink on paper can’t reproduce them exactly, so print uses the values in this chapter. Never send hex values to a printer to convert: use these, and approve a printed proof.</p>
+    </div>
+
+    <div class="block">
+      <div class="block-head"><p class="eyebrow">Colour for print</p><h3>CMYK and Pantone values</h3><p>Coated values use ISO Coated v2 (FOGRA39) and uncoated values use PSO Uncoated (FOGRA47), the standards most UAE offset printers work to. If your printer uses a different profile, convert from the hex values with theirs.</p></div>
+      <div class="tablebox">
+        <table class="datatable">
+          <thead><tr><th>Colour</th><th>Hex</th><th>Coated CMYK</th><th>Uncoated CMYK</th><th>Pantone</th></tr></thead>
+          <tbody>
+            <tr><td><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#1C63D3;vertical-align:-2px;margin-right:10px;box-shadow:inset 0 0 0 1px rgba(11,27,53,.12)"></span>Nova Blue</td><td>#1C63D3</td><td>88 59 0 0</td><td>93 66 0 0</td><td>300 C *</td></tr>
+            <tr><td><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#0F45A3;vertical-align:-2px;margin-right:10px;box-shadow:inset 0 0 0 1px rgba(11,27,53,.12)"></span>Deep Blue</td><td>#0F45A3</td><td>97 76 0 0</td><td>100 91 0 0</td><td>293 C</td></tr>
+            <tr><td><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#2A93ED;vertical-align:-2px;margin-right:10px;box-shadow:inset 0 0 0 1px rgba(11,27,53,.12)"></span>Sky Blue</td><td>#2A93ED</td><td>75 33 0 0</td><td>79 32 0 0</td><td>279 C</td></tr>
+            <tr><td><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#102A50;vertical-align:-2px;margin-right:10px;box-shadow:inset 0 0 0 1px rgba(11,27,53,.12)"></span>Navy</td><td>#102A50</td><td>97 80 31 44</td><td>100 81 16 51</td><td>2767 C</td></tr>
+            <tr><td><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#0B1B35;vertical-align:-2px;margin-right:10px;box-shadow:inset 0 0 0 1px rgba(11,27,53,.12)"></span>Midnight</td><td>#0B1B35</td><td>96 80 38 64</td><td>94 72 25 72</td><td>289 C</td></tr>
+            <tr><td><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#222831;vertical-align:-2px;margin-right:10px;box-shadow:inset 0 0 0 1px rgba(11,27,53,.12)"></span>Charcoal</td><td>#222831</td><td>80 66 51 68</td><td>79 56 38 77</td><td>433 C</td></tr>
+            <tr><td><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#5B6472;vertical-align:-2px;margin-right:10px;box-shadow:inset 0 0 0 1px rgba(11,27,53,.12)"></span>Slate</td><td>#5B6472</td><td>64 49 37 28</td><td>59 41 24 38</td><td>431 C</td></tr>
+            <tr><td><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7E8087;vertical-align:-2px;margin-right:10px;box-shadow:inset 0 0 0 1px rgba(11,27,53,.12)"></span>Steel</td><td>#7E8087</td><td>51 40 35 18</td><td>43 33 24 26</td><td>—</td></tr>
+            <tr><td><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#C0C2C8;vertical-align:-2px;margin-right:10px;box-shadow:inset 0 0 0 1px rgba(11,27,53,.12)"></span>Silver</td><td>#C0C2C8</td><td>28 20 18 2</td><td>23 16 12 5</td><td>428 C</td></tr>
+            <tr><td><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#D9DDE3;vertical-align:-2px;margin-right:10px;box-shadow:inset 0 0 0 1px rgba(11,27,53,.12)"></span>Mid Grey</td><td>#D9DDE3</td><td>18 11 9 0</td><td>15 9 6 2</td><td>—</td></tr>
+            <tr><td><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#F3F5F8;vertical-align:-2px;margin-right:10px;box-shadow:inset 0 0 0 1px rgba(11,27,53,.12)"></span>Light Grey</td><td>#F3F5F8</td><td>6 3 3 0</td><td>5 3 2 0</td><td>—</td></tr>
+            <tr><td><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#F7FAFF;vertical-align:-2px;margin-right:10px;box-shadow:inset 0 0 0 1px rgba(11,27,53,.12)"></span>Cloud</td><td>#F7FAFF</td><td>5 2 2 0</td><td>3 2 0 0</td><td>—</td></tr>
+            <tr><td><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#7FB3FF;vertical-align:-2px;margin-right:10px;box-shadow:inset 0 0 0 1px rgba(11,27,53,.12)"></span>Light Blue</td><td>#7FB3FF</td><td>56 22 0 0</td><td>54 22 0 0</td><td>—</td></tr>
+            <tr><td><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#DCEBFF;vertical-align:-2px;margin-right:10px;box-shadow:inset 0 0 0 1px rgba(11,27,53,.12)"></span>Pale Blue</td><td>#DCEBFF</td><td>18 4 0 0</td><td>14 4 0 0</td><td>—</td></tr>
+            <tr><td><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#FF2D8A;vertical-align:-2px;margin-right:10px;box-shadow:inset 0 0 0 1px rgba(11,27,53,.12)"></span>Hot Pink</td><td>#FF2D8A</td><td>0 87 12 0</td><td>0 99 2 0</td><td>212 C *</td></tr>
+            <tr><td><span style="display:inline-block;width:14px;height:14px;border-radius:3px;background:#D61F72;vertical-align:-2px;margin-right:10px;box-shadow:inset 0 0 0 1px rgba(11,27,53,.12)"></span>Hot Pink facet</td><td>#D61F72</td><td>10 95 20 1</td><td>7 100 12 5</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note" style="margin-top:18px">Pantone references are the nearest match, for spot-colour jobs: the C reference on coated stock, the U reference on uncoated. * Nova Blue and Hot Pink are brighter on screen than any standard ink, so these two are approximate: choose the final ink from a printed Pantone guide, in daylight, before the first spot-colour run. Light Grey and Cloud are surfaces, not inks: on white paper, use the paper itself.</p>
+    </div>
+
+    <div class="block">
+      <div class="block-head"><p class="eyebrow">Method</p><h3>Which way to print</h3></div>
+      <div class="tablebox">
+        <table class="datatable">
+          <thead><tr><th>Job</th><th>Use</th></tr></thead>
+          <tbody>
+            <tr><td>Most print</td><td>Four-colour CMYK: cards, letterheads, brochures, folders, posters. The full-colour logo has gradients, so it always prints in CMYK.</td></tr>
+            <tr><td>Spot colour</td><td>Pantone for one- and two-colour jobs, and where a colour must match every time: signage, merchandise, long stationery runs.</td></tr>
+            <tr><td>One colour</td><td>The MonoBlack logo or the Flat symbol.</td></tr>
+            <tr><td>Stamps and finishes</td><td>Embossing, debossing, foil, engraving and stamps use the Flat symbol or the MonoBlack and MonoWhite files, never the dimensional full-colour logo.</td></tr>
+            <tr><td>Glass</td><td>Screen only. In print, every shard is flat.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="block-head"><p class="eyebrow">Text in print</p><h3>Sharp, readable, one ink</h3></div>
+      <div class="tablebox">
+        <table class="datatable">
+          <thead><tr><th>Rule</th><th>Spec</th></tr></thead>
+          <tbody>
+            <tr><td>Small text</td><td>Under 12 pt prints in 100% black (K 100), not four-colour Charcoal. Use 70% black (K 70) for Slate-coloured small text.</td></tr>
+            <tr><td>White on dark</td><td>8 pt minimum on Navy or Midnight, Lato Regular or Bold</td></tr>
+            <tr><td>Minimum sizes</td><td>Body 9 pt · captions and legal 7 pt · Arsenal for headlines only, from 18 pt</td></tr>
+            <tr><td>Dark backgrounds</td><td>The four-colour Navy or Midnight builds, never plain black. Total ink under 300%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="block-head"><p class="eyebrow">Paper &amp; finishes</p><h3>Calm and clear, never glossy</h3><p>Bright or neutral white paper, never cream or ivory: warm paper turns the blues green. Matt or uncoated only, with at most one special finish per item: a blind emboss or deboss of the symbol, or silver foil on the symbol. No gloss, spot UV or holographic foil, and no special finish on shards.</p></div>
+      <div class="tablebox">
+        <table class="datatable">
+          <thead><tr><th>Item</th><th>Paper</th></tr></thead>
+          <tbody>
+            <tr><td>Business cards</td><td>Uncoated, bright white, 350 to 450 gsm. Optional Hot Pink painted edge</td></tr>
+            <tr><td>Letterhead, compliment slips</td><td>Uncoated, bright white, 100 to 120 gsm, safe for office laser printers</td></tr>
+            <tr><td>Envelopes</td><td>Uncoated, matching white, 100 to 120 gsm</td></tr>
+            <tr><td>Folders</td><td>350 gsm, uncoated or matt laminated</td></tr>
+            <tr><td>Brochures, reports</td><td>Matt or silk coated, 150 to 170 gsm text, 300 to 350 gsm cover</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="block-head"><p class="eyebrow">Sizes</p><h3>Standard formats</h3></div>
+      <div class="tablebox">
+        <table class="datatable">
+          <thead><tr><th>Item</th><th>Size</th></tr></thead>
+          <tbody>
+            <tr><td>Business card</td><td>90 × 55 mm</td></tr>
+            <tr><td>Letterhead</td><td>A4, 210 × 297 mm</td></tr>
+            <tr><td>Compliment slip</td><td>210 × 99 mm</td></tr>
+            <tr><td>Envelope DL</td><td>220 × 110 mm, A4 folded in three</td></tr>
+            <tr><td>Envelope C4</td><td>229 × 324 mm, A4 flat</td></tr>
+            <tr><td>Presentation folder</td><td>220 × 310 mm closed, holds A4</td></tr>
+            <tr><td>Posters</td><td>A3, A2, A1</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="block-head"><p class="eyebrow">Artwork</p><h3>Files for the printer</h3></div>
+      <div class="tablebox">
+        <table class="datatable">
+          <thead><tr><th>Check</th><th>Spec</th></tr></thead>
+          <tbody>
+            <tr><td>Format</td><td>PDF/X-4 (PDF/X-1a if the printer asks), output intent set to the printer’s profile</td></tr>
+            <tr><td>Bleed and safe area</td><td>3 mm bleed on every side · text and logo at least 5 mm inside the trim (4 mm on business cards)</td></tr>
+            <tr><td>Marks</td><td>Crop marks on, offset outside the bleed</td></tr>
+            <tr><td>Fonts and photos</td><td>Fonts embedded · photos at 300 ppi at printed size, in CMYK</td></tr>
+            <tr><td>Logos</td><td>Placed as vector (PDF or SVG), never PNG. The package PDFs are RGB; the PDF/X export converts them, so check the logo blues on the proof</td></tr>
+            <tr><td>Proof</td><td>A printed proof for every first run and every Pantone job. Check Nova Blue, Hot Pink and the logo’s silver before approving</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
 </section>
 
 <footer class="end">

@@ -8,9 +8,11 @@ This is the single source of truth for the Nova Ventures brand. It is written to
 
 **How to read it:**
 - Sections 1 to 9 describe the identity: who Nova is, how it sounds and how it looks. Treat these as fixed.
-- Section 10 is creative direction. Read it as encouragement to explore, not as a template.
-- Sections 11 to 13 cover motion, video and how to work with each kind of tool.
-- Section 14 is the checklist to run before delivering anything.
+- Section 10 sets the composition rules (less is more). Treat these as fixed too.
+- Section 11 is creative direction. Read it as encouragement to explore, not as a template.
+- Sections 12 and 13 cover motion and video. Section 14 covers print: colour, paper, finishes and files for the printer.
+- Section 15 covers how to work with each kind of tool.
+- Section 16 is the checklist to run before delivering anything.
 
 ---
 
@@ -127,6 +129,8 @@ All colours come from the logo artwork.
 |---|---|---|
 | Hot Pink | `#FF2D8A` | The accent you see but don't notice (shard lower facet `#D61F72`) |
 
+**Print:** these hex values are the screen masters. For CMYK and Pantone, use section 14.
+
 **Balance:** 60% white and light grey · 25% navy and charcoal · 10% Nova Blue · 5% accents (Silver, Sky Blue, Deep Blue, and Hot Pink at about 2%). At most two blues in one composition. Dark layouts may invert to navy-dominant. Nova Blue is the signature, not the backdrop: never flood a layout in blue.
 
 **Contrast (WCAG AA: 4.5:1 for text, 3:1 at 24 px and up)**
@@ -218,17 +222,19 @@ A faceted blue-and-silver star with the NOVA VENTURES wordmark. The dimensional 
 | Navy, Midnight, dark photo | Reversed |
 | Nova Blue, or photography | MonoWhite |
 | Grey, or one-colour print | MonoBlack |
-| Busy imagery | Symbol only, sized generously |
+| Busy imagery | Symbol only |
 
 On white, Cloud or Light Grey gives the silver sweep more contrast than pure white.
 
-**Size in creatives:** the logo signs off, it doesn't lead. About **10% of the canvas width** (108 px on a 1080 px post), on its own, in a corner or along an edge. If 10% falls below the minimum sizes, use the vertical lockup or the symbol, or go slightly larger.
+**Size in creatives:** the logo signs off quietly, it never leads. **Around 5% of the canvas width** (about 54 px on a 1080 px post) as a guide, not a hard limit: go a little larger when the mark needs it to read, but never so big that it competes with the headline or image. On its own, in a corner or along an edge. It should feel subtle: noticed second, never first.
+
+**One mark on posters:** on posters and social stills, use **the symbol alone or the wordmark alone**, never both and never the full horizontal or vertical lockup. The full lockups stay for documents, decks, web pages and the video end card. Size the wordmark so it still reads cleanly, keeping it small; the symbol's minimum is 48 px.
 
 **Clear space:** x = the height of the N in NOVA, on every side.
 
 **Minimum width:** horizontal 170 px / 40 mm · vertical 100 px / 25 mm · symbol 48 px / 8 mm. For favicons and app icons use the files in `05 Digital`.
 
-**Lockups:** horizontal (default) · vertical (square layouts, limited width) · symbol (avatars, icons) · wordmark (only when the symbol appears elsewhere).
+**Lockups:** horizontal (default for documents, decks and web) · vertical (square layouts, limited width) · symbol (posters, social stills, avatars, icons) · wordmark (posters and social stills, on its own; elsewhere only when the symbol appears nearby).
 
 ---
 
@@ -298,6 +304,7 @@ Authentic, professional and aspirational images of real people, places and possi
 - **Light and colour:** natural daylight, moderate contrast, neutral true-to-life colour, minimal editing. Never grade toward blue to match the palette; the brand colours sit beside the image, not on it.
 - **People:** diverse (local and international), professional dress (business, smart casual or traditional), candid and mid-task, not posing at the camera unless it's a portrait. Real Nova team, office and clients wherever possible.
 - **Composition:** editorial and intentional, with room for text.
+- **Photo as background:** when a real photo exists (Nova team, office, clients, real places), prefer it over a generated one and use it subtly: one photo per piece, full-bleed or a large crop behind the type, left calm rather than covered. Set text over its quiet areas (sky, wall, soft focus). Black and white is fine for a calmer, editorial feel; never tint it blue.
 - **Keep it real:** places appear as they are. Never move landmarks next to each other (for example the Burj Khalifa beside a container port).
 - **Avoid:** low resolution, over-saturation, heavy blue tints or overlays, staged stock handshakes, rendered or AI-looking skylines, offices and people.
 - **Text on photos:** use a calm area of the image, set it on one glass panel (section 7), or darken only the area behind the text with navy.
@@ -321,7 +328,21 @@ The photos in `images/` are generated art-direction references. Replace them wit
 
 ---
 
-## 10. Creative direction
+## 10. Composition: less is more
+
+These are rules, not suggestions. They apply to every poster, social post and still, whatever the creative idea in section 11. Think them through before you start, and check them before you deliver.
+
+- **Leave 30 to 40% of the canvas empty.** Empty means no text, logo or graphic: plain surface, or a calm part of the photo. The space is what makes it feel premium.
+- **Don't overpopulate.** One headline, one supporting line, one small detail block and the logo is usually enough. If an element doesn't serve the one idea, take it out. When unsure, remove one more thing.
+- **Clear type hierarchy, three levels at most:** the headline (Arsenal, large, clearly read first), one supporting line (Lato, much smaller, roughly a third of the headline size or less), and small details (Lato small or labels: source, date, contact). Big jumps in size, few sizes in total.
+- **Real photos, used quietly** as the background where there is one (section 8).
+- **Logo small, one mark only:** the symbol or the wordmark, around 5% of the width and never dominant (section 5).
+
+**What good looks like** (qualities to aim for, not layouts to copy): a strict grid with type pinned to edges and corners · one big headline with everything else small · one image or one shape doing all the visual work · one accent used once · small details (date, place, contact, source) set in neat corner blocks · and plenty of untouched surface.
+
+---
+
+## 11. Creative direction
 
 This is direction, not a rulebook. **Start from an idea, not a layout.** Find the one thing the piece has to say, pick a way in, then design something that fits that message. Don't repeat the same layout twice in a row, and don't copy the examples in the guide.
 
@@ -341,7 +362,7 @@ This is direction, not a rulebook. **Start from an idea, not a layout.** Find th
 
 **Where to explore:** layout (type-led, photo-led, split, graphic-led or something new) · scale and contrast · cropping (full-bleed photos, shards cut off the edge, photos masked by a shard or a cluster) · series rhythm (alternate light and dark, a shard travelling across carousel slides) · motion · format.
 
-**What keeps it Nova** (the only constants): the real logo file at about 10%, with room around it · Arsenal headlines and Lato text, one highlighted phrase · palette colours, mostly light, blue as the signature · a quiet touch of Hot Pink · flat shard graphics · true, checkable content.
+**What keeps it Nova** (the only constants): the real logo file, symbol or wordmark only, small (around 5% of the width), with room around it · the composition rules in section 10 · Arsenal headlines and Lato text, one highlighted phrase · palette colours, mostly light, blue as the signature · a quiet touch of Hot Pink · flat shard graphics · true, checkable content.
 
 **Formats**
 
@@ -356,7 +377,7 @@ Keep text at least 6% of the short edge from every side. On 9:16, keep text out 
 
 ---
 
-## 11. Motion
+## 12. Motion
 
 Motion follows the same feel: calm, purposeful and forward. Everything moves along the brand's diagonal, lower-left to upper-right, and settles. Nothing bounces, spins or flashes.
 
@@ -389,13 +410,13 @@ Motion follows the same feel: calm, purposeful and forward. Everything moves alo
 
 **Transitions:** hard cuts, a shard wipe along the 24° line, or a cross-fade. No whip pans, glitches, light leaks or spinning cubes.
 
-**End card (2 to 3 seconds):** Midnight or White background · the logo, centred or lower left, about 20% of the width (the one place it may be larger than 10%) · one line of copy or the website `[website]` · a pink dash.
+**End card (2 to 3 seconds):** Midnight or White background · the logo, centred or lower left, about 20% of the width (the one place it is clearly larger) · one line of copy or the website `[website]` · a pink dash.
 
 **Reduced motion:** for web, respect `prefers-reduced-motion` and show the final state without animation.
 
 ---
 
-## 12. Video
+## 13. Video
 
 **Formats and lengths**
 
@@ -419,7 +440,89 @@ Motion follows the same feel: calm, purposeful and forward. Everything moves alo
 
 ---
 
-## 13. Working with tools
+## 14. Print
+
+The hex values in section 3 are the masters for screens. Ink on paper can't reproduce them exactly, so print uses the values below. Never send hex values to a printer and let them convert: use these, and approve a printed proof.
+
+### Colour for print
+
+| Colour | Coated paper, CMYK | Uncoated paper, CMYK | Pantone (nearest) |
+|---|---|---|---|
+| Nova Blue `#1C63D3` | 88 59 0 0 | 93 66 0 0 | 300 C * |
+| Deep Blue `#0F45A3` | 97 76 0 0 | 100 91 0 0 | 293 C |
+| Sky Blue `#2A93ED` | 75 33 0 0 | 79 32 0 0 | 279 C |
+| Navy `#102A50` | 97 80 31 44 | 100 81 16 51 | 2767 C |
+| Midnight `#0B1B35` | 96 80 38 64 | 94 72 25 72 | 289 C |
+| Charcoal `#222831` | 80 66 51 68 | 79 56 38 77 | 433 C |
+| Slate `#5B6472` | 64 49 37 28 | 59 41 24 38 | 431 C |
+| Steel `#7E8087` | 51 40 35 18 | 43 33 24 26 | |
+| Silver `#C0C2C8` | 28 20 18 2 | 23 16 12 5 | 428 C |
+| Mid Grey `#D9DDE3` | 18 11 9 0 | 15 9 6 2 | |
+| Light Grey `#F3F5F8` | 6 3 3 0 | 5 3 2 0 | |
+| Cloud `#F7FAFF` | 5 2 2 0 | 3 2 0 0 | |
+| Light Blue `#7FB3FF` | 56 22 0 0 | 54 22 0 0 | |
+| Pale Blue `#DCEBFF` | 18 4 0 0 | 14 4 0 0 | |
+| Hot Pink `#FF2D8A` | 0 87 12 0 | 0 99 2 0 | 212 C * |
+| Hot Pink facet `#D61F72` | 10 95 20 1 | 7 100 12 5 | |
+
+CMYK is listed as C M Y K. The coated values use ISO Coated v2 (FOGRA39) and the uncoated values use PSO Uncoated (FOGRA47), the standards most UAE offset printers work to. Ask the printer which profile they use; if it's a different one, convert from the hex values with their profile.
+
+Pantone references are the nearest match, for spot-colour jobs. Use the C (coated) reference on coated stock and the U reference on uncoated. **\*** Nova Blue and Hot Pink are brighter on screen than any standard ink, so these two references are approximate: choose the final ink from a printed Pantone guide, under daylight, before the first spot-colour run. Light Grey and Cloud are surfaces, not inks: on white paper, use the paper itself.
+
+### Which method
+
+- **Four-colour (CMYK)** for most print: cards, letterheads, brochures, folders, posters. The full-colour logo has gradients, so it always prints in CMYK.
+- **Pantone spot colour** for one- and two-colour jobs, and where a colour must match exactly every time: signage, merchandise, long stationery runs.
+- **One colour:** the MonoBlack logo, or the Flat symbol.
+- **Stamps, embossing, debossing, foil and engraving:** the Flat symbol or the MonoBlack and MonoWhite files. Never the dimensional full-colour logo.
+- Glass (section 6 and 7) is screen-only. In print, every shard is flat.
+
+### Text in print
+
+- **Small text in black only.** Body text, captions and contact details under 12 pt print in 100% black (K 100), not the four-colour Charcoal. One ink stays sharp; four inks can blur when they don't line up. Use 70% black (K 70) for Slate-coloured small text.
+- **White text on Navy or Midnight:** 8 pt minimum, Lato Regular or Bold, never Light.
+- **Minimum sizes:** body 9 pt, captions and legal 7 pt (section 4). Arsenal for headlines only, from 18 pt.
+- **Dark backgrounds** use the four-colour Navy or Midnight builds above, never plain black: plain black looks grey next to Navy. Total ink stays under 300%.
+
+### Paper and finishes
+
+The feel in print is the same as on screen: calm, clear, premium, not glossy.
+
+| Item | Paper |
+|---|---|
+| Business cards | Uncoated, bright white, 350 to 450 gsm. Optional: a Hot Pink painted edge, the card edge from section 3 |
+| Letterhead, compliment slips | Uncoated, bright white, 100 to 120 gsm, safe for office laser printers |
+| Envelopes | Uncoated, matching white, 100 to 120 gsm |
+| Folders | 350 gsm, uncoated or matt laminated |
+| Brochures, reports | Matt or silk coated, 150 to 170 gsm text, 300 to 350 gsm cover |
+
+- **Bright or neutral white paper, never cream or ivory:** warm paper turns the blues green.
+- **Finishes:** matt or uncoated only. At most one special finish per item: a blind emboss or deboss of the symbol, or silver foil on the symbol. No gloss, spot UV or holographic foil, and no special finish on shards.
+
+### Sizes
+
+| Item | Size |
+|---|---|
+| Business card | 90 × 55 mm |
+| Letterhead | A4, 210 × 297 mm |
+| Compliment slip | 210 × 99 mm |
+| Envelope DL | 220 × 110 mm (A4 folded in three) |
+| Envelope C4 | 229 × 324 mm (A4 flat) |
+| Presentation folder | 220 × 310 mm closed, holds A4 |
+| Posters | A3, A2, A1 |
+
+### Files for the printer
+
+- **PDF/X-4** (PDF/X-1a if the printer asks), with the output intent set to the profile above.
+- **Bleed:** 3 mm on every side. **Safe area:** text and logo at least 5 mm inside the trim (4 mm on business cards).
+- **Crop marks** on, offset outside the bleed.
+- **Fonts** embedded. **Photos** at 300 ppi at their printed size, in CMYK.
+- **Logos** placed as vector (the PDF or SVG files), never as PNG. The PDFs in the logo package are RGB: the PDF/X export converts them, so check the logo blues on the proof.
+- **Proof:** a printed proof for every first run and every Pantone job. Check Nova Blue, Hot Pink and the logo's silver before approving.
+
+---
+
+## 15. Working with tools
 
 **The principle:** AI generates **photos and footage**. The design (logo, type, shards, layout) is **assembled from the real files**. Image and video generators can't place the logo at an exact size or render Arsenal, so they should never be asked for the finished design.
 
@@ -428,7 +531,7 @@ Upload this file and **one** logo PNG (the version for your background, from `No
 
 The chat model writes its own short prompt for the image model, and details get lost. Ask it to include this brief word for word:
 
-> Poster for Nova Ventures. Light, airy, editorial layout with lots of white space. Headline in a light, thin-stroked humanist sans-serif, regular weight, never bold, sentence case; one phrase in blue (#1C63D3). Body text in a clean rounded sans-serif, grey (#5B6472). Colours: white and very light grey, navy (#102A50) and Nova Blue (#1C63D3), with at most two tiny hot pink (#FF2D8A) marks: a short thin dash before the label, and the key figure. Logo small, about 10% of the width, in a corner, with nothing written beside or under it. Photo natural and unfiltered, colours true to life, no haze or wash over it. Graphics only flat, solid, slim angled blades in blue, never transparent, never over the photo. Numbers and short text under thin rules instead of icons. One clear call to action. A small source and date line for news.
+> Poster for Nova Ventures. Light, airy, editorial layout with 30 to 40% of the canvas left empty, few elements, clear type hierarchy (one large headline, one small supporting line, small details). Headline in a light, thin-stroked humanist sans-serif, regular weight, never bold, sentence case; one phrase in blue (#1C63D3). Body text in a clean rounded sans-serif, grey (#5B6472). Colours: white and very light grey, navy (#102A50) and Nova Blue (#1C63D3), with at most two tiny hot pink (#FF2D8A) marks: a short thin dash before the label, and the key figure. Logo small, around 5% of the width, the star symbol alone, in a corner, with nothing written beside or under it. Photo natural and unfiltered, colours true to life, no haze or wash over it. Graphics only flat, solid, slim angled blades in blue, never transparent, never over the photo. Numbers and short text under thin rules instead of icons. One clear call to action. A small source and date line for news.
 
 - Upload this file, and ask for a photo or a background only, with clear space for text.
 - Place the real logo and type afterwards, in a design tool or HTML.
@@ -447,19 +550,20 @@ Footage style block (add the subject and camera move at the start):
 ### Coding agents (Claude Code, Codex, Cursor and similar)
 - Read this file in full.
 - Build posters, decks, pages and motion in HTML, CSS and SVG, linking the real logo files and fonts. Draw shards from the geometry in section 6.
-- Export stills with headless Chrome. Animate with CSS, GSAP or a video framework; follow section 11.
-- Check the render against section 14 before delivering.
+- Export stills with headless Chrome. Animate with CSS, GSAP or a video framework; follow section 12.
+- Check the render against section 16 before delivering.
 
 ### Canva and Figma
 - Set up a brand kit: upload Arsenal and Lato from `Fonts/`, add the palette from section 3 (including Hot Pink), and upload the logos from `Nova Ventures Logo Package/` and the shards from `06 Shard/`.
-- Build templates as starting points, not fixed layouts, and vary them per section 10.
+- Build templates as starting points, not fixed layouts, and vary them per section 11.
 - AI features in these tools follow the same rule: photos and copy drafts, not logos or type.
 
 ---
 
-## 14. Before you deliver
+## 16. Before you deliver
 
-- Real logo file, the right version for the background, about 10% of the width, nothing beside it, no "Business beyond borders"?
+- Real logo file, the right version for the background, small (around 5% of the width) and never competing with the headline, nothing beside it, no "Business beyond borders"? On posters, the symbol alone or the wordmark alone, not a lockup?
+- 30 to 40% of the canvas empty? Nothing left that could be taken out? Three type levels at most, with the headline clearly read first?
 - Arsenal Regular (a sans-serif, not a serif) and Lato only, with one highlighted phrase?
 - Every colour from section 3, mostly light, with pink kept to one or two small marks doing different jobs?
 - Shards flat, on the 24° angle, clear of text?
@@ -468,6 +572,7 @@ Footage style block (add the subject and camera move at the start):
 - Photos real, honest and unfiltered, with places shown as they are?
 - Every word proofread, and every figure, date and source checked? Placeholders still marked?
 - Would an international client new to UAE business setup understand it on first read?
+- For print: CMYK or Pantone values from section 14, 3 mm bleed, fonts embedded, small text in black only, and a printed proof approved?
 
 ---
 
