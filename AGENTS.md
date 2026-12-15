@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This folder is the Nova Ventures brand guideline and its brand assets: the rules, the logos, the shards and the fonts. Nothing else belongs here. Posters, posts and other creatives are made elsewhere, from these files.
+This folder is the Nova Ventures brand guideline and its brand assets: the rules, the logos and the fonts. Nothing else belongs here. Posters, posts and other creatives are made elsewhere, from these files.
 
 ## Read first
 
@@ -22,7 +22,6 @@ If `BRAND.md` and `index.html` disagree, `BRAND.md` wins.
 | Brand book | `BRAND.md` |
 | Visual guide | `index.html` |
 | Logos | `Nova Ventures Logo Package/` (see its `README.txt`) |
-| Shards | `Nova Ventures Logo Package/06 Shard/` |
 | Fonts | `Fonts/Arsenal/`, `Fonts/Lato/` |
 | Reference photos | `images/` (generated placeholders, not for public use) |
 

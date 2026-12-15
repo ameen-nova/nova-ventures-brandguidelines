@@ -1,6 +1,6 @@
 # Nova Ventures Brand Book
 
-Version 1.0 · October 2026
+Version 1.1 · December 2026 (graphics replaced by Precision Geometry)
 
 This is the single source of truth for the Nova Ventures brand. It is written to be read by people and by AI tools. Use it to make anything: posters, social posts, carousels, presentations, documents, web pages, motion graphics and video.
 
@@ -103,7 +103,7 @@ All colours come from the logo artwork.
 | Name | Hex | Role |
 |---|---|---|
 | Nova Blue | `#1C63D3` | The signature: buttons on hover, links, one headline highlight |
-| Deep Blue | `#0F45A3` | Primary dark, pressed states, shard lower facet |
+| Deep Blue | `#0F45A3` | Primary dark, pressed states, plane overlaps |
 | Sky Blue | `#2A93ED` | Highlight, sparingly |
 | Navy | `#102A50` | Depth, authority panels |
 
@@ -121,13 +121,13 @@ All colours come from the logo artwork.
 | Cloud | `#F7FAFF` | Soft background |
 | White | `#FFFFFF` | Base |
 | Light Blue | `#7FB3FF` | Highlights and links on dark backgrounds |
-| Pale Blue | `#DCEBFF` | Pale shard tint, pressed secondary button |
+| Pale Blue | `#DCEBFF` | Quiet geometric planes, pressed secondary button |
 
 **Accent**
 
 | Name | Hex | Role |
 |---|---|---|
-| Hot Pink | `#FF2D8A` | The accent you see but don't notice (shard lower facet `#D61F72`) |
+| Hot Pink | `#FF2D8A` | The accent you see but don't notice |
 
 **Print:** these hex values are the screen masters. For CMYK and Pantone, use section 14.
 
@@ -154,19 +154,19 @@ Pink has one job. It marks a point that matters, always as a small mark, never a
 
 1. **The start**: the short dash (2 to 3 px) under a label, eyebrow or tagline; chapter and section openers.
 2. **Where you are**: the active menu item, the current step, the current carousel dot or slide number.
-3. **What matters**: the headline highlight now and then (instead of blue), the one figure or chart value that matters, one supporting shard (never the largest).
+3. **What matters**: the headline highlight now and then (instead of blue), the one figure or chart value that matters.
 4. **The finish**: sign-offs, a card edge, a letterhead foot, an envelope flap, a folder spine, a notebook elastic.
 
 **How much:** up to two pink moments in a layout, each doing a different job. Many pieces need one. If pink is the biggest thing or the first thing you notice, use less. If a pink element does none of the four jobs, remove it.
 
-**Never in:** the logo · buttons, links, body text, icons · backgrounds, large shapes, photography · gradients, or mixed with blue inside one shard.
+**Never in:** the logo · buttons, links, body text, icons · backgrounds, large shapes, photography · gradients · the brand geometry (planes, arcs, modules and lines stay blue, navy, silver and neutral).
 
 **Where it goes, by touchpoint**
 
 | Touchpoint | Pink |
 |---|---|
-| Website | Dash under section labels, active menu underline, current step in "how it works" and form progress, one shard in the hero |
-| Social | Dash under the label, current carousel dot or slide number, the headline highlight sometimes, one small shard |
+| Website | Dash under section labels, active menu underline, current step in "how it works" and form progress |
+| Social | Dash under the label, current carousel dot or slide number, the headline highlight sometimes |
 | Presentations | Dash on the title slide, section number or progress marker, the key value in a chart |
 | Stationery | Card edge or dash under the name, letterhead foot, envelope flap, folder spine |
 | Merchandise | Elastic, ribbon bookmark, lanyard lining, clips. Small items can be fully pink; larger ones get a pink detail only |
@@ -210,7 +210,7 @@ Left-align. Centre only short, single statements. Body text 50 to 75 characters 
 
 ## 5. Logo
 
-A faceted blue-and-silver star with the NOVA VENTURES wordmark. The dimensional (metallic) logo is the only rendered element in the brand; everything else stays flat, apart from one glass element: a glass panel over a photograph (section 7) or a glass shard on a dark surface (section 6).
+A faceted blue-and-silver star with the NOVA VENTURES wordmark. The dimensional (metallic) logo is the only rendered element in the brand; everything else stays flat, apart from one glass element: a glass panel over a photograph (section 7).
 
 **Always place the supplied file.** Never redraw, retype, recolour, stretch, rearrange, or add shadow, glow, outline or bevel. Never put it in a box. Never add a tagline, divider or text beside it, and never set "Business beyond borders" under it.
 
@@ -238,40 +238,96 @@ On white, Cloud or Light Grey gives the silver sweep more contrast than pure whi
 
 ---
 
-## 6. Graphics: the Shard System
+## 6. Graphics: Precision Geometry
 
-One shape, drawn from the star's sweep: a slim, asymmetric, faceted blade. It stands for the separate pieces of a business journey (formation, licensing, visas, compliance, support) coming together and moving in one direction. **Different elements. One clear direction.**
+**Geometry with intention.** Nova's supporting graphics are a small set of geometric elements placed on one measured grid: axes, arcs, angular planes, rectangular modules and fine construction lines. Every element sits where the grid puts it and does a job in the layout. Nothing is there just to decorate. The star logo stays the one point of recognition. Precision Geometry gives the brand its visual language, typography carries the information, and empty space makes it feel premium.
 
-**Geometry** (length 100 : width 18, centre origin, pointing right):
-```
-whole shape   M-50 0 L-3.2 -9.6 L50 0 L-1.6 8.5 Z   (darker tone)
-upper facet   M-50 0 L-3.2 -9.6 L50 0 Z             (lighter tone)
-```
-Place it rotated −24° in SVG (tip up and to the right, the angle of the star's sweep). Master files: `Nova Ventures Logo Package/06 Shard/`.
+It replaces the Shard System (v1.0). The slim faceted shard, its fixed proportions, its two-facet colouring, the mandatory 24° rule, the glass shard and the shard masks are all retired. The shard files have been removed from the logo package.
 
-**Colour pairs** (upper / lower facet), flat unless the shard is the one glass shard (below):
-- Nova Blue `#1C63D3` / Deep Blue `#0F45A3`: the default
-- Navy `#102A50` / Midnight `#0B1B35`
-- Light Blue `#7FB3FF` / Nova Blue `#1C63D3`: on dark
-- White / Pale Blue: reverse use
-- Pale Blue `#DCEBFF`, flat: quiet background layers
-- Hot Pink `#FF2D8A` / `#D61F72`: the accent, one supporting shard at most, never the largest
+### Vocabulary
 
-**Compositions:** individual (one shard) · directional (one dominant shard and one or two in support, large, cropped off the edge) · modular (several, ordered, in an open field) · subtle (pale flat tints behind content).
+Eight elements, and nothing else:
 
-**Working rules:** up to four shards per composition (modular backgrounds excepted) · keep two shard widths clear of text, logo and trim · minimum 32 px / 10 mm long · at most one flipped shard per layout. Variety comes from scale, rotation, spacing and crop.
+| Element | What it is |
+|---|---|
+| Diagonal axis | A straight line at the composition's one angle (see Angles) |
+| Arc and partial circle | A circle, half or quarter circle, or an open arc, drawn from a grid intersection |
+| Angular plane | A large flat area bounded by straight lines: a triangle, trapezoid or polygon cut by the canvas edge |
+| Intersection | Where two lines or a line and an arc cross: the focal point of a composition |
+| Rectangular module | One or more whole grid cells, filled flat or left open |
+| Grid structure | The module grid itself, shown only when it helps the reader |
+| Cropped surface | A plane or circle so large that the canvas edge cuts it |
+| Construction line | A hairline that shows how the geometry was built |
 
-**Glass shard: about 1 in 10.** Glass is the exception, never the system. Across a series or campaign, roughly one shard in ten is glass; in any one layout, at most one, and every other shard stays flat.
-- *Where:* only on a dark surface: Navy, Midnight or the dark gradient. Never on a photograph (see below). Never on White, and treat Cloud and Light Grey as white: on near-white surfaces glass has nothing to show through and turns into a washed-out tint, so use a flat shard there. On a flat dark surface, let it overlap a flat shard so the glass has something to show.
-- *Which:* a supporting shard, never the largest. Blue only: the pink shard always stays flat.
-- *Recipe:* the same base shard and facet line · upper facet Light Blue `#7FB3FF` at 34%, lower facet Nova Blue `#1C63D3` at 46% · background blur 10 px, saturation 170%, brightness 108% · 1.5 px white outline and facet line at 70%. No drop shadow, glow or gradient.
-- *Placement:* clear of faces and text. One glass element per layout: a glass shard or a glass panel (section 7), never both.
+### Construction
 
-**Never:** 3D, gloss, metal, glow, grain or shadow · glass or transparency outside the one glass shard above · a gradient inside a shard · new polygons, arrows or chevrons · shards arranged into a star · dense repeating tiles · a giant copy of the logo star as decoration · a shard as a UI icon, bullet or button. A layout with no graphics is fully on brand.
+- **Module (m):** the canvas's short edge divided by 16. A 1080 px post: m = 67.5 px. A4: m ≈ 13 mm. 1920 × 1080: m = 67.5 px.
+- **Margin:** 1m on every side (about 6%, the same safe margin as section 11). Text and logo stay inside it. Geometry may run past it and off the edge.
+- **Grid:** square cells of 1m. Text, geometry and intersections align to cell lines. Larger modules are whole blocks of cells (2m, 4m, 8m).
+- **Circles:** centred on a grid intersection, which may sit on the canvas edge, in a corner or off the canvas. Radii are whole multiples of 4m (4m, 8m, 12m, 16m…). Concentric arcs step out by 4m, three at most. A quarter circle fills one square block exactly.
+- **Angles:** one angle family per composition. **24°** is the reference angle (the star's sweep) and the first choice for diagonals, but it is optional. **45°** (the diagonal of a square block) and **90°** (horizontal and vertical axes) are the others. Lines start and end on grid intersections or the canvas edge.
+- **Line weight:** construction lines are hairlines: 1 px per 1080 px of short edge on screen, 0.5 pt in print. One emphasis line may be twice that weight, in Nova Blue.
+- **Negative space:** at least 30 to 40% of the canvas stays empty (section 10). Filled geometry (planes, modules, circles) covers at most about a quarter of the canvas.
+- **Cropping:** large forms may bleed off the edge. Crop on purpose: show at least a quarter of a circle, and never leave a sliver thinner than 1m at an edge.
 
-With photography: **no shard sits on top of a photograph**, flat or glass. A shard may sit beside a photo, on the surrounding colour.
+### Four directions
 
-**Shard as a mask:** the shard's outline can also be the photo's frame, with the photo showing through one shard or a cluster of shards. Use it however suits the piece, one shard or a cluster, but go big: crop the mask off the frame, even so large that only an edge shows, so it reads as a cut rather than a cut-out shape. Keep the base shard's proportions and angle. Flat shards may sit beside the mask or along its edge; nothing sits on the photo inside it, and faces stay whole.
+Four ways of composing with the same vocabulary. They are complementary approaches within one system, not separate identities. Use one per piece. Vary them across a series.
+
+| | 01 Radial Grid | 02 Intersecting Planes | 03 Modular Grid | 04 Directional Depth |
+|---|---|---|---|---|
+| Idea | Growth, focus, expansion | Progress, partnership, scale | Structure, discipline, impact | Momentum, ambition, long-term progression |
+| Built from | Concentric arcs from one intersection, a horizontal and a vertical axis, one focal point, wide empty space | Two or three large angular planes crossing on one angle; blue, navy, silver and white surfaces meeting at sharp edges | Rectangular modules on the grid, quarter-circle cuts, one or two cobalt (Nova Blue) blocks, asymmetrical placement | Long diagonal planes on 24°, large cropped forms, a clear foreground and background |
+| Feels | Calm, balanced, sophisticated | Bold, architectural, confident | Precise, systematic, minimal | Dynamic, premium, contemporary |
+| Use for | Presentation covers, brand statements, web heroes, campaigns | Corporate decks, stationery, large signage, editorial, marketing collateral | Documents, business cards, reports, digital layouts, information graphics | Web banners, campaigns, deck dividers, environmental graphics, social covers |
+
+### Colour and surfaces
+
+Palette colours only (section 3). Geometry is never Hot Pink: pink stays a small mark doing one of its four jobs.
+
+- **Light (default):** White or Cloud surface · Silver construction lines · one Nova Blue plane, module or arc for emphasis · Navy for a second, quieter area if needed.
+- **Dark:** Navy or Midnight surface · Steel construction lines · Nova Blue and Light Blue planes · White text.
+- **Single colour:** every direction must still work as lines and flat areas in one colour: Midnight on White, White on Nova Blue, MonoBlack in print.
+- **Overlaps:** where two planes overlap, fill the overlap with the next darker tone on the blue ramp (Pale Blue → Light Blue → Nova Blue → Deep Blue → Navy → Midnight). That is the only way to show depth: no transparency, shadow, glow or 3D.
+- **Gradients:** planes, modules and circles are flat. The only gradients are the two background gradients in section 7, which Directional Depth may use as its background.
+- **Balance:** blue surfaces are emphasis, not the backdrop. Two filled colours plus the surface is usually enough.
+
+### Composition rules
+
+1. One dominant geometric idea per composition.
+2. Two or three geometric relationships at most in a standard layout (for example an arc and an axis, or a plane and a module).
+3. The grid controls alignment and proportion.
+4. Keep generous negative space.
+5. Typography carries the information. Geometry supports it and never sits behind body text.
+6. Use blue surfaces selectively, to set the hierarchy.
+7. Allow controlled asymmetry.
+8. Don't repeat the same composition across every application.
+9. The logo stays prominent and unaltered, with its clear space free of geometry.
+10. Every element has a clear compositional purpose. If it doesn't, remove it.
+
+A layout with no graphics is fully on brand.
+
+### With photography
+
+Geometry stays off photographs. A photo may instead fill a geometric frame: a rectangular module, a quarter circle or one edge of an angular plane. Use one frame per layout, keep faces whole, and let construction lines stop at the photo's edge. To set text on a photo, use the glass panel (section 7).
+
+### Avoid
+
+Dated corporate swooshes · random floating triangles · repeating shard or triangle patterns · generic tech graphics (circuit lines, nodes, hexagons) · more circles than the idea needs · grid lines everywhere · decorative construction marks (crosshairs, dimension labels) on finished pieces · 3D, bevels, glows and shadows · heavy gradients · dense geometric backgrounds · overly symmetrical, predictable layouts · geometry arranged into a star, or a giant copy of the logo star as decoration · geometry as a UI icon, bullet or button. Show construction grids only when they help the design, never as a permanent background.
+
+### Where it appears
+
+| Application | Direction and use |
+|---|---|
+| Business cards | Modular Grid: a quarter circle or one blue module in a corner; the back may carry a Radial arc |
+| Letterhead, envelopes, compliment slips | Modular Grid or Radial Grid: one corner element, a hairline along the margin |
+| Folders | Intersecting Planes across the cover, one plane over the spine |
+| Presentations | Radial Grid or Intersecting Planes on the cover; Directional Depth on dividers; content slides use the grid only |
+| Reports, proposals, company profile | Modular Grid covers and section openers; a photo in one module |
+| Website | Radial Grid or Directional Depth in the hero; sections stay plain |
+| Social media | Any direction, one idea per post; covers in Directional Depth |
+| Office signage, reception, glass manifestation | Directional Depth or Radial Grid at architectural scale, frosted or in flat colour |
+| Email signatures, UI icons, buttons | Never |
 
 ---
 
@@ -286,12 +342,12 @@ With photography: **no shard sits on top of a photograph**, flat or glass. A sha
 - **Corners:** 12 px for buttons · 6 px for panels and image frames · 4 px for chips · square for full-bleed photos · about 4% of the canvas width for the glass panel (40 px on a 1080 px post). Never pill shapes.
 - **Buttons:** one primary per view. Primary: Midnight fill, white Lato Bold, sentence case, 12 px corners, no shadow, optional trailing arrow; Nova Blue on hover, Deep Blue when pressed. On dark: white fill with Deep Blue text. Secondary: 1 px Midnight outline. Text link: Nova Blue.
 - **Glass panel:** a clear, frosted panel that holds text over a photograph.
-  - *Where:* over photography only (posts, banners, stories, a web hero or menu bar over a photo). Never on a flat surface, a gradient or a shard.
-  - *How many:* one per layout, and not alongside a glass shard (one glass element per layout).
+  - *Where:* over photography only (posts, banners, stories, a web hero or menu bar over a photo). Never on a flat surface, a gradient or a geometric plane.
+  - *How many:* one per layout.
   - *Recipe:* white at 24% opacity · background blur 12 px, saturation 170%, brightness 112% · 1.5 px white rim at 60% · a thin white highlight along the top edge and a soft inner glow · corners about 4% of the width. No drop shadow, no colour tint, no second gradient.
   - *Inside:* Midnight text (labels too), one phrase in Nova Blue, the pink dash, a Midnight-text call to action. The FullColour logo may sign off inside it.
   - *Placement:* keep it clear of faces, inside the 6% margin. Check that the text reads over what shows through. If the area behind is busy or dark, move the panel, raise the white to about 40%, or use a navy band instead.
-  - Shards never go behind, on or inside the panel.
+  - Geometry never goes behind, on or inside the panel.
 - **Icons:** Nova has no icon set yet. Use type, numbers and rules instead of stock line icons.
 
 ---
@@ -360,9 +416,9 @@ This is direction, not a rulebook. **Start from an idea, not a layout.** Find th
 - **The detail:** a close crop of something tangible, like a signed licence or office keys.
 - **The fact:** one verified figure or date, set very large, with its source.
 
-**Where to explore:** layout (type-led, photo-led, split, graphic-led or something new) · scale and contrast · cropping (full-bleed photos, shards cut off the edge, photos masked by a shard or a cluster) · series rhythm (alternate light and dark, a shard travelling across carousel slides) · motion · format.
+**Where to explore:** layout (type-led, photo-led, split, graphic-led or something new) · scale and contrast · cropping (full-bleed photos, large geometry cut off the edge, a photo framed by a module, quarter circle or angled plane) · series rhythm (alternate light and dark, one arc or plane continuing across carousel slides) · motion · format.
 
-**What keeps it Nova** (the only constants): the real logo file, symbol or wordmark only, small (around 5% of the width), with room around it · the composition rules in section 10 · Arsenal headlines and Lato text, one highlighted phrase · palette colours, mostly light, blue as the signature · a quiet touch of Hot Pink · flat shard graphics · true, checkable content.
+**What keeps it Nova** (the only constants): the real logo file, symbol or wordmark only, small (around 5% of the width), with room around it · the composition rules in section 10 · Arsenal headlines and Lato text, one highlighted phrase · palette colours, mostly light, blue as the signature · a quiet touch of Hot Pink · flat Precision Geometry, one idea at a time · true, checkable content.
 
 **Formats**
 
@@ -381,11 +437,15 @@ Keep text at least 6% of the short edge from every side. On 9:16, keep text out 
 
 Motion follows the same feel: calm, purposeful and forward. Everything moves along the brand's diagonal, lower-left to upper-right, and settles. Nothing bounces, spins or flashes.
 
-**Shards**
-- Slide in along their own axis (from lower-left toward upper-right), with a short fade.
-- Stagger a group by 80 to 150 ms. The pink shard, if there is one, arrives last.
-- Once in, they hold still, or drift very slowly (a few pixels per second) in long shots.
-- Never rotate, morph, scale-pop, glow or move in 3D.
+**Geometry: the grid decides how things move.** Motion shows the rules of section 6, not effects. Everything stays flat.
+- *Landing:* every form arrives at its exact grid position and stops. No overshoot, no bounce.
+- *Arcs:* grow from their intersection in 4m steps, or sweep open around their own centre like an aperture.
+- *Planes:* slide along their own edge, often on a construction line placed first. Where planes cross, the overlap recolours as they move.
+- *Modules:* move cell to cell, or appear on a cut. The leader moves first; the others follow 80 to 150 ms apart.
+- *Camera:* travels along 24° or straight up. Depth comes from layers moving at different speeds (parallax), never from blur or 3D.
+- Once in, forms hold still, or loop calmly (backgrounds, web heroes).
+- Never: line-by-line "blueprint" drawing, rotating, morphing, scale pops, glows, blur, 3D, or geometry animated over a photo.
+- Reference films (a 15 s 9:16 hero and one loop per direction in 9:16, 4:5 and 16:9) are built from one engine in `../motion/precision-geometry/`; the guide's chapter 06 runs the same code live.
 
 **Type**
 - Headlines rise 12 to 24 px and fade in, line by line or word by word.
@@ -404,11 +464,13 @@ Motion follows the same feel: calm, purposeful and forward. Everything moves alo
 | Movement | Duration | Easing |
 |---|---|---|
 | Interface (hover, menus) | 150 to 250 ms | ease-out |
-| Shard entrance | 900 to 1600 ms | `cubic-bezier(.16, .8, .24, 1)` |
+| Geometry entrance | 900 to 1600 ms | `cubic-bezier(.16, .8, .24, 1)` |
+| Arc step / sweep | 550 / 800 ms | `cubic-bezier(.16, .8, .24, 1)` |
+| Camera move, plane travel | 1.2 to 2 s | `cubic-bezier(.65, 0, .35, 1)` |
 | Text entrance | 500 to 900 ms | `cubic-bezier(.2, .7, .2, 1)` |
 | Scene transition | 400 to 700 ms | ease-in-out |
 
-**Transitions:** hard cuts, a shard wipe along the 24° line, or a cross-fade. No whip pans, glitches, light leaks or spinning cubes.
+**Transitions:** hard cuts, a plane wiping across on the composition's angle, or a cross-fade. No whip pans, glitches, light leaks or spinning cubes.
 
 **End card (2 to 3 seconds):** Midnight or White background · the logo, centred or lower left, about 20% of the width (the one place it is clearly larger) · one line of copy or the website `[website]` · a pink dash.
 
@@ -463,7 +525,6 @@ The hex values in section 3 are the masters for screens. Ink on paper can't repr
 | Light Blue `#7FB3FF` | 56 22 0 0 | 54 22 0 0 | |
 | Pale Blue `#DCEBFF` | 18 4 0 0 | 14 4 0 0 | |
 | Hot Pink `#FF2D8A` | 0 87 12 0 | 0 99 2 0 | 212 C * |
-| Hot Pink facet `#D61F72` | 10 95 20 1 | 7 100 12 5 | |
 
 CMYK is listed as C M Y K. The coated values use ISO Coated v2 (FOGRA39) and the uncoated values use PSO Uncoated (FOGRA47), the standards most UAE offset printers work to. Ask the printer which profile they use; if it's a different one, convert from the hex values with their profile.
 
@@ -475,7 +536,7 @@ Pantone references are the nearest match, for spot-colour jobs. Use the C (coate
 - **Pantone spot colour** for one- and two-colour jobs, and where a colour must match exactly every time: signage, merchandise, long stationery runs.
 - **One colour:** the MonoBlack logo, or the Flat symbol.
 - **Stamps, embossing, debossing, foil and engraving:** the Flat symbol or the MonoBlack and MonoWhite files. Never the dimensional full-colour logo.
-- Glass (section 6 and 7) is screen-only. In print, every shard is flat.
+- The glass panel (section 7) is screen-only. In print, all geometry is flat. Construction hairlines print at 0.5 pt minimum.
 
 ### Text in print
 
@@ -497,7 +558,7 @@ The feel in print is the same as on screen: calm, clear, premium, not glossy.
 | Brochures, reports | Matt or silk coated, 150 to 170 gsm text, 300 to 350 gsm cover |
 
 - **Bright or neutral white paper, never cream or ivory:** warm paper turns the blues green.
-- **Finishes:** matt or uncoated only. At most one special finish per item: a blind emboss or deboss of the symbol, or silver foil on the symbol. No gloss, spot UV or holographic foil, and no special finish on shards.
+- **Finishes:** matt or uncoated only. At most one special finish per item: a blind emboss or deboss of the symbol, or silver foil on the symbol. No gloss, spot UV or holographic foil, and no special finish on the geometry.
 
 ### Sizes
 
@@ -524,14 +585,14 @@ The feel in print is the same as on screen: calm, clear, premium, not glossy.
 
 ## 15. Working with tools
 
-**The principle:** AI generates **photos and footage**. The design (logo, type, shards, layout) is **assembled from the real files**. Image and video generators can't place the logo at an exact size or render Arsenal, so they should never be asked for the finished design.
+**The principle:** AI generates **photos and footage**. The design (logo, type, geometry, layout) is **assembled from the real files**. Image and video generators can't place the logo at an exact size or render Arsenal, so they should never be asked for the finished design.
 
 ### Image generators (ChatGPT, Midjourney, Firefly and similar)
 Upload this file and **one** logo PNG (the version for your background, from `Nova Ventures Logo Package/01 Horizontal/PNG/`).
 
 The chat model writes its own short prompt for the image model, and details get lost. Ask it to include this brief word for word:
 
-> Poster for Nova Ventures. Light, airy, editorial layout with 30 to 40% of the canvas left empty, few elements, clear type hierarchy (one large headline, one small supporting line, small details). Headline in a light, thin-stroked humanist sans-serif, regular weight, never bold, sentence case; one phrase in blue (#1C63D3). Body text in a clean rounded sans-serif, grey (#5B6472). Colours: white and very light grey, navy (#102A50) and Nova Blue (#1C63D3), with at most two tiny hot pink (#FF2D8A) marks: a short thin dash before the label, and the key figure. Logo small, around 5% of the width, the star symbol alone, in a corner, with nothing written beside or under it. Photo natural and unfiltered, colours true to life, no haze or wash over it. Graphics only flat, solid, slim angled blades in blue, never transparent, never over the photo. Numbers and short text under thin rules instead of icons. One clear call to action. A small source and date line for news.
+> Poster for Nova Ventures. Light, airy, editorial layout with 30 to 40% of the canvas left empty, few elements, clear type hierarchy (one large headline, one small supporting line, small details). Headline in a light, thin-stroked humanist sans-serif, regular weight, never bold, sentence case; one phrase in blue (#1C63D3). Body text in a clean rounded sans-serif, grey (#5B6472). Colours: white and very light grey, navy (#102A50) and Nova Blue (#1C63D3), with at most two tiny hot pink (#FF2D8A) marks: a short thin dash before the label, and the key figure. Logo small, around 5% of the width, the star symbol alone, in a corner, with nothing written beside or under it. Photo natural and unfiltered, colours true to life, no haze or wash over it. Graphics, if any: one quiet geometric idea, such as a few hairline construction lines with a partial circle, or one large flat angled plane cropped by the edge, in blue, navy or silver, flat, never transparent, never over the photo, no swooshes or floating triangles. Numbers and short text under thin rules instead of icons. One clear call to action. A small source and date line for news.
 
 - Upload this file, and ask for a photo or a background only, with clear space for text.
 - Place the real logo and type afterwards, in a design tool or HTML.
@@ -541,7 +602,7 @@ Photography style block (add the subject at the start):
 > [Subject], editorial documentary photograph, real location in the UAE, natural daylight, neutral true-to-life colour, moderate contrast, minimal editing, shot on a full-frame camera with a 35mm lens, sharp focus, realistic skin texture, people mid-task and unposed, clean uncluttered composition with open space on one side for text, calm, confident, professional mood.
 
 ### Video generators (Runway, Veo, Kling, Sora and similar)
-- Generate footage and b-roll only. Add the logo, captions, shards and end card in editing.
+- Generate footage and b-roll only. Add the logo, captions, geometry and end card in editing.
 - Ask for slow, steady camera moves and real places.
 
 Footage style block (add the subject and camera move at the start):
@@ -549,12 +610,12 @@ Footage style block (add the subject and camera move at the start):
 
 ### Coding agents (Claude Code, Codex, Cursor and similar)
 - Read this file in full.
-- Build posters, decks, pages and motion in HTML, CSS and SVG, linking the real logo files and fonts. Draw shards from the geometry in section 6.
+- Build posters, decks, pages and motion in HTML, CSS and SVG, linking the real logo files and fonts. Build graphics on the Precision Geometry grid in section 6 (module = short edge ÷ 16).
 - Export stills with headless Chrome. Animate with CSS, GSAP or a video framework; follow section 12.
 - Check the render against section 16 before delivering.
 
 ### Canva and Figma
-- Set up a brand kit: upload Arsenal and Lato from `Fonts/`, add the palette from section 3 (including Hot Pink), and upload the logos from `Nova Ventures Logo Package/` and the shards from `06 Shard/`.
+- Set up a brand kit: upload Arsenal and Lato from `Fonts/`, add the palette from section 3 (including Hot Pink), and upload the logos from `Nova Ventures Logo Package/`. Set up the 16-module grid from section 6 as a layout guide.
 - Build templates as starting points, not fixed layouts, and vary them per section 11.
 - AI features in these tools follow the same rule: photos and copy drafts, not logos or type.
 
@@ -566,8 +627,8 @@ Footage style block (add the subject and camera move at the start):
 - 30 to 40% of the canvas empty? Nothing left that could be taken out? Three type levels at most, with the headline clearly read first?
 - Arsenal Regular (a sans-serif, not a serif) and Lato only, with one highlighted phrase?
 - Every colour from section 3, mostly light, with pink kept to one or two small marks doing different jobs?
-- Shards flat, on the 24° angle, clear of text?
-- No shard on a photo? At most one glass element: a panel over a photo, or a supporting blue shard on a dark surface? Clear of faces, with text that reads at a glance?
+- Graphics: one geometric idea, two or three relationships at most, on the grid, flat, clear of text and the logo? Could any element come out?
+- No geometry on a photo? At most one glass panel, over a photo, clear of faces, with text that reads at a glance?
 - One clear action, no checkmark bubbles, no boxes, no shadows, no 3D?
 - Photos real, honest and unfiltered, with places shown as they are?
 - Every word proofread, and every figure, date and source checked? Placeholders still marked?
@@ -585,7 +646,6 @@ Footage style block (add the subject and camera move at the start):
 | Dark background logo | `Nova Ventures Logo Package/01 Horizontal/SVG/NovaVentures_Horizontal_Reversed.svg` |
 | On Nova Blue or photos | `Nova Ventures Logo Package/01 Horizontal/SVG/NovaVentures_Horizontal_MonoWhite.svg` |
 | Icons and avatars | `Nova Ventures Logo Package/05 Digital/` |
-| Shards | `Nova Ventures Logo Package/06 Shard/` |
 | Fonts | `Fonts/` |
 | Reference photos | `images/` |
 | Visual guide for people | `index.html` |

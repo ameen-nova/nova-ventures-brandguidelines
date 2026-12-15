@@ -31,7 +31,5 @@ NOTES
 - 05 Digital: favicon.ico (16/32/48), icons, Apple touch icon and 800 px social avatars, all from the full-colour symbol.
 - PDF colour is RGB. Ask the printer to convert with their CMYK profile and proof Pantone matches.
 
-06 SHARD
-- The Shard System base shard: a long faceted blade (length 100 : width 18) laid on the 24° angle of the star’s sweep. Four anchor points: two tips, two shoulders.
-- NovaVentures_Shard_Master_TwoTone (Nova Blue + Deep Blue facet) is the default; _Navy (Navy + Midnight) and _White (White + Pale Blue) for other backgrounds; _NovaBlue and _PaleTint are flat single-tone versions.
-- Build every composition from these files. Rules, including the one glass shard, are in BRAND.md section 6.
+BRAND GRAPHICS
+- Precision Geometry (BRAND.md section 6) is built on the grid and has no master files. The old 06 Shard folder was removed in December 2026 and is still in git history.
