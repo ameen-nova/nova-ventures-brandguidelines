@@ -22,7 +22,7 @@ If `BRAND.md` and `index.html` disagree, `BRAND.md` wins.
 | Brand book | `BRAND.md` |
 | Visual guide | `index.html` |
 | Logos | `Nova Ventures Logo Package/` (see its `README.txt`) |
-| Fonts | `Fonts/Arsenal/`, `Fonts/Lato/` |
+| Fonts | `Fonts/Arsenal/`, `Fonts/Lato/`, `Fonts/IBM Plex Sans Arabic/` |
 | Reference photos | `images/` (generated placeholders, not for public use) |
 
 ## Don't

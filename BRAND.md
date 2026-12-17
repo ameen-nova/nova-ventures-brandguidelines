@@ -1,6 +1,6 @@
 # Nova Ventures Brand Book
 
-Version 1.1 · December 2026 (graphics replaced by Precision Geometry)
+Version 1.2 · December 2026 (tagline, sharper positioning, key messages, boilerplate, house style and Arabic added)
 
 This is the single source of truth for the Nova Ventures brand. It is written to be read by people and by AI tools. Use it to make anything: posters, social posts, carousels, presentations, documents, web pages, motion graphics and video.
 
@@ -23,11 +23,12 @@ This is the single source of truth for the Nova Ventures brand. It is written to
 | | |
 |---|---|
 | Brand idea (internal only, never printed on creatives) | Business beyond borders. |
+| Tagline (public sign-off) | From first licence to what's next. |
 | Value proposition | Your UAE business setup, made simpler. |
 | Trust message | Clear guidance from people who understand the process. |
 | Promise | Clear guidance. Reliable support. Real opportunities. |
 | Communication principle | Clarity builds confidence. |
-| Positioning | An expert, efficient, end-to-end business setup and consultancy partner in the UAE. |
+| Positioning | For founders and companies building in the UAE, Nova Ventures is the business setup partner that makes every step clear: honest options, costs in writing and one team from first licence to what's next. |
 
 **Purpose:** enable opportunity without borders.
 **Vision:** a trusted partner for global business in the UAE.
@@ -46,6 +47,15 @@ This is the single source of truth for the Nova Ventures brand. It is written to
 | Established business owners | Efficiency and expansion | Practical solutions, continuity |
 | Investors | To make informed decisions | Clear information, credible support |
 | Channel partners | Reliable coordination | Clear communication, partnership support |
+
+**What sets Nova apart.** Most setup consultancies compete on speed and price. Nova competes on clarity: clients know their options, their costs and their next step before they sign anything. Four proof points, each one something the client can see (they come from the service catalogue, November 2026):
+
+| Proof point | What the client gets |
+|---|---|
+| Side by side | Free zone and mainland options compared on cost, permitted activities, visas and office rules |
+| Costs in writing | An itemised quote in AED before they commit: authority fees, premises, visas and Nova's fee |
+| One team after the licence | Visas, bank account, Corporate Tax and VAT, accounting and renewals, handled by the same team |
+| Honest timelines | Typical ranges, and a plain answer on what depends on the authority or the bank |
 
 **The look and feel in one line:** calm, clear, information-led and editorial. Mostly light, flat surfaces, generous space. A premium consultancy, not a tech startup and not a sales flyer.
 
@@ -72,7 +82,8 @@ Nova sounds like an expert who makes things clear: knowledgeable, professional, 
 | Instead of | Write |
 |---|---|
 | Unlock your global business potential. | Setting up your business in the UAE shouldn't be complicated. |
-| Your gateway to global opportunities. | From your first licence to your next stage of growth. |
+| Your gateway to global opportunities. | Once your licence is issued, we start on your visas and bank account. |
+| Empowering businesses beyond borders. | Clear answers. Practical support. A better way to set up. |
 | Seamless, hassle-free solutions. | We tell you which documents you need, and we handle the submissions. |
 
 **Words**
@@ -87,6 +98,47 @@ Nova sounds like an expert who makes things clear: knowledgeable, professional, 
 | Speak to our team | Unlock your potential today |
 
 **Calls to action:** Speak to an advisor · Explore packages · Get started · Understand your options. Sentence case.
+
+### Tagline
+
+**From first licence to what's next.**
+
+The promise in one line: Nova starts with the licence and stays for what follows, from visas and banking to tax and growth. "Business beyond borders" stays internal; the tagline is the public line.
+
+- **Use it on:** presentation covers, the website hero or footer, the video end card, email signatures, the company profile and proposal covers.
+- **Not on:** every social post. A post says its own one idea; the tagline is a sign-off, not a headline.
+- **Write it exactly:** sentence case, "licence" with a c, the apostrophe in "what's", the full stop. Never shorten, rephrase or translate it word for word.
+- **Never part of the logo:** it never sits beside or under the logo as a lockup (section 5). Set it as text, with the logo's clear space kept free.
+
+### Key messages
+
+| Message | Proof |
+|---|---|
+| Your UAE business setup, made simpler. | Clear guidance, reliable support and end-to-end services. |
+| More than registration. A long-term partner. | We support you beyond company formation: visas, banking, tax, accounting and renewals. |
+| Local expertise with a global outlook. | Helping businesses from around the world enter and grow in the UAE. |
+| Costs in writing, before you commit. | An itemised quote in AED: authority fees, premises, visas and our fee. |
+| Honest about what we control. | Typical timelines as ranges; the authority or the bank makes the final decision, and we say so. |
+
+### Boilerplate
+
+Use these word for word wherever Nova needs to introduce itself.
+
+- **Short (bios, listings, directories):** Nova Ventures helps founders set up and run their business in the UAE: company formation, visas, banking, tax and ongoing support, explained clearly.
+- **Long (proposals, press, About pages):** Nova Ventures is a UAE business setup consultancy. We help founders and companies choose the right free zone or mainland structure, then handle the licence, visas, bank account, Corporate Tax and VAT, accounting and renewals. Every client gets a side-by-side comparison and an itemised quote in AED before they commit, and one team that stays with them after the licence is issued.
+
+### House style
+
+| Topic | Rule |
+|---|---|
+| Spelling | UK English: licence (noun), organisation, programme, centre. "Nova Ventures" in full on first mention, "Nova" after. |
+| Terms | free zone, mainland, trade licence, residency visa in lower case. Golden Visa, Emirates ID, Corporate Tax, VAT with capitals. Authorities as they write themselves: IFZA, DMCC, RAKEZ, Meydan Free Zone. |
+| Money | AED before the number, comma for thousands: AED 12,500. Never "Dhs" or "AED12500". |
+| Dates and time | 17 December 2026 (no ordinal, no comma). Ranges as "2 to 4 weeks", never "2-4 wks". |
+| Numbers | Figures for all numbers in social posts and UI; spell out one to nine in long-form text. |
+| Headlines | Sentence case. Questions are welcome; exclamation marks are not. |
+| Promises | Never "guaranteed", "instant", "100% approval" or "fastest". Quote timings as typical and name who decides. |
+| Facts | Every figure, rule or date carries a named source and its date. |
 
 **Earn every claim.** Never publish a number (years in business, companies formed, clients served) until it is verified. No guaranteed approvals, fixed timings, universal eligibility or "lowest price". Testimonials only with the client's name, business and permission.
 
@@ -204,7 +256,25 @@ Left-align. Centre only short, single statements. Body text 50 to 75 characters 
 
 **Fallback** where the fonts can't load: Trebuchet MS for headlines, Arial for text. In an AI tool that can't use the real fonts, choose the closest light humanist sans for headlines and say so.
 
-**Font files:** `Fonts/Arsenal/Arsenal-Regular.ttf`, `Fonts/Arsenal/Arsenal-Italic.ttf`, `Fonts/Lato/Lato-Regular.ttf`, `Fonts/Lato/Lato-Bold.ttf`, `Fonts/Lato/Lato-Italic.ttf`. Both are free under the Open Font License.
+**Font files:** `Fonts/Arsenal/Arsenal-Regular.ttf`, `Fonts/Arsenal/Arsenal-Italic.ttf`, `Fonts/Lato/Lato-Regular.ttf`, `Fonts/Lato/Lato-Bold.ttf`, `Fonts/Lato/Lato-Italic.ttf`, `Fonts/IBM Plex Sans Arabic/IBMPlexSansArabic-Regular.ttf`, `Fonts/IBM Plex Sans Arabic/IBMPlexSansArabic-SemiBold.ttf`. All are free under the Open Font License.
+
+### Arabic
+
+**IBM Plex Sans Arabic** is the Arabic typeface, one family for every job. It is a clean humanist sans that sits comfortably beside Arsenal and Lato.
+
+| Job | Arabic | Matches |
+|---|---|---|
+| Headlines | IBM Plex Sans Arabic Regular 400 | Arsenal Regular |
+| Body and lead text | IBM Plex Sans Arabic Regular 400 | Lato Regular |
+| Small headings, labels, buttons | IBM Plex Sans Arabic SemiBold 600 | Lato Bold |
+
+- **Right to left:** Arabic layouts mirror. Text aligns right, the label and its pink dash sit on the right, geometry enters from the other side. Photos and the logo are never flipped.
+- **No tracking:** never letter-space Arabic or stretch it with kashida. Arabic has no capitals, so labels use SemiBold, not spaced caps.
+- **Size up:** set Arabic about 10 to 15% larger than the English beside it. Body line height 1.7 to 1.8.
+- **Digits:** use 0 to 9 for prices, dates and figures in both languages, so they read the same everywhere.
+- **Written, not translated:** a native Arabic writer adapts every piece. Never publish machine translation, and have every Arabic text checked before it goes out.
+- **Bilingual pieces:** each language gets its own column, side or page. Never alternate English and Arabic line by line. English leads on social and web unless the piece is made for an Arabic audience.
+- **The Arabic name and logo:** there is no Arabic logo yet. Until one is designed, use the English logo in Arabic layouts, and never set an Arabic name next to it as if it were part of the logo. Signage and official documents may need the registered Arabic trade name: use it exactly as it appears on the trade licence.
 
 ---
 
@@ -233,6 +303,8 @@ On white, Cloud or Light Grey gives the silver sweep more contrast than pure whi
 **Clear space:** x = the height of the N in NOVA, on every side.
 
 **Minimum width:** horizontal 170 px / 40 mm · vertical 100 px / 25 mm · symbol 48 px / 8 mm. For favicons and app icons use the files in `05 Digital`.
+
+**Co-branding:** next to a free zone, authority, bank or partner logo, Nova's logo is the same visual size or smaller, the two are separated by clear space at least twice x (or a 1 px Mid Grey rule), and each logo keeps its own colours. Use a partner's logo only with their permission and from their own files, and never imply an endorsement that doesn't exist.
 
 **Lockups:** horizontal (default for documents, decks and web) · vertical (square layouts, limited width) · symbol (posters, social stills, avatars, icons) · wordmark (posters and social stills, on its own; elsewhere only when the symbol appears nearby).
 
@@ -472,7 +544,7 @@ Motion follows the same feel: calm, purposeful and forward. Everything moves alo
 
 **Transitions:** hard cuts, a plane wiping across on the composition's angle, or a cross-fade. No whip pans, glitches, light leaks or spinning cubes.
 
-**End card (2 to 3 seconds):** Midnight or White background · the logo, centred or lower left, about 20% of the width (the one place it is clearly larger) · one line of copy or the website `[website]` · a pink dash.
+**End card (2 to 3 seconds):** Midnight or White background · the logo, centred or lower left, about 20% of the width (the one place it is clearly larger) · one line of copy, usually the tagline "From first licence to what's next.", or the website `[website]` · a pink dash.
 
 **Reduced motion:** for web, respect `prefers-reduced-motion` and show the final state without animation.
 
@@ -615,7 +687,7 @@ Footage style block (add the subject and camera move at the start):
 - Check the render against section 16 before delivering.
 
 ### Canva and Figma
-- Set up a brand kit: upload Arsenal and Lato from `Fonts/`, add the palette from section 3 (including Hot Pink), and upload the logos from `Nova Ventures Logo Package/`. Set up the 16-module grid from section 6 as a layout guide.
+- Set up a brand kit: upload Arsenal, Lato and IBM Plex Sans Arabic from `Fonts/`, add the palette from section 3 (including Hot Pink), and upload the logos from `Nova Ventures Logo Package/`. Set up the 16-module grid from section 6 as a layout guide.
 - Build templates as starting points, not fixed layouts, and vary them per section 11.
 - AI features in these tools follow the same rule: photos and copy drafts, not logos or type.
 
@@ -633,6 +705,8 @@ Footage style block (add the subject and camera move at the start):
 - Photos real, honest and unfiltered, with places shown as they are?
 - Every word proofread, and every figure, date and source checked? Placeholders still marked?
 - Would an international client new to UAE business setup understand it on first read?
+- House style followed (UK spelling, AED 12,500, 17 December 2026, no guarantees)? The tagline, if used, written exactly and kept off the logo?
+- Arabic: set right to left in IBM Plex Sans Arabic, written or checked by a native writer, never machine-translated?
 - For print: CMYK or Pantone values from section 14, 3 mm bleed, fonts embedded, small text in black only, and a printed proof approved?
 
 ---
@@ -646,6 +720,6 @@ Footage style block (add the subject and camera move at the start):
 | Dark background logo | `Nova Ventures Logo Package/01 Horizontal/SVG/NovaVentures_Horizontal_Reversed.svg` |
 | On Nova Blue or photos | `Nova Ventures Logo Package/01 Horizontal/SVG/NovaVentures_Horizontal_MonoWhite.svg` |
 | Icons and avatars | `Nova Ventures Logo Package/05 Digital/` |
-| Fonts | `Fonts/` |
+| Fonts | `Fonts/` (Arsenal, Lato, IBM Plex Sans Arabic) |
 | Reference photos | `images/` |
 | Visual guide for people | `index.html` |

@@ -5,7 +5,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arsenal:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arsenal:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700;900&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap">
 <style>
 /* Layout: navy chapter rail on the left, light "document" column on the right; every chapter opens with a numbered header and facet accent.
    Single committed light look so brand colours always render true. */
@@ -30,6 +30,7 @@
 
   --font-display: "Arsenal", "Trebuchet MS", "Segoe UI", sans-serif;
   --font-body: "Lato", "Helvetica Neue", Arial, sans-serif;
+  --font-arabic: "IBM Plex Sans Arabic", Tahoma, sans-serif;
 
   --shadow-soft: 0 18px 40px -18px rgba(11, 27, 53, .22);
   --shadow-contact: 0 2px 6px rgba(11, 27, 53, .10);
@@ -694,6 +695,8 @@ svg.nf { display: block; }
 @media (max-width: 560px) {
   .grid.g3, .grid.g4, .grid.g5 { grid-template-columns: minmax(0, 1fr); }
 }
+.ar{direction:rtl;text-align:right;font-family:var(--font-arabic);letter-spacing:0}
+.boiler{color:var(--charcoal);margin-top:8px}
 </style>
 
 
@@ -719,7 +722,7 @@ svg.nf { display: block; }
       <li><a href="#print"><span>12</span>Print</a></li>
     </ol>
   </nav>
-  <div class="foot">Brand Guidelines v1.1<br>December 2026</div>
+  <div class="foot">Brand Guidelines v1.2<br>December 2026</div>
 </aside>
 
 <main id="top">
@@ -737,7 +740,7 @@ svg.nf { display: block; }
     <div class="meta rise" style="--d:.5s">
       <div><b>Client</b>Nova Ventures, UAE</div>
       <div><b>Document</b>Brand identity guidelines</div>
-      <div><b>Version</b>1.1</div>
+      <div><b>Version</b>1.2</div>
       <div><b>Issued</b>December 2026</div>
     </div>
   </div>
@@ -784,7 +787,8 @@ svg.nf { display: block; }
           <p class="muted" style="max-width:56ch">Nova Ventures simplifies the journey of establishing and growing a business in the UAE by bringing company formation, visa services and ongoing business support together.</p>
         </div>
         <dl class="kv" style="margin:0">
-          <div><dt>Positioning</dt><dd style="margin:0">An expert, efficient, end-to-end business setup and consultancy partner in the UAE.</dd></div>
+          <div><dt>Positioning</dt><dd style="margin:0">For founders and companies building in the UAE, the business setup partner that makes every step clear: honest options, costs in writing and one team from first licence to what’s next.</dd></div>
+          <div><dt>Tagline</dt><dd style="margin:0">From first licence to what’s next.</dd></div>
           <div><dt>Promise</dt><dd style="margin:0">Clear guidance and dependable support throughout the business setup journey.</dd></div>
           <div><dt>Impression</dt><dd style="margin:0">“They understand what I need, explain it clearly, and can help me handle the process.”</dd></div>
         </dl>
@@ -794,7 +798,7 @@ svg.nf { display: block; }
     <div class="block">
       <div class="pillar4">
         <div><p class="eyebrow">Purpose · Why we exist</p><h4>Enable opportunity without borders.</h4><p>We help individuals and businesses establish, grow and expand in the UAE by making the process clear, accessible and reliable.</p></div>
-        <div><p class="eyebrow">Vision · Where we’re going</p><h4>A trusted partner for global business in the UAE.</h4><p>A leading consultancy known for clarity, expertise and genuine support in helping businesses unlock opportunities in the UAE and beyond.</p></div>
+        <div><p class="eyebrow">Vision · Where we’re going</p><h4>A trusted partner for global business in the UAE.</h4><p>Known for clarity, expertise and genuine support, helping businesses grow in the UAE and beyond.</p></div>
         <div><p class="eyebrow">Mission · What we do</p><h4>Simplify UAE business setup and beyond.</h4><p>Clear guidance, practical solutions and ongoing support for company formation, visas and business services, so clients can focus on growth.</p></div>
         <div><p class="eyebrow">Brand essence</p><h4>Business beyond borders.</h4><p>A concise expression of our ambition, our international perspective and the opportunities we help create for our clients.</p></div>
       </div>
@@ -858,6 +862,17 @@ svg.nf { display: block; }
           </div>
         </div>
       </div>
+    </div>
+
+    <div class="block" id="apart">
+      <div class="block-head"><p class="eyebrow">What sets us apart</p><h3>Clarity, not just speed and price</h3><p>Most setup consultancies compete on speed and price. Nova competes on clarity: clients know their options, their costs and their next step before they sign anything. Each proof point is something the client can see.</p></div>
+      <div class="grid g4">
+        <div class="card"><h4>Side by side</h4><p>Free zone and mainland options compared on cost, permitted activities, visas and office rules.</p></div>
+        <div class="card"><h4>Costs in writing</h4><p>An itemised quote in AED before they commit: authority fees, premises, visas and our fee.</p></div>
+        <div class="card"><h4>One team after the licence</h4><p>Visas, bank account, Corporate Tax and VAT, accounting and renewals, handled by the same team.</p></div>
+        <div class="card"><h4>Honest timelines</h4><p>Typical ranges, and a plain answer on what depends on the authority or the bank.</p></div>
+      </div>
+      <p class="note">Proof points taken from the Nova Ventures service catalogue (November 2026). Keep them in step with the services Nova actually offers.</p>
     </div>
 
     <div class="block">
@@ -968,6 +983,10 @@ svg.nf { display: block; }
         <div><div class="logo-stage" style="background:var(--light-blue);border-color:var(--light-blue)"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNzExIiBoZWlnaHQ9IjIzMSIgdmlld0JveD0iMCAwIDcxMSAyMzEiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik0yODMuMjM1IDE3Mi43MzhWNTAuNDU4MkgyOTguMDk3TDM2MC41NTQgMTUxLjI5MkwzNTkuOTkgMTQ2Ljc3N1Y1MC40NTgySDM3MC4zMzZWMTcyLjczOEgzNTcuOTJMMjkyLjgzIDY4LjUxODFIMjkyLjY0MkwyOTMuNTgyIDc0LjM0OTlWMTcyLjczOEgyODMuMjM1Wk00NDkuNDE3IDE3NC42MkM0MzguNTA2IDE3NC42MiA0MjkuMSAxNzIuMTExIDQyMS4xOTkgMTY3LjA5NUM0MTMuNDIzIDE2Mi4wNzggNDA3LjQ2NiAxNTQuODY3IDQwMy4zMjcgMTQ1LjQ2QzM5OS4xODggMTM1LjkyOSAzOTcuMTE5IDEyNC43MDQgMzk3LjExOSAxMTEuNzg2QzM5Ny4xMTkgOTguODY4NiAzOTkuMTg4IDg3LjcwNjYgNDAzLjMyNyA3OC4zMDA1QzQwNy40NjYgNjguNzY4OSA0MTMuNDIzIDYxLjQ5NDggNDIxLjE5OSA1Ni40NzgyQzQyOS4xIDUxLjMzNjEgNDM4LjUwNiA0OC43NjUxIDQ0OS40MTcgNDguNzY1MUM0NjAuMzI4IDQ4Ljc2NTEgNDY5LjczNSA1MS4zMzYxIDQ3Ny42MzYgNTYuNDc4MkM0ODUuNTM3IDYxLjQ5NDggNDkxLjU1NyA2OC43Njg5IDQ5NS42OTYgNzguMzAwNUM0OTkuOTYgODcuNzA2NiA1MDIuMDkyIDk4Ljg2ODYgNTAyLjA5MiAxMTEuNzg2QzUwMi4wOTIgMTI0LjcwNCA0OTkuOTYgMTM1LjkyOSA0OTUuNjk2IDE0NS40NkM0OTEuNTU3IDE1NC44NjcgNDg1LjUzNyAxNjIuMDc4IDQ3Ny42MzYgMTY3LjA5NUM0NjkuNzM1IDE3Mi4xMTEgNDYwLjMyOCAxNzQuNjIgNDQ5LjQxNyAxNzQuNjJaTTQ0OS40MTcgMTY1LjU5QzQ2MS40NTcgMTY1LjU5IDQ3MC42NzUgMTYxLjAxMiA0NzcuMDcxIDE1MS44NTdDNDgzLjU5MyAxNDIuNzAxIDQ4Ni44NTQgMTI5LjM0NSA0ODYuODU0IDExMS43ODZDNDg2Ljg1NCA5NC4zNTM2IDQ4My41OTMgODAuOTk2OSA0NzcuMDcxIDcxLjcxNjFDNDcwLjY3NSA2Mi40MzU0IDQ2MS40NTcgNTcuNzk1IDQ0OS40MTcgNTcuNzk1QzQzNy41MDMgNTcuNzk1IDQyOC4zNDcgNjIuNDM1NCA0MjEuOTUxIDcxLjcxNjFDNDE1LjU1NSA4MC45OTY5IDQxMi4zNTcgOTQuMzUzNiA0MTIuMzU3IDExMS43ODZDNDEyLjM1NyAxMjkuMzQ1IDQxNS40OTIgMTQyLjcwMSA0MjEuNzYzIDE1MS44NTdDNDI4LjE1OSAxNjEuMDEyIDQzNy4zNzcgMTY1LjU5IDQ0OS40MTcgMTY1LjU5Wk01NTEuMTI2IDE3Mi43MzhMNTExLjI0NCA1MC40NTgySDUyNi4xMDVMNTYxLjY2MSAxNjIuMjAzTDU5Ny43OCA1MC40NTgySDYwOC4zMTVMNTY3LjY4MSAxNzIuNzM4SDU1MS4xMjZaTTYwNC42MDYgMTcyLjczOEw2NDUuODA1IDUwLjQ1ODJINjYyLjU0OEw3MDIuOTk0IDE3Mi43MzhINjg4LjEzMkw2NzUuMzQgMTM1LjExNEg2MjcuMzY4TDYxNC41NzYgMTcyLjczOEg2MDQuNjA2Wk02MzAuMDAyIDEyNy40MDFINjcyLjg5NEw2NTEuNjM2IDYxLjM2OTRMNjMwLjAwMiAxMjcuNDAxWiIgZmlsbD0idXJsKCNwYWludDBfbGluZWFyXzRfMTE3KSIvPgo8cGF0aCBkPSJNMzA1Ljg2NCAxOTguMDMyTDI5NS41NjUgMjIzLjMwNkgyOTIuNDk2TDI4Mi4xOTYgMTk4LjAzMkgyODQuOTNDMjg1LjIzNiAxOTguMDMyIDI4NS40ODIgMTk4LjEwOSAyODUuNjcxIDE5OC4yNjJDMjg1Ljg1OSAxOTguNDE1IDI4NiAxOTguNjA5IDI4Ni4wOTQgMTk4Ljg0NEwyOTMuMjE5IDIxNi42NzRDMjkzLjM3MiAyMTcuMDc0IDI5My41MTkgMjE3LjUwOSAyOTMuNjYgMjE3Ljk3OUMyOTMuODEzIDIxOC40NSAyOTMuOTQ4IDIxOC45NDQgMjk0LjA2NiAyMTkuNDYxQzI5NC4xODMgMjE4Ljk0NCAyOTQuMzA3IDIxOC40NSAyOTQuNDM2IDIxNy45NzlDMjk0LjU2NSAyMTcuNTA5IDI5NC43MDYgMjE3LjA3NCAyOTQuODU5IDIxNi42NzRMMzAxLjk2NyAxOTguODQ0QzMwMi4wMzcgMTk4LjY0NCAzMDIuMTczIDE5OC40NjIgMzAyLjM3MiAxOTguMjk3QzMwMi41ODQgMTk4LjEyMSAzMDIuODM3IDE5OC4wMzIgMzAzLjEzMSAxOTguMDMySDMwNS44NjRaTTM1OS43IDIyMC41MTlMMzU5LjY4MyAyMjMuMzA2SDM0NC4xMVYxOTguMDMySDM1OS42ODNWMjAwLjgxOUgzNDcuNTMxVjIwOS4yMTRIMzU3LjM3MlYyMTEuODk1SDM0Ny41MzFWMjIwLjUxOUgzNTkuN1pNNDE5Ljg2NCAxOTguMDMyVjIyMy4zMDZINDE4LjE1M0M0MTcuODgzIDIyMy4zMDYgNDE3LjY1MyAyMjMuMjU5IDQxNy40NjUgMjIzLjE2NUM0MTcuMjg5IDIyMy4wNzEgNDE3LjExMyAyMjIuOTEyIDQxNi45MzYgMjIyLjY4OEw0MDIuMzE1IDIwMy42NDFDNDAyLjMzOSAyMDMuOTM1IDQwMi4zNTcgMjA0LjIyMyA0MDIuMzY4IDIwNC41MDVDNDAyLjM4IDIwNC43ODcgNDAyLjM4NiAyMDUuMDUyIDQwMi4zODYgMjA1LjI5OVYyMjMuMzA2SDM5OS4zODhWMTk4LjAzMkg0MDEuMTUxQzQwMS4zMDQgMTk4LjAzMiA0MDEuNDM0IDE5OC4wNDQgNDAxLjUzOSAxOTguMDY4QzQwMS42NDUgMTk4LjA4IDQwMS43MzkgMTk4LjEwOSA0MDEuODIyIDE5OC4xNTZDNDAxLjkwNCAxOTguMTkxIDQwMS45ODYgMTk4LjI1IDQwMi4wNjkgMTk4LjMzMkM0MDIuMTUxIDE5OC40MDMgNDAyLjIzOSAxOTguNDk3IDQwMi4zMzMgMTk4LjYxNEw0MTYuOTU0IDIxNy42NDRDNDE2LjkzIDIxNy4zMzkgNDE2LjkwNyAyMTcuMDQ1IDQxNi44ODMgMjE2Ljc2M0M0MTYuODcxIDIxNi40NjkgNDE2Ljg2NiAyMTYuMTkyIDQxNi44NjYgMjE1LjkzNFYxOTguMDMySDQxOS44NjRaTTQ3OC4zMzUgMjAwLjkwN0g0NzAuMTUyVjIyMy4zMDZINDY2Ljc0OFYyMDAuOTA3SDQ1OC41NDdWMTk4LjAzMkg0NzguMzM1VjIwMC45MDdaTTUyNi43NTkgMjIwLjU5QzUyNy44MDUgMjIwLjU5IDUyOC43NCAyMjAuNDEzIDUyOS41NjMgMjIwLjA2MUM1MzAuMzg2IDIxOS43MDggNTMxLjA4IDIxOS4yMTQgNTMxLjY0NCAyMTguNTc5QzUzMi4yMiAyMTcuOTQ0IDUzMi42NTUgMjE3LjE4NiA1MzIuOTQ5IDIxNi4zMDRDNTMzLjI1NSAyMTUuNDIyIDUzMy40MDggMjE0LjQ1MiA1MzMuNDA4IDIxMy4zOTRWMTk4LjAzMkg1MzYuODExVjIxMy4zOTRDNTM2LjgxMSAyMTQuODUyIDUzNi41NzYgMjE2LjIwNCA1MzYuMTA2IDIxNy40NUM1MzUuNjQ3IDIxOC42OTcgNTM0Ljk4MyAyMTkuNzc4IDUzNC4xMTMgMjIwLjY5NUM1MzMuMjU1IDIyMS42MDEgNTMyLjIwMiAyMjIuMzEyIDUzMC45NTYgMjIyLjgyOUM1MjkuNzEgMjIzLjM0NyA1MjguMzExIDIyMy42MDUgNTI2Ljc1OSAyMjMuNjA1QzUyNS4yMDcgMjIzLjYwNSA1MjMuODA3IDIyMy4zNDcgNTIyLjU2MSAyMjIuODI5QzUyMS4zMTUgMjIyLjMxMiA1MjAuMjU3IDIyMS42MDEgNTE5LjM4NyAyMjAuNjk1QzUxOC41MTYgMjE5Ljc3OCA1MTcuODQ2IDIxOC42OTcgNTE3LjM3NiAyMTcuNDVDNTE2LjkxNyAyMTYuMjA0IDUxNi42ODggMjE0Ljg1MiA1MTYuNjg4IDIxMy4zOTRWMTk4LjAzMkg1MjAuMDkyVjIxMy4zNzZDNTIwLjA5MiAyMTQuNDM0IDUyMC4yMzkgMjE1LjQwNCA1MjAuNTMzIDIxNi4yODZDNTIwLjgzOSAyMTcuMTY4IDUyMS4yNzQgMjE3LjkyNyA1MjEuODM4IDIxOC41NjFDNTIyLjQxNCAyMTkuMTk2IDUyMy4xMTQgMjE5LjY5NiA1MjMuOTM3IDIyMC4wNjFDNTI0Ljc3MiAyMjAuNDEzIDUyNS43MTIgMjIwLjU5IDUyNi43NTkgMjIwLjU5Wk01ODQuODY2IDIxMC4yNzJDNTg1Ljg1MyAyMTAuMjcyIDU4Ni43MjQgMjEwLjE1NSA1ODcuNDc2IDIwOS45MkM1ODguMjQgMjA5LjY3MyA1ODguODc1IDIwOS4zMzIgNTg5LjM4MSAyMDguODk3QzU4OS44OTggMjA4LjQ1IDU5MC4yODYgMjA3LjkyMSA1OTAuNTQ1IDIwNy4zMDlDNTkwLjgwMyAyMDYuNjk4IDU5MC45MzMgMjA2LjAyMiA1OTAuOTMzIDIwNS4yODFDNTkwLjkzMyAyMDMuNzc2IDU5MC40MzkgMjAyLjY0MiA1ODkuNDUxIDIwMS44NzdDNTg4LjQ2NCAyMDEuMTEzIDU4Ni45ODIgMjAwLjczMSA1ODUuMDA3IDIwMC43MzFINTgxLjI2OFYyMTAuMjcySDU4NC44NjZaTTU5Ni41NDEgMjIzLjMwNkg1OTMuNTA4QzU5Mi44ODUgMjIzLjMwNiA1OTIuNDI2IDIyMy4wNjUgNTkyLjEzMiAyMjIuNTgzTDU4NS41NzEgMjEzLjU1M0M1ODUuMzcxIDIxMy4yNyA1ODUuMTU0IDIxMy4wNzEgNTg0LjkxOSAyMTIuOTUzQzU4NC42OTUgMjEyLjgyNCA1ODQuMzQzIDIxMi43NTkgNTgzLjg2MSAyMTIuNzU5SDU4MS4yNjhWMjIzLjMwNkg1NzcuODY0VjE5OC4wMzJINTg1LjAwN0M1ODYuNjA2IDE5OC4wMzIgNTg3Ljk4NyAxOTguMTk3IDU4OS4xNTIgMTk4LjUyNkM1OTAuMzE2IDE5OC44NDQgNTkxLjI3NCAxOTkuMzA4IDU5Mi4wMjYgMTk5LjkyQzU5Mi43OTEgMjAwLjUzMSA1OTMuMzU1IDIwMS4yNzIgNTkzLjcxOSAyMDIuMTQyQzU5NC4wODQgMjAzIDU5NC4yNjYgMjAzLjk2NCA1OTQuMjY2IDIwNS4wMzRDNTk0LjI2NiAyMDUuOTI4IDU5NC4xMjUgMjA2Ljc2MyA1OTMuODQzIDIwNy41MzlDNTkzLjU2MSAyMDguMzE1IDU5My4xNDkgMjA5LjAxNCA1OTIuNjA4IDIwOS42MzdDNTkyLjA3OSAyMTAuMjQ5IDU5MS40MjcgMjEwLjc3MiA1OTAuNjUxIDIxMS4yMDdDNTg5Ljg4NiAyMTEuNjQyIDU4OS4wMTYgMjExLjk3MSA1ODguMDQgMjEyLjE5NUM1ODguNDc1IDIxMi40NDIgNTg4Ljg1MiAyMTIuOCA1ODkuMTY5IDIxMy4yN0w1OTYuNTQxIDIyMy4zMDZaTTY1MC40OSAyMjAuNTE5TDY1MC40NzIgMjIzLjMwNkg2MzQuODk5VjE5OC4wMzJINjUwLjQ3MlYyMDAuODE5SDYzOC4zMjFWMjA5LjIxNEg2NDguMTYyVjIxMS44OTVINjM4LjMyMVYyMjAuNTE5SDY1MC40OVpNNzAzLjEwNSAyMDEuOTgzQzcwMi45OTkgMjAyLjE1OSA3MDIuODgxIDIwMi4yOTUgNzAyLjc1MiAyMDIuMzg5QzcwMi42MzUgMjAyLjQ3MSA3MDIuNDg4IDIwMi41MTIgNzAyLjMxMSAyMDIuNTEyQzcwMi4xMTEgMjAyLjUxMiA3MDEuODc2IDIwMi40MTIgNzAxLjYwNiAyMDIuMjEyQzcwMS4zMzUgMjAyLjAxMiA3MDAuOTk0IDIwMS43OTUgNzAwLjU4MyAyMDEuNTZDNzAwLjE4MyAyMDEuMzEzIDY5OS42OTUgMjAxLjA4OSA2OTkuMTE5IDIwMC44OUM2OTguNTU1IDIwMC42OSA2OTcuODY3IDIwMC41OSA2OTcuMDU1IDIwMC41OUM2OTYuMjkxIDIwMC41OSA2OTUuNjE1IDIwMC42OTYgNjk1LjAyNyAyMDAuOTA3QzY5NC40NTEgMjAxLjEwNyA2OTMuOTYzIDIwMS4zODMgNjkzLjU2MyAyMDEuNzM2QzY5My4xNzUgMjAyLjA4OSA2OTIuODgyIDIwMi41MDYgNjkyLjY4MiAyMDIuOTg4QzY5Mi40ODIgMjAzLjQ1OSA2OTIuMzgyIDIwMy45NyA2OTIuMzgyIDIwNC41MjNDNjkyLjM4MiAyMDUuMjI4IDY5Mi41NTIgMjA1LjgxNiA2OTIuODkzIDIwNi4yODZDNjkzLjI0NiAyMDYuNzQ1IDY5My43MDUgMjA3LjEzOSA2OTQuMjY5IDIwNy40NjhDNjk0Ljg0NSAyMDcuNzk3IDY5NS40OTIgMjA4LjA4NSA2OTYuMjA5IDIwOC4zMzJDNjk2LjkzOCAyMDguNTY3IDY5Ny42NzkgMjA4LjgxNCA2OTguNDMxIDIwOS4wNzNDNjk5LjE5NSAyMDkuMzMyIDY5OS45MzYgMjA5LjYyNiA3MDAuNjUzIDIwOS45NTVDNzAxLjM4MiAyMTAuMjcyIDcwMi4wMjkgMjEwLjY3OCA3MDIuNTkzIDIxMS4xNzJDNzAzLjE2OSAyMTEuNjY2IDcwMy42MjggMjEyLjI3MSA3MDMuOTY5IDIxMi45ODhDNzA0LjMyMiAyMTMuNzA2IDcwNC40OTggMjE0LjU4NyA3MDQuNDk4IDIxNS42MzRDNzA0LjQ5OCAyMTYuNzM5IDcwNC4zMSAyMTcuNzggNzAzLjkzNCAyMTguNzU1QzcwMy41NTcgMjE5LjcyIDcwMy4wMDUgMjIwLjU2IDcwMi4yNzYgMjIxLjI3N0M3MDEuNTU5IDIyMS45OTUgNzAwLjY3MSAyMjIuNTU5IDY5OS42MTMgMjIyLjk3MUM2OTguNTY2IDIyMy4zODIgNjk3LjM3MyAyMjMuNTg4IDY5Ni4wMzMgMjIzLjU4OEM2OTQuMzg2IDIyMy41ODggNjkyLjg5MyAyMjMuMjk0IDY5MS41NTMgMjIyLjcwNkM2OTAuMjEyIDIyMi4xMDYgNjg5LjA2NiAyMjEuMzAxIDY4OC4xMTQgMjIwLjI5TDY4OS4xMDEgMjE4LjY2N0M2ODkuMTk1IDIxOC41MzggNjg5LjMwNyAyMTguNDMyIDY4OS40MzYgMjE4LjM1QzY4OS41NzggMjE4LjI1NiA2ODkuNzMgMjE4LjIwOSA2ODkuODk1IDIxOC4yMDlDNjkwLjA0OCAyMTguMjA5IDY5MC4yMTggMjE4LjI3MyA2OTAuNDA2IDIxOC40MDNDNjkwLjYwNiAyMTguNTIgNjkwLjgzIDIxOC42NzMgNjkxLjA3NyAyMTguODYxQzY5MS4zMjQgMjE5LjA0OSA2OTEuNjA2IDIxOS4yNTUgNjkxLjkyMyAyMTkuNDc5QzY5Mi4yNDEgMjE5LjcwMiA2OTIuNTk5IDIxOS45MDggNjkyLjk5OSAyMjAuMDk2QzY5My40MTEgMjIwLjI4NCA2OTMuODc1IDIyMC40NDMgNjk0LjM5MiAyMjAuNTcyQzY5NC45MSAyMjAuNjkgNjk1LjQ5MiAyMjAuNzQ4IDY5Ni4xMzggMjIwLjc0OEM2OTYuOTUgMjIwLjc0OCA2OTcuNjczIDIyMC42MzcgNjk4LjMwOCAyMjAuNDEzQzY5OC45NDMgMjIwLjE5IDY5OS40NzggMjE5Ljg3OCA2OTkuOTEzIDIxOS40NzlDNzAwLjM1OSAyMTkuMDY3IDcwMC43IDIxOC41NzkgNzAwLjkzNiAyMTguMDE1QzcwMS4xNzEgMjE3LjQ1IDcwMS4yODggMjE2LjgyMSA3MDEuMjg4IDIxNi4xMjhDNzAxLjI4OCAyMTUuMzYzIDcwMS4xMTIgMjE0Ljc0IDcwMC43NTkgMjE0LjI1OEM3MDAuNDE4IDIxMy43NjQgNjk5Ljk2NiAyMTMuMzUzIDY5OS40MDEgMjEzLjAyNEM2OTguODM3IDIxMi42OTQgNjk4LjE5IDIxMi40MTggNjk3LjQ2MSAyMTIuMTk1QzY5Ni43MzIgMjExLjk1OSA2OTUuOTkxIDIxMS43MjQgNjk1LjIzOSAyMTEuNDg5QzY5NC40ODYgMjExLjI0MiA2OTMuNzQ2IDIxMC45NiA2OTMuMDE3IDIxMC42NDNDNjkyLjI4OCAyMTAuMzI1IDY5MS42NDEgMjA5LjkxNCA2OTEuMDc3IDIwOS40MDhDNjkwLjUxMiAyMDguOTAyIDY5MC4wNTQgMjA4LjI3MyA2ODkuNzAxIDIwNy41MjFDNjg5LjM2IDIwNi43NTcgNjg5LjE5IDIwNS44MTYgNjg5LjE5IDIwNC42OTlDNjg5LjE5IDIwMy44MDYgNjg5LjM2IDIwMi45NDEgNjg5LjcwMSAyMDIuMTA3QzY5MC4wNTQgMjAxLjI3MiA2OTAuNTU5IDIwMC41MzEgNjkxLjIxOCAxOTkuODg0QzY5MS44ODggMTk5LjIzOCA2OTIuNzA1IDE5OC43MiA2OTMuNjY5IDE5OC4zMzJDNjk0LjY0NSAxOTcuOTQ0IDY5NS43NjIgMTk3Ljc1IDY5Ny4wMiAxOTcuNzVDNjk4LjQzMSAxOTcuNzUgNjk5LjcxMyAxOTcuOTc0IDcwMC44NjUgMTk4LjQyQzcwMi4wMjkgMTk4Ljg2NyA3MDMuMDUyIDE5OS41MTQgNzAzLjkzNCAyMDAuMzYxTDcwMy4xMDUgMjAxLjk4M1oiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0xODcuMjMyIDIyNy4yNDVMMTA4LjcxNSAxNjguMzU4TDE1Ni4yNzggMTMyLjg3NEwxODcuMjMyIDIyNy4yNDVaIiBmaWxsPSJ1cmwoI3BhaW50MV9saW5lYXJfNF8xMTcpIi8+CjxwYXRoIGQ9Ik0xODcuMjMyIDIyNy4yNDVMMTA4LjcxNSAxNjguMzU4TDEzMi4xMTkgMTUwLjk5M0wxODcuMjMyIDIyNy4yNDVaIiBmaWxsPSJ1cmwoI3BhaW50Ml9saW5lYXJfNF8xMTcpIi8+CjxwYXRoIGQ9Ik0xOTYuMjkxIDkwLjU5NjFDMTI2LjIzIDEwOC4xMTEgNDAuMjY0OSAxNjQuODM0IDYuMDM5NzMgMTkxLjAwN0M4MC4zMjg1IDE0OC4xMjUgMTIwLjA0IDEzNC44ODcgMTMwLjYwOSAxMzMuNjI5QzEwNy42NTggMTQyLjY4OSA3MS43MjE4IDE2NC4wOCA1Ni42MjI1IDE3My42NDJMMzQuNzI4NSAyMjhDNDIuNTgwMSAyMjIuNTY0IDg5LjMzNzcgMTg4LjQ5IDExMS43MzUgMTcyLjEzMkwxNTkuMjk4IDEzNy40MDRDMTczLjE4OSAxMzEuMzY0IDIxMC4zODQgMTAzLjY4MiAyMjcuMjQ1IDkwLjU5NjFIMTk2LjI5MVoiIGZpbGw9InVybCgjcGFpbnQzX2xpbmVhcl80XzExNykiLz4KPHBhdGggZD0iTTM0LjcyODUgMjI4QzQ3LjQxMTkgMjA1LjA0OSAxMDIuOTI3IDE1Ni4wMjcgMTI5LjA5OSAxMzQuMzg0QzExMy4zOTYgMTM4LjAwOCA3NC4yMzg0IDE2Mi4wNjYgNTYuNjIyNSAxNzMuNjQyTDM0LjcyODUgMjI4WiIgZmlsbD0idXJsKCNwYWludDRfbGluZWFyXzRfMTE3KSIvPgo8cGF0aCBkPSJNMTgzLjQ1NyA5MC41OTYxQzgzLjE5NzMgMTIzLjgxNSAyMy40MDQgMTcxLjM3OCA2LjAzOTczIDE5MS4wMDdDMzAuOTUzNiAxNzEuMzc4IDg1LjMxMTMgMTQyLjY4OSAxMTAuMjI1IDEzNS4xMzlDMTM1LjEzOSAxMjcuNTg5IDEzOC4xNTkgMTI1LjMyNSAxNjEuNTYzIDExNy4wMkMxODAuMjg2IDExMC4zNzYgMjEzLjY1NiA5Ni42MzU4IDIyOCA5MC41OTYxSDE4My40NTdaIiBmaWxsPSJ1cmwoI3BhaW50NV9saW5lYXJfNF8xMTcpIi8+CjxwYXRoIGQ9Ik01Ny4zNzc1IDEzMi44NzRMNDYuODA3OSAxNDkuNDgzQzg5LjY5MDEgMTE5Ljg4OSAxNDYuNzE1IDk4LjM5NzQgMTY5Ljg2OCA5MS4zNTFIMTM5LjY2OUwxMTMuMjQ1IDBMODIuMjkxNCA5MS4zNTFIMEw1Ny4zNzc1IDEzMi44NzRaIiBmaWxsPSJ1cmwoI3BhaW50Nl9yYWRpYWxfNF8xMTcpIi8+CjxwYXRoIGQ9Ik0xMzYuNjQ5IDgwLjc4MTVMMTA4LjcxNSA5OC4xNDU3TDExMy4yNDUgMEwxMzYuNjQ5IDgwLjc4MTVaIiBmaWxsPSJ1cmwoI3BhaW50N19saW5lYXJfNF8xMTcpIi8+CjxwYXRoIGQ9Ik03NS40OTY3IDExNy4wMkwwIDkxLjM1MTFMNTguMTMyNSAxMzIuODc0QzY1LjM4MDEgMTI1LjAyMyA3Mi43Mjg1IDExOS4wMzMgNzUuNDk2NyAxMTcuMDJaIiBmaWxsPSIjRUVFRUVFIi8+CjxwYXRoIGQ9Ik0xMDguNzE1IDk4LjE0NTdMODIuMjkxNCA5MS4zNTFMMTEzLjI0NSAwTDEwOC43MTUgOTguMTQ1N1oiIGZpbGw9IiNFRUVFRUUiLz4KPHBhdGggZD0iTTEwOS40NyA5OC4xNDU2QzY4LjQgMTE1LjY2MSA1MS4wODYxIDEzOS42NjkgNDcuNTYyOSAxNDkuNDgzQzgzLjE5NzMgMTI0LjExNiAxMzAuODYxIDEwNC42ODkgMTUwLjIzOCA5OC4xNDU2SDEwOS40N1oiIGZpbGw9IiNCRkJGQkYiLz4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQwX2xpbmVhcl80XzExNyIgeDE9IjQ4Ni4zNzYiIHkxPSIyMS43MzgzIiB4Mj0iNDg2LjM3NiIgeTI9IjE4Mi40MjciIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0id2hpdGUiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjREZERkRGIi8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQxX2xpbmVhcl80XzExNyIgeDE9IjEzMC42MDkiIHkxPSIxNDkuNDg0IiB4Mj0iMTk0LjAyNiIgeTI9IjIyOCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjQjZCN0JEIi8+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0VBRUFFRSIvPgo8L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50Ml9saW5lYXJfNF8xMTciIHgxPSIxMjYuMDc5IiB5MT0iMTYwLjA1MyIgeDI9IjE4MC40MzciIHkyPSIyMjUuNzM1IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiNENUQ1RDYiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjN0M4MThCIi8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQzX2xpbmVhcl80XzExNyIgeDE9IjE4MS45NDciIHkxPSI4Ni4wNjYzIiB4Mj0iNTEuMzM3NyIgeTI9IjIxMy42NTYiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iI0MwQzJDOCIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM3RTgwODciLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDRfbGluZWFyXzRfMTE3IiB4MT0iMTE1LjUxIiB5MT0iMTQzLjQ0NCIgeDI9IjIxLjEzOTEiIHkyPSIyMDYuMTA2IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiNFRkVGRjEiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjQjlCREM4Ii8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQ1X2xpbmVhcl80XzExNyIgeDE9IjE2LjYwOTMiIHkxPSIxODEuOTQ3IiB4Mj0iMjAzLjA4NiIgeTI9IjkwLjU5NjEiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iI0U0RTNERiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNGNkY3RjgiLz4KPC9saW5lYXJHcmFkaWVudD4KPHJhZGlhbEdyYWRpZW50IGlkPSJwYWludDZfcmFkaWFsXzRfMTE3IiBjeD0iMCIgY3k9IjAiIHI9IjEiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDg0LjkzMzggNzQuNzQxNykgcm90YXRlKDkwKSBzY2FsZSg3NC43NDE3IDg0LjkzMzgpIj4KPHN0b3Agc3RvcC1jb2xvcj0iI0Q2RDZENiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNFREVERUQiLz4KPC9yYWRpYWxHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDdfbGluZWFyXzRfMTE3IiB4MT0iMTIyLjY4MiIgeTE9IjAiIHgyPSIxMjIuNjgyIiB5Mj0iOTguMTQ1NyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjRUFFQUVBIi8+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0I5QjlCOSIvPgo8L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM+Cjwvc3ZnPgo=" alt="" style="opacity:.85"></div><div class="x"><span class="badge no">✕</span><div><b>Don’t use low contrast</b><span>Choose the version that stands out from the background.</span></div></div></div>
         <div><div class="logo-stage"><div style="display:flex;align-items:center;gap:12px"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTUxIiBoZWlnaHQ9IjE1MSIgdmlld0JveD0iMCAwIDE1MSAxNTEiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik0xMjQgMTUwLjVMNzIgMTExLjVMMTAzLjUgODhMMTI0IDE1MC41WiIgZmlsbD0idXJsKCNwYWludDBfbGluZWFyXzFfMjEpIi8+CjxwYXRoIGQ9Ik0xMjQgMTUwLjVMNzIgMTExLjVMODcuNSAxMDBMMTI0IDE1MC41WiIgZmlsbD0idXJsKCNwYWludDFfbGluZWFyXzFfMjEpIi8+CjxwYXRoIGQ9Ik0xMzAgNjBDODMuNiA3MS42IDI2LjY2NjcgMTA5LjE2NyA0IDEyNi41QzUzLjIgOTguMSA3OS41IDg5LjMzMzMgODYuNSA4OC41QzcxLjMgOTQuNSA0Ny41IDEwOC42NjcgMzcuNSAxMTVMMjMgMTUxQzI4LjIgMTQ3LjQgNTkuMTY2NyAxMjQuODMzIDc0IDExNEwxMDUuNSA5MUMxMTQuNyA4NyAxMzkuMzMzIDY4LjY2NjcgMTUwLjUgNjBIMTMwWiIgZmlsbD0idXJsKCNwYWludDJfbGluZWFyXzFfMjEpIi8+CjxwYXRoIGQ9Ik0yMyAxNTFDMzEuNCAxMzUuOCA2OC4xNjY3IDEwMy4zMzMgODUuNSA4OUM3NS4xIDkxLjQgNDkuMTY2NyAxMDcuMzMzIDM3LjUgMTE1TDIzIDE1MVoiIGZpbGw9InVybCgjcGFpbnQzX2xpbmVhcl8xXzIxKSIvPgo8cGF0aCBkPSJNMTIxLjUgNjBDNTUuMSA4MiAxNS41IDExMy41IDQgMTI2LjVDMjAuNSAxMTMuNSA1Ni41IDk0LjUgNzMgODkuNUM4OS41IDg0LjUgOTEuNSA4MyAxMDcgNzcuNUMxMTkuNCA3My4xIDE0MS41IDY0IDE1MSA2MEgxMjEuNVoiIGZpbGw9InVybCgjcGFpbnQ0X2xpbmVhcl8xXzIxKSIvPgo8cGF0aCBkPSJNMzggODhMMzEgOTlDNTkuNCA3OS40IDk3LjE2NjcgNjUuMTY2NyAxMTIuNSA2MC41SDkyLjVMNzUgMEw1NC41IDYwLjVIMEwzOCA4OFoiIGZpbGw9InVybCgjcGFpbnQ1X3JhZGlhbF8xXzIxKSIvPgo8cGF0aCBkPSJNOTAuNSA1My41TDcyIDY1TDc1IDBMOTAuNSA1My41WiIgZmlsbD0idXJsKCNwYWludDZfbGluZWFyXzFfMjEpIi8+CjxwYXRoIGQ9Ik01MCA3Ny41TDAgNjAuNUwzOC41IDg4QzQzLjMgODIuOCA0OC4xNjY3IDc4LjgzMzMgNTAgNzcuNVoiIGZpbGw9IiMxQzYzRDMiLz4KPHBhdGggZD0iTTcyIDY1TDU0LjUgNjAuNUw3NSAwTDcyIDY1WiIgZmlsbD0iIzFDNjNEMyIvPgo8cGF0aCBkPSJNNzIuNSA2NUM0NS4zIDc2LjYgMzMuODMzMyA5Mi41IDMxLjUgOTlDNTUuMSA4Mi4yIDg2LjY2NjcgNjkuMzMzMyA5OS41IDY1SDcyLjVaIiBmaWxsPSIjMEY0NUEzIi8+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50MF9saW5lYXJfMV8yMSIgeDE9Ijg2LjUiIHkxPSI5OSIgeDI9IjEyOC41IiB5Mj0iMTUxIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiNCNkI3QkQiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRUFFQUVFIi8+CjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQxX2xpbmVhcl8xXzIxIiB4MT0iODMuNSIgeTE9IjEwNiIgeDI9IjExOS41IiB5Mj0iMTQ5LjUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iI0Q1RDVENiIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM3QzgxOEIiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDJfbGluZWFyXzFfMjEiIHgxPSIxMjAuNSIgeTE9IjU3IiB4Mj0iMzQiIHkyPSIxNDEuNSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjQzBDMkM4Ii8+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzdFODA4NyIvPgo8L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50M19saW5lYXJfMV8yMSIgeDE9Ijc2LjUiIHkxPSI5NSIgeDI9IjE0IiB5Mj0iMTM2LjUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0iI0VGRUZGMSIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNCOUJEQzgiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDRfbGluZWFyXzFfMjEiIHgxPSIxMSIgeTE9IjEyMC41IiB4Mj0iMTM0LjUiIHkyPSI2MCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjRTRFM0RGIi8+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0Y2RjdGOCIvPgo8L2xpbmVhckdyYWRpZW50Pgo8cmFkaWFsR3JhZGllbnQgaWQ9InBhaW50NV9yYWRpYWxfMV8yMSIgY3g9IjAiIGN5PSIwIiByPSIxIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSg1Ni4yNSA0OS41KSByb3RhdGUoOTApIHNjYWxlKDQ5LjUgNTYuMjUpIj4KPHN0b3Agc3RvcC1jb2xvcj0iIzFGNkREQSIvPgo8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzMDlCRTUiLz4KPC9yYWRpYWxHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDZfbGluZWFyXzFfMjEiIHgxPSI4MS4yNSIgeTE9IjAiIHgyPSI4MS4yNSIgeTI9IjY1IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiMyQTkzRUQiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTk1QUMyIi8+CjwvbGluZWFyR3JhZGllbnQ+CjwvZGVmcz4KPC9zdmc+Cg==" alt="" style="max-height:60px"><span style="font:italic 700 30px/1 Georgia,serif;color:#222831">Nova Ventures</span></div></div><div class="x"><span class="badge no">✕</span><div><b>Don’t retype the wordmark</b><span>Use the artwork files, never live text.</span></div></div></div>
       </div>
+    </div>
+
+    <div class="block" id="cobranding">
+      <div class="block-head"><p class="eyebrow">Co-branding</p><h3>Next to a partner’s logo</h3><p>With a free zone, authority, bank or partner logo, Nova’s logo is the same visual size or smaller. Separate the two with clear space of at least 2x, or a 1 px Mid Grey rule, and let each logo keep its own colours. Use a partner’s logo only with their permission and from their own files, and never imply an endorsement that doesn’t exist. The tagline is never part of the logo: set it as text, outside the clear space.</p></div>
     </div>
 
     <div class="block" id="downloads">
@@ -1255,7 +1274,7 @@ svg.nf { display: block; }
     <div class="ch-head">
       <div class="ch-num" aria-hidden="true">04</div>
       <h2>Typography</h2>
-      <p>Two typefaces, each with a clear job. Arsenal brings character to headlines and key statements. Lato keeps everything else clear and easy to read. Both are free Google Fonts under the Open Font License.</p>
+      <p>Two typefaces, each with a clear job. Arsenal brings character to headlines and key statements. Lato keeps everything else clear and easy to read. Both are free Google Fonts under the Open Font License. In Arabic, IBM Plex Sans Arabic does both jobs.</p>
     </div>
 
     <div class="block">
@@ -1285,7 +1304,7 @@ svg.nf { display: block; }
       <div class="tablebox">
         <table class="scale">
           <tbody>
-            <tr><td><span class="lbl">Display</span></td><td><span class="ex" style="font:400 64px/1.03 var(--font-display);letter-spacing:-.01em">Business beyond borders</span></td><td>Arsenal Regular · 64 / 66 px<br>−1% tracking · mobile 40 / 44</td></tr>
+            <tr><td><span class="lbl">Display</span></td><td><span class="ex" style="font:400 64px/1.03 var(--font-display);letter-spacing:-.01em">From first licence to what’s next.</span></td><td>Arsenal Regular · 64 / 66 px<br>−1% tracking · mobile 40 / 44</td></tr>
             <tr><td><span class="lbl">Heading 1</span></td><td><span class="ex" style="font:400 48px/1.08 var(--font-display);letter-spacing:-.01em">Start your business in the UAE</span></td><td>Arsenal Regular · 48 / 52 px<br>mobile 34 / 38</td></tr>
             <tr><td><span class="lbl">Heading 2</span></td><td><span class="ex" style="font:400 34px/1.18 var(--font-display);letter-spacing:-.005em">Company formation</span></td><td>Arsenal Regular · 34 / 40 px<br>mobile 28 / 34</td></tr>
             <tr><td><span class="lbl">Heading 3</span></td><td><span class="ex" style="font:700 22px/1.36 var(--font-body)">Choose the right business setup</span></td><td>Lato Bold · 22 / 30 px</td></tr>
@@ -1320,6 +1339,29 @@ svg.nf { display: block; }
           </ul>
         </div>
       </div>
+    </div>
+
+    <div class="block" id="arabic">
+      <div class="block-head"><p class="eyebrow">Arabic</p><h3>IBM Plex Sans Arabic, one family for every job</h3><p>A clean humanist sans that sits comfortably beside Arsenal and Lato. Regular 400 for headlines and body, SemiBold 600 where Lato would be Bold: small headings, labels and buttons.</p></div>
+      <div class="grid g2">
+        <div class="card" lang="ar" dir="rtl"><p class="eyebrow" dir="ltr" style="text-align:left">Headline · Regular 400</p><p class="ar" style="font-size:34px;line-height:1.35;font-weight:400;color:var(--midnight);margin-top:14px">تأسيس شركتك في الإمارات،<br><span style="color:var(--nova-blue)">بخطوات واضحة.</span></p></div>
+        <div class="card" lang="ar" dir="rtl"><p class="eyebrow" dir="ltr" style="text-align:left">Body · Regular 400 · Label SemiBold 600</p><p class="ar" style="font-size:14px;font-weight:600;color:var(--slate);margin-top:14px">تأسيس الأعمال</p><p class="ar" style="font-size:18px;line-height:1.8;font-weight:400;color:var(--charcoal);margin-top:8px">نوضّح لك المستندات المطلوبة، ونتولّى تقديم الطلبات نيابةً عنك.</p></div>
+      </div>
+      <div class="tablebox" style="margin-top:24px">
+        <table class="datatable">
+          <thead><tr><th>Rule</th><th>How</th></tr></thead>
+          <tbody>
+            <tr><td>Right to left</td><td>Arabic layouts mirror: text aligns right, the label and its pink dash sit on the right, geometry enters from the other side. Photos and the logo are never flipped</td></tr>
+            <tr><td>No tracking</td><td>Never letter-space Arabic or stretch it with kashida. No capitals in Arabic, so labels use SemiBold instead of spaced caps</td></tr>
+            <tr><td>Size</td><td>About 10 to 15% larger than the English beside it. Body line height 1.7 to 1.8</td></tr>
+            <tr><td>Digits</td><td>0 to 9 for prices, dates and figures in both languages</td></tr>
+            <tr><td>Written, not translated</td><td>A native Arabic writer adapts every piece. Never publish machine translation</td></tr>
+            <tr><td>Bilingual</td><td>Each language gets its own column, side or page, never alternating lines. English leads on social and web unless the piece is made for an Arabic audience</td></tr>
+            <tr><td>Arabic name and logo</td><td>There is no Arabic logo yet: use the English logo in Arabic layouts, and never set an Arabic name beside it as if it were part of the logo. Where signage or official documents need the registered Arabic trade name, use it exactly as it appears on the trade licence</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">The Arabic samples above are for layout only. Have them checked by a native writer before reusing them.</p>
     </div>
 
     <div class="block" id="buttons">
@@ -1844,14 +1886,17 @@ svg.nf { display: block; }
       <div class="block-head"><p class="eyebrow">Messaging architecture</p><h3>From brand idea to call to action</h3><p>This hierarchy guides the website, brochures, ads, presentations and sales conversations.</p></div>
       <div class="arch-levels">
         <div><p class="eyebrow">Level 1 · Brand idea (internal, never printed)</p><p class="statement" style="font-size:clamp(28px,3.4vw,40px)">Business beyond borders.</p></div>
-        <div><p class="eyebrow">Level 2 · Value proposition</p><div><h4 style="font-size:26px">Your UAE business setup, made simpler.</h4><p class="muted" style="margin-top:6px">Company formation, visa services and ongoing business support through one consultancy partner.</p></div></div>
-        <div><p class="eyebrow">Level 3 · Key messages</p><ul>
+        <div><p class="eyebrow">Level 2 · Tagline (the public sign-off)</p><div><p class="statement" style="font-size:clamp(28px,3.4vw,40px)">From first licence to <em>what’s next.</em></p><p class="muted" style="margin-top:6px">Nova starts with the licence and stays for what follows. Use it on presentation covers, the website hero or footer, the video end card, email signatures and proposal covers; not on every social post. Write it exactly, never shortened or translated word for word, and never lock it to the logo.</p></div></div>
+        <div><p class="eyebrow">Level 3 · Value proposition</p><div><h4 style="font-size:26px">Your UAE business setup, made simpler.</h4><p class="muted" style="margin-top:6px">Company formation, visa services and ongoing business support through one consultancy partner.</p></div></div>
+        <div><p class="eyebrow">Level 4 · Key messages</p><ul>
           <li><b>Your UAE business setup, made simpler.</b> Clear guidance, reliable support and end-to-end services.</li>
           <li><b>More than registration. A long-term partner.</b> We support you beyond company formation.</li>
           <li><b>Local expertise with a global outlook.</b> Helping businesses from around the world enter and grow in the UAE.</li>
+          <li><b>Costs in writing, before you commit.</b> An itemised quote in AED: authority fees, premises, visas and our fee.</li>
+          <li><b>Honest about what we control.</b> Typical timelines as ranges; the authority or the bank makes the final decision, and we say so.</li>
         </ul></div>
-        <div><p class="eyebrow">Level 4 · Trust message</p><div><h4 style="font-size:26px">Clear guidance from people who understand the process.</h4><p class="muted" style="margin-top:6px">Every claim is backed by proof the client can see. See “Earn every claim” below.</p></div></div>
-        <div><p class="eyebrow">Level 5 · Calls to action</p><div class="btns"><span class="btn solid">Get started →</span><span class="btn ghost">Explore packages →</span><span class="btn ghost">Speak to an advisor</span><span class="btn link">Understand your options →</span></div></div>
+        <div><p class="eyebrow">Level 5 · Trust message</p><div><h4 style="font-size:26px">Clear guidance from people who understand the process.</h4><p class="muted" style="margin-top:6px">Every claim is backed by proof the client can see. See “Earn every claim” below.</p></div></div>
+        <div><p class="eyebrow">Level 6 · Calls to action</p><div class="btns"><span class="btn solid">Get started →</span><span class="btn ghost">Explore packages →</span><span class="btn ghost">Speak to an advisor</span><span class="btn link">Understand your options →</span></div></div>
       </div>
       <p class="note">Every service claim must reflect what Nova Ventures actually provides. Never imply that every service is in every package, or that every application will be approved.</p>
     </div>
@@ -1863,7 +1908,7 @@ svg.nf { display: block; }
           <thead><tr><th>Instead of</th><th>Write</th></tr></thead>
           <tbody>
             <tr><td>Unlock your global business potential.</td><td>Setting up your business in the UAE shouldn’t be complicated.</td></tr>
-            <tr><td>Your gateway to global opportunities.</td><td>From your first licence to your next stage of growth.</td></tr>
+            <tr><td>Your gateway to global opportunities.</td><td>Once your licence is issued, we start on your visas and bank account.</td></tr>
             <tr><td>Empowering businesses beyond borders.</td><td>Clear answers. Practical support. A better way to set up.</td></tr>
             <tr><td>Seamless, hassle-free solutions.</td><td>We tell you which documents you need, and we handle the submissions.</td></tr>
           </tbody>
@@ -1928,6 +1973,33 @@ svg.nf { display: block; }
         <div class="card"><p class="eyebrow">Service description</p><h4>Company formation</h4><p>Find a business setup option that aligns with your activities and requirements. Our team will guide you through the available options and explain the steps involved.</p></div>
         <div class="card"><p class="eyebrow">Client email</p><div class="email"><span class="subj">Subject: Your UAE business setup: next steps</span><span>Thank you for choosing Nova Ventures. We’ll help you understand the next steps, the information required, and the services relevant to your business setup.</span></div></div>
         <div class="card"><p class="eyebrow">Channel partners</p><h4>Supporting your clients, together</h4><p>Nova Ventures works with channel partners to support clients with company formation and related business services. Our aim is to make service information clear and coordination straightforward.</p></div>
+      </div>
+    </div>
+
+    <div class="block" id="boilerplate">
+      <div class="block-head"><p class="eyebrow">Boilerplate</p><h3>How Nova introduces itself</h3><p>Use these word for word in bios, listings, proposals, press and About pages.</p></div>
+      <div class="grid g2">
+        <div class="card"><p class="eyebrow">Short · bios, listings, directories</p><p class="boiler">Nova Ventures helps founders set up and run their business in the UAE: company formation, visas, banking, tax and ongoing support, explained clearly.</p></div>
+        <div class="card"><p class="eyebrow">Long · proposals, press, About pages</p><p class="boiler">Nova Ventures is a UAE business setup consultancy. We help founders and companies choose the right free zone or mainland structure, then handle the licence, visas, bank account, Corporate Tax and VAT, accounting and renewals. Every client gets a side-by-side comparison and an itemised quote in AED before they commit, and one team that stays with them after the licence is issued.</p></div>
+      </div>
+    </div>
+
+    <div class="block" id="house-style">
+      <div class="block-head"><p class="eyebrow">House style</p><h3>Spelling, numbers and terms</h3><p>Small things written the same way everywhere make the brand feel careful.</p></div>
+      <div class="tablebox">
+        <table class="datatable">
+          <thead><tr><th>Topic</th><th>Rule</th></tr></thead>
+          <tbody>
+            <tr><td>Spelling</td><td>UK English: licence (noun), organisation, programme, centre. “Nova Ventures” in full on first mention, “Nova” after</td></tr>
+            <tr><td>Terms</td><td>free zone, mainland, trade licence, residency visa in lower case. Golden Visa, Emirates ID, Corporate Tax, VAT with capitals. Authorities as they write themselves: IFZA, DMCC, RAKEZ, Meydan Free Zone</td></tr>
+            <tr><td>Money</td><td>AED before the number, comma for thousands: AED 12,500. Never “Dhs” or “AED12500”</td></tr>
+            <tr><td>Dates and time</td><td>17 December 2026, no ordinal and no comma. Ranges as “2 to 4 weeks”</td></tr>
+            <tr><td>Numbers</td><td>Figures for all numbers in social posts and UI; spell out one to nine in long-form text</td></tr>
+            <tr><td>Headlines</td><td>Sentence case. Questions are welcome; exclamation marks are not</td></tr>
+            <tr><td>Promises</td><td>Never “guaranteed”, “instant”, “100% approval” or “fastest”. Quote timings as typical and name who decides</td></tr>
+            <tr><td>Facts</td><td>Every figure, rule or date carries a named source and its date</td></tr>
+          </tbody>
+        </table>
       </div>
     </div>
 
